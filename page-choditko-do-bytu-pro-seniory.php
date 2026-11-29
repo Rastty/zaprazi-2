@@ -87,7 +87,7 @@ get_header();
           <h3>BESCO WA17</h3>
           <p>Čtyři pevné opěrné body. Hmotnost 2,3 kg, šířka 59 cm, výška 80–98 cm, nosnost 110 kg. Při kroku se celé chodítko mírně nadzvedává.</p>
           <p><strong>1 890 Kč</strong> · historický příklad ceny u RehabilitačníPomůcky.cz</p>
-          <dl><dt>Celková šířka × hloubka</dt><dd>59 × 47 cm</dd><dt>Vnitřní šířka</dt><dd>43 cm</dd><dt>Rozměry po složení (V × Š × H)</dt><dd>80 × 59 × 10 cm</dd><dt>Počet výškových poloh</dt><dd>8</dd><dt>EAN přesné varianty</dt><dd>6975196416086</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Celková šířka × hloubka</dt><dd>59 × 47 cm</dd></div><div><dt>Vnitřní šířka</dt><dd>43 cm</dd></div><div><dt>Rozměry po složení (V × Š × H)</dt><dd>80 × 59 × 10 cm</dd></div><div><dt>Počet výškových poloh</dt><dd>8</dd></div><div><dt>EAN přesné varianty</dt><dd>6975196416086</dd></div></dl>
           <p><strong>Co ověřit:</strong> bezpečné opakované nadzvednutí rámu, nastavení výšky, skutečný průchod a prostor pro ruce. Menší hmotnost není důvod ke změně vhodného typu opory.</p>
           <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit, zda dává smysl pevné chodítko</a></p>
         </article>
@@ -95,7 +95,7 @@ get_header();
           <h3>BESCO WA21</h3>
           <p>Dvě přední kolečka a dvě zadní opěrné nohy. Hmotnost 2,8 kg, šířka 60 cm, výška 81–99 cm, nosnost 110 kg. Není potřeba zvedat celou konstrukci při každém kroku.</p>
           <p><strong>1 990 Kč</strong> · historický příklad ceny u RehabilitačníPomůcky.cz</p>
-          <dl><dt>Celková šířka × hloubka</dt><dd>60 × 50 cm</dd><dt>Vnitřní šířka</dt><dd>43 cm</dd><dt>Průměr předních koleček</dt><dd>12,5 cm</dd><dt>Počet výškových poloh</dt><dd>8</dd><dt>EAN přesné varianty</dt><dd>6975196416116</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Celková šířka × hloubka</dt><dd>60 × 50 cm</dd></div><div><dt>Vnitřní šířka</dt><dd>43 cm</dd></div><div><dt>Průměr předních koleček</dt><dd>12,5 cm</dd></div><div><dt>Počet výškových poloh</dt><dd>8</dd></div><div><dt>EAN přesné varianty</dt><dd>6975196416116</dd></div></dl>
           <p><strong>Co ověřit:</strong> bezpečné posouvání po předních kolečkách a oporu zadních nohou. Rozměry po složení si nechte potvrdit; neodvozujte je z druhého modelu.</p>
           <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit, zda dává smysl dvoukolové chodítko</a></p>
         </article>

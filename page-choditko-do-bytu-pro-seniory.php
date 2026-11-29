@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_259 */
+/* ZP_RELEASE_0_8_260 */
 /*
 Template Name: Zápraží — Chodítko do bytu pro seniory
 */
@@ -104,7 +104,7 @@ get_header();
       <div class="zp-panel">
         <h3>Rozdíl 100 Kč, ale jiný způsob používání</h3>
         <p>WA21 je v uvedeném cenovém příkladu o 100 Kč dražší, o 1 cm širší, o 3 cm hlubší a podle návodů o 0,5 kg těžší. Oba mají vnitřní šířku 43 cm. Tato čísla umožňují porovnat prostor a manipulaci, ne určit bezpečnější variantu bez posouzení člověka. Při nejisté chůzi nebo potřebě fyzické pomoci model neobjednávejte na základě srovnání.</p>
-        <p>Jestli má být chodítko potřeba jen několik týdnů, porovnejte úplné náklady na vhodnou zápůjčku s koupí včetně dopravy a vratné kauce. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Přejít na příklady půjčoven a kalkulačku nákladů</a>.</p>
+        <p>Jestli má být chodítko potřeba jen několik týdnů, porovnejte úplné náklady na vhodnou zápůjčku s koupí včetně dopravy a vratné kauce. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Přejít na příklady půjčoven a kalkulačku nákladů</a>. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#pujcovna-noano' ) ); ?>">Další tři příklady pronájmu u NOANO</a>.</p>
         <p><strong>Po srovnání:</strong> pokračujte v poradci. Konkrétní možnost pořízení se zpřístupní až po splnění potřebných kontrol. Pokud některý údaj neznáte, nechte jej ověřit; nabídku není nutné odemykat za každou cenu.</p>
       </div>
       <p class="zp-muted-copy" data-zp-besco-weight-sources="WA17,WA21"><strong>Odkud pochází hmotnost chodítek:</strong> U WA17 uvádí návod BESCO 2,3 kg, u WA21 2,8 kg. Obchod má současně v obecném poli „Hmotnost“ hodnoty 2,2 a 2,7 kg, ale v podrobnějším poli „Hmotnost chodítka“ uvádí stejně jako návody 2,3 a 2,8 kg. Pro naše srovnání používáme hodnoty z návodů; pokud je hmotnost rozhodující pro zvedání nebo převoz, ověřte si konkrétní provedení před pořízením. <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_ctyrbodove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA17 (PDF)</a> · <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_dvoukolove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA21 (PDF)</a>. <small>Podklady porovnány 3. 11. 2026.</small></p>

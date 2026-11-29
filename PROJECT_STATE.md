@@ -26,6 +26,8 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 - **Git merge / synchronizace není WordPress deploy**; pouze ověřený majitelův Deployer for Git. WPVibe nepoužívat.
 - Nedoložené hromadné 301/noindex/mazání 4 359 historických URL HOLD [#461](https://github.com/Rastty/zaprazi-2/issues/461).
 
+- Kandidát 0.8.260: tři datované příklady pronájmu NOANO a kontextové odkazy ze tří stávajících průvodců; bez nových affiliate pozic. Není zatím nasazeno.
+
 ## DALŠÍ PRIORITA
 1. Rozšířit existující nákupní/pronájemní cestu Mobility o ověřené alternativy; 0.8.259 akceptováno, další release může být připraven. GSC mergedDate 29. 11. pro 9 skutečně změněných průvodců; není to datum nasazení ani důkaz indexace. Nový deploy transport [#948](https://github.com/Rastty/zaprazi-2/issues/948) neautorizován; prosincová úhrada nesmí začít před 1. 12.
 2. Aktivovat/ověřit CJ property/PID a eHUB doménu, získat autorizovanou provizní evidenci; readiness není provize.

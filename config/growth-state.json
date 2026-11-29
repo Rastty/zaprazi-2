@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "metrics": {
     "organic_clicks_28d": 22,
     "organic_impressions_28d": 1896,
@@ -37,8 +37,8 @@
   "nodes": {
     "safety_qa": {
       "status": "verified",
-      "verifiedRelease": "0.8.255",
-      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/46150496858"
+      "verifiedRelease": "0.8.256",
+      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/46245103278"
     },
     "affiliate_audit": {
       "status": "in_progress",

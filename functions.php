@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.259' );
+  define( 'ZAPRAZI_RELEASE', '0.8.260' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => 'c7ebf4979fdd033da3194a386dab42310a9d69b0',
-    'src/mobility/offer-fit-gate.js' => '39a5c5e96db0d67c43271eaa0bd9c739abcd83f5',
+    'src/mobility/engine.js' => '854fb0c9b22f75062179ef0108480409e59b5801',
+    'src/mobility/offer-fit-gate.js' => '7b9daa4693cbfe9c1e49ff3f143dc28589c3ab09',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );
@@ -1348,7 +1348,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Chodítko na pojišťovnu v roce 2026: jak řešit ePoukaz, u koho ověřit úhradu a doplatek a proč nekupovat pomůcku předem. Praktický postup.';
   }
   if ( is_page( 'pujceni-choditka' ) ) {
-    return 'Půjčení chodítka nebo rollátoru: 8 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců, kauce, půjčovny podle města a porovnání nákladů s koupí.';
+    return 'Půjčení chodítka či rollátoru: 11 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců, kauce, půjčovny podle města a porovnání nákladů s koupí.';
   }
   if ( zaprazi_2_is_bathroom_page() ) {
     return 'Jak vybrat pomůcky do koupelny pro seniory: nástavec na WC, madlo, sprchovací či toaletní židli a sedátko do vany podle přesunu, prostoru a stability.';

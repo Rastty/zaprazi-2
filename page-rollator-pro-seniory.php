@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_259 */
+/* ZP_RELEASE_0_8_260 */
 /*
 Template Name: Zápraží — Rollátor pro seniory
 */
@@ -171,6 +171,7 @@ get_header();
         <a class="zp-btn" href="#poradce-rollator">Zjistit vhodný další krok</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#co-zmerit' ) ); ?>">Sedm měření před výběrem</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#rozpocet-pujceni-choditka' ) ); ?>">Spočítat půjčovné</a>
+        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#pujcovna-noano' ) ); ?>">Další tři příklady pronájmu u NOANO</a>
       </div>
       <p class="zp-disclaimer">Tento přehled je obecný; není potvrzením vhodnosti konkrétní pomůcky ani povolením použít sedátko bez posouzení rizika. Produkt a obchodní nabídka se zobrazují pouze ve stávajícím poradci po splnění jeho bezpečnostních podmínek.</p>
     </div>

@@ -3,6 +3,8 @@
 /*
 Template Name: Zápraží — Senior nemůže vstát z postele
 */
+$zp_bed_aid_date = current_time( 'Y-m-d' );
+$zp_bed_aid_prices_fresh = $zp_bed_aid_date >= '2026-11-29' && $zp_bed_aid_date <= '2026-12-29';
 get_header();
 ?>
 <main id="main-content" tabindex="-1">
@@ -19,9 +21,10 @@ get_header();
         <a class="zp-btn" href="#rozhodnuti-vstavani-postel">Co udělat teď podle situace</a>
         <a class="zp-text-link" href="#co-delat-postel">Rozlišit typ obtíží</a>
         <a class="zp-text-link" href="#kontroly-postele">Sedm věcí k ověření</a>
+        <a class="zp-text-link" href="#modely-madel-a-hrazd">5 příkladů madel a hrazd</a>
       </div>
       <p class="zp-muted-copy"><strong>Rychlá odpověď:</strong> Když senior nemůže vstát z postele, nejdřív zjistěte, zda se nedokáže posadit, zvednout ze sedu, nebo bezpečně pokračovat v chůzi. <strong>Při náhlém zhoršení nebo po pádu jej nezkoušejte zvedat silou</strong> a zajistěte potřebnou zdravotní pomoc. Při dlouhodobých obtížích proberte bezpečný přesun s odborníkem a připravte rozměry lůžka; madlo, hrazda ani polohovací postel nejsou automatickým řešením pro každého. <a class="zp-text-link" href="#rozhodnuti-vstavani-postel">Co udělat dnes podle situace</a> · <a class="zp-text-link" href="#kontroly-postele">Co doma ověřit</a>.</p>
-      <p class="zp-muted-copy zp-bed-hero-meta">Praktický průvodce pro rodiny · podklady zkontrolovány 25. 10. 2026 · bez dotazníku, ukládání zdravotních údajů a neověřených nákupních nabídek.</p>
+      <p class="zp-muted-copy zp-bed-hero-meta">Praktický průvodce pro rodiny · bezpečnostní podklady 25. 10. 2026 · katalogové srovnání doplněno 29. 11. 2026 · bez dotazníku, ukládání zdravotních údajů a neověřených nákupních nabídek.</p>
       </div>
     </div>
   </section>
@@ -186,6 +189,69 @@ get_header();
         </article>
       </div>
       <p class="zp-section-note"><strong>Důležitá bezpečnostní hranice:</strong> Regulátor MHRA a zdravotnické služby NHS upozorňují, že u madel i zábran k lůžku existují rizika zaklínění. Tento průvodce proto nezve k vlastní improvizované montáži a bez odborného posouzení neurčuje konkrétní výrobek ani rozměr nebezpečné mezery.</p>
+    </div>
+  </section>
+
+  <section id="modely-madel-a-hrazd" class="zp-section" aria-labelledby="modely-madel-nadpis">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Katalogové příklady pro odbornou konzultaci</p>
+      <h2 id="modely-madel-nadpis" class="zp-section-title">Madlo k posteli a hrazda pro vstávání: 5 konkrétních konstrukcí, rozměry a ceny</h2>
+      <p>Nejde o žebříček, doporučení k samostatné montáži ani potvrzení vhodnosti. Níže porovnáváme tři boční madla a dvě hrazdy. U některých výrobků není možné z veřejného katalogu zjistit všechny bezpečnostní parametry. Chybějící údaje nesmíme odhadovat. Pomůcka musí odpovídat konkrétnímu lůžku, matraci a schopnostem člověka. Při potřebě fyzického zvedání, nejistém přesunu či akutním zhoršení řešte nejprve odbornou pomoc.</p>
+      <div class="zp-resource-callout">
+        <h3>Než začnete porovnávat ceny</h3>
+        <p><strong>Madlo pro mobilitu není automaticky zábrana proti pádu.</strong> U obou konstrukcí může vzniknout nebezpečí zaklínění. Regulátor MHRA výslovně upozorňuje na riziko při nekompatibilním rámu, matraci nebo umístění a na zvláštní riziko u zmatených osob či lidí s omezenou schopností pohybu. Odborník musí posoudit celý systém, včetně pohybu polohovacího lůžka, měkké matrace a dalších pomůcek. <a class="zp-text-link" href="https://www.gov.uk/guidance/bed-rails-management-and-safe-use" target="_blank" rel="noopener noreferrer">Bezpečnostní pokyny MHRA</a> · <a class="zp-text-link" href="#kontroly-postele">Sedm kontrol před pořízením</a>.</p>
+      </div>
+      <nav aria-label="Skupiny pomůcek"><p><a class="zp-btn" href="#modely-bocnich-madel">Boční madla</a> <a class="zp-text-link" href="#modely-hrazd">Hrazdy</a> <a class="zp-text-link" href="#kompatibilita-madel">Kompatibilita a rozpočet</a></p></nav>
+      <h3 id="modely-bocnich-madel">Tři příklady bočních madel</h3>
+      <div class="zp-walker-compare-grid">
+        <article class="zp-walker-compare-card">
+          <h4>UNIZDRAV P4287</h4><p class="zp-walker-compare-model">Sklopné madlo upevňované popruhem k lůžku</p>
+          <?php if ( $zp_bed_aid_prices_fresh ) : ?><p><strong>899 Kč</strong> · katalogový snímek 29. 11. 2026.</p><?php else : ?><p>Cenu ověřte v aktuálním katalogu.</p><?php endif; ?>
+          <dl><div><dt>Výška × šířka × hloubka</dt><dd>44 × 57 × 50 cm</dd></div><div><dt>Rozsah nastavitelného popruhu</dt><dd>cca 290–560 cm</dd></div><div><dt>Nosnost podle katalogu</dt><dd>100 kg</dd></div><div><dt>Hmotnost</dt><dd>2 kg</dd></div><div><dt>Materiál konstrukce</dt><dd>Ocel</dd></div></dl>
+          <p>Rozměr 44 cm je katalogová výška madla, nikoli výška použitelného úchopu nad vaší matrací. Dodavatel uvádí připojení k lůžku a doplňkové upevnění k roštu. Samotná délka popruhu ani označení univerzální neprokazují bezpečné uchycení na konkrétní postel. U deklarované nosnosti si vyžádejte přesnou definici zatížení. Katalog navíc zmiňuje prevenci pádů, ale tento účel musí být zvlášť doložen pro přesnou sestavu, nelze jej odvodit z názvu výrobku.</p>
+          <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/4287/madlo-k-posteli-unizdrav" target="_blank" rel="noopener noreferrer">P4287 – parametry a způsob upevnění</a></p></details>
+        </article>
+        <article class="zp-walker-compare-card">
+          <h4>ELBUR ELB 117</h4><p class="zp-walker-compare-model">Odnímatelné madlo pro kompatibilní lůžka ELBUR</p>
+          <?php if ( $zp_bed_aid_prices_fresh ) : ?><p><strong>3 250 Kč</strong> · katalog DMA 29. 11. 2026.</p><?php else : ?><p>Cenu ověřte u dodavatele.</p><?php endif; ?>
+          <dl><div><dt>Upevnění</dt><dd>K rámu lůžka</dd></div><div><dt>Konstrukce</dt><dd>Odnímatelné madlo</dd></div><div><dt>Kombinace</dt><dd>Integrované postranice dle návodu</dd></div><div><dt>Nosnost a rozměry</dt><dd>Vyžádat pro přesný model a instalaci</dd></div></dl>
+          <p>Jde o příslušenství ELBUR, ne o obecné madlo pro každou postel. Například u PB 526 a PB 325-4 je ELB 117 uvedeno mezi katalogovými doplňky, ale to nenahrazuje ověření konkrétního výrobního provedení, místa upevnění a současného příslušenství. Pro odnímatelnost musí být zřejmé i správné zajištění před použitím.</p>
+          <details><summary>Katalogové podklady</summary><p><a class="zp-text-link" href="https://www.dmapraha.cz/elb-117_z26377/" target="_blank" rel="noopener noreferrer">DMA – ELB 117</a> · <a class="zp-text-link" href="https://www.dmapraha.cz/pb-526_z269/" target="_blank" rel="noopener noreferrer">PB 526, seznam příslušenství</a> · <a class="zp-text-link" href="https://www.dmapraha.cz/pb-325-4_z36733/" target="_blank" rel="noopener noreferrer">PB 325-4, seznam příslušenství</a></p></details>
+        </article>
+        <article class="zp-walker-compare-card">
+          <h4>ELBUR ELB 118</h4><p class="zp-walker-compare-model">Otočné a odnímatelné madlo pro kompatibilní lůžka ELBUR</p>
+          <?php if ( $zp_bed_aid_prices_fresh ) : ?><p><strong>3 600 Kč</strong> · katalog DMA 29. 11. 2026.</p><?php else : ?><p>Cenu ověřte u dodavatele.</p><?php endif; ?>
+          <dl><div><dt>Upevnění</dt><dd>K rámu lůžka</dd></div><div><dt>Aretace otočení</dt><dd>Po 90°</dd></div><div><dt>Konstrukce</dt><dd>Odnímatelné a odklopné</dd></div><div><dt>Nosnost a rozměry</dt><dd>Vyžádat pro přesný model a instalaci</dd></div></dl>
+          <p>Otočení pomůcky umožňuje změnit její polohu, ale samo o sobě neznamená bezpečnější přesun ani kompatibilitu s ELB 117. Před pořízením musí dodavatel potvrdit model lůžka, funkci aretace, povolené kombinace s postranicemi a průběh polohování. Nelze použít hodnoty jiného madla.</p>
+          <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://www.dmapraha.cz/elb-118_z30990/" target="_blank" rel="noopener noreferrer">DMA – ELB 118</a></p></details>
+        </article>
+      </div>
+      <h3 id="modely-hrazd">Dvě odlišné hrazdy s vlastní základnou</h3>
+      <p>Závěsný úchyt se používá jen v mezích dovoleného pohybu, úchopu a konstrukce. Není zvedákem pro přepravu člověka ani náhradou pevné opory při stání. Umístění pod lůžkem či vedle něj se musí prověřit podle návodu a skutečného prostoru, včetně nohou, koleček a pohyblivých částí.</p>
+      <div class="zp-walker-compare-grid zp-walker-compare-grid-two">
+        <article class="zp-walker-compare-card">
+          <h4>UNIZDRAV P2504</h4><p class="zp-walker-compare-model">Vzpřimovací hrazda se skládací základnou</p>
+          <p>Aktuální cenu ověřte u dodavatele; dostupný cenový snímek je starší.</p>
+          <dl><div><dt>Celková výška</dt><dd>186 cm</dd></div><div><dt>Šířka × hloubka</dt><dd>72 × 80 cm</dd></div><div><dt>Výška spodní konstrukce</dt><dd>35 cm</dd></div><div><dt>Nosnost v katalogu</dt><dd>75 kg</dd></div><div><dt>Hmotnost</dt><dd>12 kg</dd></div><div><dt>Úchyt</dt><dd>Výškově nastavitelný popruh</dd></div></dl>
+          <p>Hodnota 75 kg je uvedena jako nosnost konstrukce; neinterpretujeme ji jako doloženou maximální hmotnost uživatele ani jako povolení plného zavěšení. Výška spodní konstrukce 35 cm není univerzální minimální světlá výška pod postelí. Ověřte skutečnou geometrii při zasunutí a všech polohách.</p>
+          <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/2504/hrazda-pod-postel" target="_blank" rel="noopener noreferrer">P2504 – rozměry hrazdy</a></p></details>
+        </article>
+        <article class="zp-walker-compare-card">
+          <h4>GENEVA P0116</h4><p class="zp-walker-compare-model">Hrazda se závěsným posuvným úchytem</p>
+          <p>Aktuální cenu ověřte u dodavatele; dostupný cenový snímek je starší.</p>
+          <dl><div><dt>Celková výška</dt><dd>196 cm</dd></div><div><dt>Maximální šířka</dt><dd>82 cm</dd></div><div><dt>Výška držadla od podlahy</dt><dd>117 / 152 cm podle katalogu</dd></div><div><dt>Dolní spojovací tyčka</dt><dd>88 cm</dd></div><div><dt>Výška nožiček</dt><dd>10 cm</dd></div><div><dt>Hmotnost</dt><dd>17 kg</dd></div></dl>
+          <p><strong>Ověřit zatížení:</strong> katalog odlišuje údaj 80 kg zatížení a 130 kg hmotnosti pacienta. Tato dvě čísla nelze zaměnit ani převést na obecné pravidlo pro jinou hrazdu. Vyžádejte si písemné vysvětlení výrobce k zatížení a zamýšlenému použití; do té doby nelze z údajů určit individuální vhodnost.</p>
+          <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/116/zavesna-hrazda-k-posteli-geneva" target="_blank" rel="noopener noreferrer">GENEVA P0116 – rozměry a omezení</a></p></details>
+        </article>
+      </div>
+      <p class="zp-muted-copy">Katalogové údaje načteny 29. 11. 2026. Ceny z aktuálně načtených snímků se po 29. 12. 2026 skryjí; nepotvrzují dostupnost, cenu dopravy, individuální úhradu ani vhodnost. Starší cenové údaje u hrazd nejsou zobrazeny. Odkazy slouží jako zdroj technických podkladů, nikoli affiliate nabídka. Vlastní praktický test modelů není doložen.</p>
+      <h3 id="kompatibilita-madel">Jak se rozhodnout podle rámu, matrace a místa u postele?</h3>
+      <p>Představte si postel s matrací, která byla vyměněna za vyšší antidekubitní model. Změní se poloha úchopu vůči člověku i mezery u madla. Ani pokud zůstává postel stejná, předchozí ověření sestavy už nemusí platit. Výrobce či odborník musí znovu posoudit skutečné kombinace a polohy; nesnažte se mezery vyplnit polštářem nebo přidat improvizované upevnění. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/antidekubitni-matrace-na-polohovaci-postel/#srovnani-matraci' ) ); ?>">Porovnat konstrukce antidekubitních matrací</a>.</p>
+      <p>Pokud je u stěny volný prostor 75 cm, základna P2504 má podle katalogu šířku 72 cm, rozdíl je tedy pouhé 3 cm. U GENEVA katalog uvádí maximální šířku 82 cm, tedy o 7 cm více než tento prostor. Jde pouze o geometrické porovnání, nikoli doporučenou rezervu, potvrzení orientace základny nebo důkaz, že se výrobek vejde pod postel. Rozměry je třeba ověřit na skutečném místě, zvlášť pokud se lůžko pohybuje nebo má kolečka.</p>
+      <h3>Kolik zaplatíte za celé řešení?</h3>
+      <?php if ( $zp_bed_aid_prices_fresh ) : ?><p>Z uvedených snímků vychází rozdíl mezi ELB 117 a ELB 118 na 350 Kč. Nejde o zaměnitelné modely a cena nemá rozhodovat o kompatibilitě. U ostatních konstrukcí nelze cenu samotného výrobku porovnávat bez potřebných montážních služeb.</p><?php endif; ?>
+      <p>Hypotetický rozpočet: pomůcka 3 000 Kč, doprava 300 Kč a odborná montáž s kontrolou 900 Kč znamenají celkových 4 200 Kč. Jde o příklad součtu, ne potvrzenou cenu instalace. Zeptejte se i na demontáž, případné náhradní díly, kontrolu po výměně matrace a podmínky vrácení. Nárok na úhradu se musí posoudit podle konkrétní pomůcky; není automatický.</p>
+      <p><a class="zp-btn" href="#kontroly-postele">Připravit sedm údajů pro odborníka</a> <a class="zp-text-link" href="<?php echo esc_url( home_url( '/polohovaci-postel/#srovnani-polohovacich-posteli' ) ); ?>">Pokud řešíte výšku lůžka, porovnat polohovací postele</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/polohovaci-postel-na-pojistovnu/#porovnani-pujceni-postele' ) ); ?>">Prověřit půjčení celého lůžka</a></p>
     </div>
   </section>
 

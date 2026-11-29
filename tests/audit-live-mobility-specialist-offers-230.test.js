@@ -1,8 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import vm from "node:vm";
 import {
-  SPECIALISTS, assertSpecialistOffer
+  SPECIALISTS, assertSpecialistOffer, observe
 } from "../scripts/audit-live-mobility-specialist-offers-230.mjs";
 
 function goodSnapshot(spec, phase = "locked", stale = true) {
@@ -59,3 +60,35 @@ test("production-only Chrome gate is wired; no WordPress or merchant write actio
   const script = readFileSync(new URL("../scripts/audit-live-mobility-specialist-offers-230.mjs", import.meta.url), "utf8");
   assert.doesNotMatch(script, /request\.post\(|fetch\([^)]*method\s*:\s*["']POST|(?:\.click|goto)\([^)]*merchant/i);
 });
+
+// Exercise the actual browser callback, with the DOM order introduced in 0.8.259.
+// A price snapshot and a stale warning are not the catalogue purchase/insurer note.
+for (const spec of SPECIALISTS) {
+  test(`${spec.id}: dated price paragraph cannot mask or replace the exact merchant note`, async () => {
+    const fakePage = (mode) => ({
+      evaluate(fn, args) {
+        const snapshot = { textContent: "1 990 Kč · katalogový snímek 29. 11. 2026" };
+        const warning = { textContent: "Nabídka nebyla ověřena; prověřte úhradu pojišťovnou." };
+        const note = { textContent: mode === "wrong" ? "Jiná možnost úhrady pojišťovnou." : args.note };
+        const notes = mode === "absent" ? [] : [note];
+        const offer = {
+          querySelectorAll(selector) {
+            if (selector === ".zp-offer > p") return [snapshot, ...notes, warning];
+            if (selector === ".zp-offer > p:not([data-zp-merchant-snapshot]):not(.zp-stale-evidence)") return notes;
+            return [];
+          },
+          querySelector(selector) { return selector === ".zp-offer > p" ? snapshot : null; }
+        };
+        const gate = { querySelector: () => offer, getAttribute: () => null, querySelectorAll: () => [] };
+        const card = { querySelector: selector => selector === ".zp-mobility-fit-gate" ? gate : null };
+        const root = { querySelectorAll: () => [card] };
+        return vm.runInNewContext(`(${fn.toString()})(args)`, {
+          args, document: { getElementById: () => root }, window: {}
+        });
+      }
+    });
+    assert.equal((await observe(fakePage("correct"), spec)).merchantNote, true);
+    assert.equal((await observe(fakePage("absent"), spec)).merchantNote, false);
+    assert.equal((await observe(fakePage("wrong"), spec)).merchantNote, false);
+  });
+}

@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_258
+// ZP_RELEASE_0_8_259
 import { recommendBathroom } from "../../src/bathroom/engine.js";
 import { getBathroomProducts } from "../../src/bathroom/catalog.js";
 import { renderBathroomAcquisition } from "../../src/bathroom/acquisition-view.js";
@@ -98,9 +98,9 @@ if (form && result && submitButton && errorBox) {
         ${allowOffer ? `
           <div class="zp-offer"><small class="zp-affiliate-policy">Výběr produktu se neřídí výší provize.</small>
             <strong>${escapeHtml(offer.merchantName)}</strong>
+            ${renderBathroomOfferFreshness(offer, escapeHtml)}
             <a class="zp-link-btn" data-zp-shower-merchant-link="1" href="${escapeHtml(resolvedUrl)}" target="_blank" rel="${affiliateUrl ? "noopener nofollow sponsored" : "noopener nofollow"}">${affiliateUrl ? "Zobrazit cenu a dostupnost" : "Zobrazit produkt a dostupnost"}</a>
             ${affiliateUrl ? '<small class="zp-affiliate-label">Partnerský odkaz</small>' : ""}
-            ${renderBathroomOfferFreshness(offer, escapeHtml)}
           </div>
         ` : '<p class="zp-disclaimer">Obchodní odkaz zatím není další krok. Nejdřív dokončete uvedenou bezpečnostní nebo rozměrovou kontrolu.</p>'}
       </article>

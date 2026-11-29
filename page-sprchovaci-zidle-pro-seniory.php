@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_258 */
+/* ZP_RELEASE_0_8_259 */
 /*
 Template Name: Zápraží — Sprchovací židle pro seniory
 */
@@ -15,7 +15,7 @@ get_header();
         <a class="zp-btn" href="#poradce-sprchovaci-zidle">Spustit poradce</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Jak funguje pojišťovna</a>
         <a class="zp-text-link" href="#bezpecne-sprchovani-v-sede">Co ověřit před výběrem</a>
-        <a class="zp-text-link" href="#srovnani-sprchovacich-zidli">Srovnat 3 modely židlí</a>
+        <a class="zp-text-link" href="#srovnani-sprchovacich-zidli">Srovnat modely a ceny židlí</a>
         <a class="zp-text-link" href="#pujceni-sprchovaci-zidle">Ceny a půjčovny sprchovacích židlí</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-sprcha' ) ); ?>">Změřit sprchový kout pro židli</a>
       </div>
@@ -119,25 +119,38 @@ get_header();
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P2062</h3>
           <p class="zp-walker-compare-model">S opěradlem a područkami</p>
+          <p><strong>1 618 Kč</strong> · katalogová cena 29. 11. 2026</p>
           <dl><div><dt>Půdorys (š × h)</dt><dd>55 × 48 cm</dd></div><div><dt>Výška sedu</dt><dd>38–50,5 cm</dd></div><div><dt>Sedák</dt><dd>40 × 33 cm</dd></div><div><dt>Nosnost</dt><dd>136 kg</dd></div><div><dt>Hmotnost</dt><dd>3,1 kg</dd></div></dl>
           <p>Boční opory a opěradlo jsou součástí tohoto modelu. Je to stávající kandidát poradce; konkrétní použití vyžaduje kontrolu rozměrů, přesunu a podkladu.</p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P4947</h3>
           <p class="zp-walker-compare-model">Výškově nastavitelná s opěradlem</p>
-          <dl><div><dt>Půdorys (š × h)</dt><dd>50,5 × 44 cm</dd></div><div><dt>Výška sedu</dt><dd>35–45 cm</dd></div><div><dt>Sedák</dt><dd>50 × 30 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Hmotnost</dt><dd>2,5 kg</dd></div></dl>
-          <p>Katalog uvádí nižší výšku sedu a menší celkovou šířku než u P2062. Nižší sed ani opěradlo neřeší samo o sobě obtížné vstávání. Funkci opor ověřte v návodu.</p>
+          <p><strong>1 166 Kč</strong> · katalogová cena 29. 11. 2026</p>
+          <dl><div><dt>Půdorys (š × h)</dt><dd>50,5 × 43 cm</dd></div><div><dt>Výška sedu</dt><dd>34–44 cm</dd></div><div><dt>Sedák</dt><dd>50 × 30,5 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Hmotnost</dt><dd>2,5 kg</dd></div></dl>
+          <p>Katalog uvádí nižší rozsah výšky sedu a menší celkovou šířku než u P2062. Starší hodnoty se mírně liší: hloubka 44 cm, výška sedu 35–45 cm, sedák 50 × 30 cm. Výše uvádíme aktuálně zobrazené údaje; skutečný kus a funkci opor potvrďte u dodavatele. Nižší sed ani opěradlo neřeší samo o sobě obtížné vstávání.</p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P4948</h3>
           <p class="zp-walker-compare-model">Skládací konstrukce</p>
+          <p><strong>928 Kč</strong> · katalogová cena 29. 11. 2026</p>
           <dl><div><dt>Půdorys (š × h)</dt><dd>48,5 × 38 cm</dd></div><div><dt>Výška sedu</dt><dd>48 cm</dd></div><div><dt>Sedák</dt><dd>48,5 × 29 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Hmotnost</dt><dd>3 kg</dd></div></dl>
-          <p>Úspornější půdorys v rozloženém stavu; katalog uvádí pevnou výšku sedu 48 cm. Před použitím ověřte způsob zajištění konstrukce a prostor pro všechny opěrné body. Dostupnost ověřte zvlášť.</p>
+          <p>Úspornější půdorys v rozloženém stavu; katalog uvádí pevnou výšku sedu 48 cm. Před použitím ověřte způsob zajištění konstrukce a prostor pro všechny opěrné body. Při kontrole 29. 11. katalog uváděl „Zboží je na cestě“. Termín dodání není potvrzen; neplánujte na této informaci nezbytnou hygienu po propuštění.</p>
         </article>
       </div>
-      <p class="zp-muted-copy">Technické podklady načtené 28. 11. 2026 z katalogu UNIZDRAV: <a class="zp-text-link" href="https://unizdrav.cz/zbozi/2062/sprchovaci-zidle-s-ruckami" target="_blank" rel="noopener noreferrer">P2062</a> · <a class="zp-text-link" href="https://unizdrav.cz/zbozi/4947/sprchovaci-zidle-unizdrav" target="_blank" rel="noopener noreferrer">P4947</a> · <a class="zp-text-link" href="https://unizdrav.cz/zbozi/4948/skladaci-zidle-do-sprchy-unizdrav" target="_blank" rel="noopener noreferrer">P4948</a>. Starší kopie katalogu nejsou důkaz aktuální ceny, skladu nebo konkrétní dodávky. Odkazy jsou zdroje údajů bez affiliate provize. Modely P4947 a P4948 jsou pouze srovnávací příklady, nejsou přidané mezi ověřené nákupní kandidáty poradce.</p>
+      <p class="zp-muted-copy">Technické podklady a ceny znovu načtené 29. 11. 2026 z katalogu UNIZDRAV: <a class="zp-text-link" href="https://unizdrav.cz/zbozi/2062/sprchovaci-zidle-s-ruckami" target="_blank" rel="noopener noreferrer">P2062</a> · <a class="zp-text-link" href="https://unizdrav.cz/zbozi/4947/sprchovaci-zidle-unizdrav" target="_blank" rel="noopener noreferrer">P4947</a> · <a class="zp-text-link" href="https://unizdrav.cz/zbozi/4948/skladaci-zidle-do-sprchy-unizdrav" target="_blank" rel="noopener noreferrer">P4948</a>. Ceny jsou časově označené katalogové snímky včetně DPH, nikoli nabídky v reálném čase; potvrďte aktuální cenu, sklad, dopravu a konkrétní dodávku. Odkazy jsou zdroje údajů bez affiliate provize. Modely P4947 a P4948 jsou pouze srovnávací příklady, nejsou přidané mezi ověřené nákupní kandidáty poradce.</p>
+      <div class="zp-panel" id="sprchovaci-zidle-3v1">
+        <h3>Čtvrtý příklad: UNIZDRAV P4003 — sprchovací židle 3 v 1</h3>
+        <p><strong>2 261 Kč</strong> · katalogová cena 29. 11. 2026. Výrobce/prodejce uvádí tři způsoby sestavení, opěradlo, područky a výškově nastavitelné nohy.</p>
+        <dl class="zp-catalog-facts"><div><dt>Celková výška</dt><dd>71–86 cm</dd></div><div><dt>Výška sedu</dt><dd>39–54 cm</dd></div><div><dt>Sedák</dt><dd>50 × 30 cm</dd></div><div><dt>Nosnost</dt><dd>150 kg</dd></div><div><dt>Hmotnost</dt><dd>3,2 kg</dd></div><div><dt>Celkový půdorys</dt><dd>V dostupné tabulce neuveden</dd></div></dl>
+        <p><strong>Než ji zařadíte do výběru:</strong> potvrďte rozteč a skutečné rozměry nohou, nejširší místo sestavy a povolenou konfiguraci podle návodu. Název 3 v 1 neznamená automaticky možnost bezpečného přesunu přes okraj vany. P4003 není ověřený nákupní kandidát poradce. <a class="zp-text-link" href="https://unizdrav.cz/zbozi/4003/sprchovaci-zidle-3-v-1" target="_blank" rel="noopener noreferrer">Katalog P4003</a>.</p>
+      </div>
       <h3>Jak velký rozdíl udělá skládací konstrukce v malém koutě?</h3>
       <p>V modelovém prostoru s rovnou využitelnou plochou 60 × 60 cm zabírá P2062 katalogově 55 × 48 cm: geometrický rozdíl je jen 5 cm na šířku a 12 cm do hloubky. P4948 zabírá 48,5 × 38 cm, rozdíl je 11,5 cm a 22 cm. Ani druhá hodnota neprokazuje bezpečné použití. Prostor pro chodidla, dveře, pohyb těla a skutečnou polohu nohou židle se musí posoudit samostatně.</p>
+      <h3>Jak porovnat cenu, když potřebujete židli jen dočasně?</h3>
+      <p>Rozdíl mezi katalogovou cenou P2062 a P4947 je 452 Kč; P4003 je o 643 Kč dražší než P2062. Levnější výrobek ale nemusí nabídnout potřebné područky, rozsah nastavení nebo nosnost. U skládací P4948 navíc aktuálně není potvrzený termín dodávky. Nejde o pořadí podle kvality ani o slevu za srovnatelnou náhradu.</p>
+      <p>Podle ceníku RehaKomp níže vychází pronájem sedačky s opěradlem při sazbě 360 Kč za měsíc na 360 Kč za jeden a 1 080 Kč za tři měsíce. Za šest měsíců jde o 2 160 Kč bez dalších poplatků, tedy více než historická pořizovací cena P2062. Nejde ale o potvrzení, že v půjčovně dostanete stejný model nebo stejně vybavenou židli. Připočtěte dopravu oběma směry a služby; vratnou kauci evidujte odděleně.</p>
+      <p><a class="zp-text-link" href="#pujceni-sprchovaci-zidle">Porovnat ceníky půjčoven</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Prověřit úhradu před objednáním</a></p>
       <h3>Kdy pozastavit porovnávání ceny?</h3>
       <ul class="zp-checklist">
         <li><strong>Opory:</strong> pokud člověk potřebuje oporu rukama při přesunu, nepovažujte výrobek bez potvrzené funkce madel za rovnocenný.</li>
@@ -146,7 +159,7 @@ get_header();
         <li><strong>Sklad a předání:</strong> potvrďte přesný kód, aktuální dostupnost, návod, cenu včetně dopravy a podmínky vrácení. Skládací model neznamená automaticky skladovou dostupnost.</li>
       </ul>
       <div class="zp-hero-actions">
-        <a class="zp-btn" href="#poradce-sprchovaci-zidle">Ověřit bezpečný typ v poradci</a>
+        <a class="zp-btn" href="#poradce-sprchovaci-zidle">Ověřit vhodnost židle před výběrem nabídky</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchova-zidle-maly-kout-80x80/#sedm-mereni-sprchy' ) ); ?>">Změřit malý sprchový kout</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Prověřit úhradu před nákupem</a>
       </div>

@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_258 */
+/* ZP_RELEASE_0_8_259 */
 /*
 Template Name: Zápraží — Schody pro seniora doma
 */
@@ -15,10 +15,11 @@ get_header();
         <a class="zp-btn" href="#plan-schody">Začít bezpečným plánem</a>
         <a class="zp-text-link" href="#co-zmerit-schody">Sedm kontrol před objednávkou</a>
         <a class="zp-text-link" href="#srovnani-pomucek-na-schody">Porovnat sedačku, plošinu a schodolez</a>
+        <a class="zp-text-link" href="#pujceni-schodolezu">Ceny půjčení schodolezu</a>
         <a class="zp-text-link" href="#prispevek-schody">Ověřit možnost příspěvku</a>
       </div>
       <p class="zp-guide-quick-answer"><strong>Rychlá odpověď:</strong> Při nejistém pohybu nejdřív zajistěte bezpečný přístup. Pro pravidelnou cestu mezi patry se podle možností přesednutí a stavebních podmínek prověřuje sedačka či plošina; mobilní schodolez vyžaduje ověřenou obsluhu. <a class="zp-text-link" href="#srovnani-pomucek-na-schody">Porovnat řešení</a>.</p>
-      <p class="zp-muted-copy">Praktický návod pro rodiny · 22. 10. 2026 · bez dotazníku, diagnózy, ukládání údajů či prodejních nabídek.</p>
+      <p class="zp-muted-copy">Praktický návod pro rodiny · 22. 10. 2026 · půjčovní srovnání doplněno 29. 11. 2026 · bez dotazníku, diagnózy, ukládání údajů či prodejních nabídek.</p>
     </div>
   </section>
 
@@ -31,6 +32,7 @@ get_header();
           <li><a href="#situace-schody">Řešení podle překážky</a></li>
           <li><a href="#srovnani-pomucek-na-schody">Sedačka, plošina, schodolez</a></li>
           <li><a href="#co-zmerit-schody">Podklady pro zaměření</a></li>
+          <li><a href="#pujceni-schodolezu">Ceníky půjčoven schodolezů</a></li>
           <li><a href="#prispevek-schody">Cena a příspěvek</a></li>
           <li><a href="#zdroje-schody">Oficiální a technické zdroje</a></li>
         </ol>
@@ -75,7 +77,7 @@ get_header();
           <h3>Několik stupňů u vstupních dveří</h3>
           <p>Zapište počet a rozměry stupňů, místo před dveřmi, podklad, počasí a potřebný způsob pohybu. Zábradlí, technicky navržená rampa či plošina mohou řešit jiné potřeby. <strong>Neurčujte délku ani sklon rampy odhadem</strong> a neprovádějte neověřenou instalaci pro vozík.</p>
           <p><a class="zp-text-link" href="#co-zmerit-schody">Připravit technické podklady</a></p>
-          <p>Je překážkou jediný stupeň u vstupních dveří? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#mereni-rampy-schod' ) ); ?>">Sedm měření a příklady sklonu pro konkrétní rampu</a>.</p>
+          <p>Je překážkou jediný stupeň u vstupních dveří? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#mereni-rampy-schod' ) ); ?>">Sedm měření a příklady sklonu pro konkrétní rampu</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#srovnani-ramp-na-schod' ) ); ?>">Pět katalogových příkladů nájezdových ramp</a>.</p>
         </article>
         <article class="zp-decision-card">
           <h3>Každý den do patra domu</h3>
@@ -141,6 +143,73 @@ get_header();
     </div>
   </section>
 
+
+  <section id="pujceni-schodolezu" class="zp-section zp-section-soft" aria-labelledby="pujceni-schodolezu-nadpis">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Krátkodobá potřeba · půjčení místo koupě</p>
+      <h2 id="pujceni-schodolezu-nadpis" class="zp-section-title">Kolik stojí půjčení schodolezu? Čtyři příklady ceníků a náklady na 1–3 měsíce.</h2>
+      <p>Potřebujete po návratu z nemocnice dočasně vyřešit schody? Pronájem může omezit počáteční investici, pokud poskytovatel potvrdí konkrétní zařízení, schodiště, kompatibilní vozík nebo sedačku a bezpečnou obsluhu. Není to univerzální cesta k samostatnému vstupu do domu.</p>
+      <p class="zp-disclaimer">Ceníky a technické údaje byly čteny 29. 11. 2026 z veřejných stránek poskytovatelů; zdrojové výpisy mohou být starší. Jde o nezávazné historické příklady, nikoli nabídky Zápraží, potvrzený sklad či rezervaci. Před rozhodnutím si vyžádejte aktuální celkovou cenu včetně DPH, dopravy oběma směry a všech poplatků.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>Schodolezy CZ · celá ČR</h3>
+          <p><strong>3 025 Kč za první měsíc</strong> včetně uvedené DPH a zaškolení, bez dopravy.</p>
+          <dl class="zp-catalog-facts"><div><dt>14 dní včetně zaškolení a DPH</dt><dd>2 299 Kč + doprava</dd></div><div><dt>Každý další měsíc</dt><dd>2 420 Kč včetně DPH</dd></div><div><dt>Kauce</dt><dd>Ve zkoumaném ceníku nezjištěna</dd></div></dl>
+          <p>Půjčovna uvádí kolečková i pásová zařízení. Potvrďte typ, termín, dopravu a podmínky vrácení. Výpočet: (2 000 + 500) × 1,21.</p>
+          <p><a class="zp-text-link" href="https://www.schodolezy-cr.cz/schodolez-pujcovna" target="_blank" rel="noopener noreferrer">Ceník a technické příklady Schodolezy CZ</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>Schodolez.eu · ČR a Slovensko</h3>
+          <p><strong>2 500 Kč za měsíc</strong> + doprava.</p>
+          <dl class="zp-catalog-facts"><div><dt>Zaškolení</dt><dd>V uvedeném tarifu bez příplatku</dd></div><div><dt>Kauce</dt><dd>Podle poskytovatele bez kauce</dd></div><div><dt>Typ</dt><dd>Kolečkový nebo pásový, dle ověření</dd></div></dl>
+          <p>Zeptejte se na konkrétní zapůjčený stroj, kompatibilitu, servis a dopravu při vrácení. Zveřejněné podmínky odpočtu části nájmu při pozdější koupi neznamenají automatickou slevu pro každého.</p>
+          <p><a class="zp-text-link" href="https://schodolez.eu/pujcovna/" target="_blank" rel="noopener noreferrer">Podmínky půjčovny Schodolez.eu</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>AKTIV · kód PUJC024</h3>
+          <p><strong>1 600 Kč za měsíc</strong> včetně uvedené DPH.</p>
+          <dl class="zp-catalog-facts"><div><dt>Vratná kauce</dt><dd>5 000 Kč</dd></div><div><dt>Uvedená cena přepravy</dt><dd>1 500 Kč po ČR; Písecko a Strakonicko 1 000 Kč</dd></div><div><dt>Zaškolení</dt><dd>Cenu a podmínky potvrdit</dd></div><div><dt>Dostupnost</dt><dd>Ve výpisu na dotaz</dd></div></dl>
+          <p>Konkrétní model není přiřazen k tomuto půjčovnímu kódu. Ověřte ho předem; cenu jedné přepravy nelze bez potvrzení považovat za cenu obou cest.</p>
+          <p><a class="zp-text-link" href="https://www.aktiv.cz/pujcovna-zdravotnich-pristroju/pujceni-schodolez/" target="_blank" rel="noopener noreferrer">Ceník AKTIV</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>AVZ servis · Praha</h3>
+          <p><strong>2 500 Kč za měsíc</strong> za kolečkový či pásový schodolez podle ceníku od 1. 4. 2025.</p>
+          <dl class="zp-catalog-facts"><div><dt>Kolečkový včetně vozíku</dt><dd>2 700 Kč / měsíc</dd></div><div><dt>Kauce</dt><dd>2 500 Kč, s vozíkem 2 700 Kč</dd></div><div><dt>Školení</dt><dd>300 Kč</dd></div><div><dt>Dovoz</dt><dd>18 Kč/km, nejméně 500 Kč</dd></div></dl>
+          <p>Historický ceník uvádí i krátké zápůjčky za 300 Kč/den s minimálním půjčovným 600 Kč. Potvrďte platnost, DPH, typ stroje a obě cesty.</p>
+          <p><a class="zp-text-link" href="https://www.avzservis.cz/cenik-pujcovna" target="_blank" rel="noopener noreferrer">Ceník AVZ (PDF)</a></p>
+        </article>
+      </div>
+      <h3>Rozpočet: jeden nebo tři měsíce?</h3>
+      <p>Níže je prostý součet poplatků za nájem a uvedené jednorázové školení. Model předpokládá nezměněné tarify a žádné další školení. Doprava, případné další poplatky ani neznámé položky nejsou započtené. Nejde o porovnání totožných zařízení.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h4>Schodolezy CZ</h4><p>1 měsíc: <strong>3 025 Kč</strong><br>3 měsíce: <strong>7 865 Kč</strong><br>Uvedené školení a DPH zahrnuty, doprava a případná kauce nezjištěny.</p></article>
+        <article class="zp-decision-card"><h4>Schodolez.eu</h4><p>1 měsíc: <strong>2 500 Kč</strong><br>3 měsíce: <strong>7 500 Kč</strong><br>Bez kauce podle zveřejněných podmínek, doprava zvlášť.</p></article>
+        <article class="zp-decision-card"><h4>AKTIV</h4><p>1 měsíc: <strong>1 600 Kč</strong><br>3 měsíce: <strong>4 800 Kč</strong><br>Jde jen o nájem. Pro první měsíc potřebujete minimálně 6 600 Kč včetně kauce, bez dopravy a dalších služeb.</p></article>
+        <article class="zp-decision-card"><h4>AVZ · bez vozíku</h4><p>1 měsíc: <strong>2 800 Kč</strong><br>3 měsíce: <strong>7 800 Kč</strong><br>Včetně jednoho školení. Počáteční výdaj 5 300 Kč včetně kauce, bez dopravy.</p></article>
+      </div>
+      <p class="zp-disclaimer">Kauce není čistý náklad, pokud se vrátí celá. Rozpočet není doporučení nejlevnějšího poskytovatele: nejprve musí být potvrzené bezpečné použití. Schodolez nepoužívejte bez potřebného zaškolení a ověření schodiště.</p>
+      <h3>Jak se liší konkrétní schodolezy v půjčovně?</h3>
+      <p>Čtyři katalogové příklady od Schodolezy CZ ukazují, proč nelze objednat jen podle ceny nebo samotné nosnosti. Údaje o zatížení a manipulačním prostoru nejsou univerzální pro všechny sestavy.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h4>Liftkar PT Outdoor 120</h4><p>Zařízení s vlastním sedátkem. Katalogová hmotnost 34 kg, nosnost 120 kg, uvedený minimální prostor pro otočení 80 × 90 cm. Prověřte bezpečné přesednutí a prostor pro obsluhu.</p></article>
+        <article class="zp-decision-card"><h4>Liftkar PT Uni 130</h4><p>Pro přepravu kompatibilního mechanického vozíku. Hmotnost 27,6 kg, šířka platformy 760 mm, uvedený prostor 110 × 90 cm, nosnost 130 kg. Ověřte přesný vozík a způsob započtení hmotnosti sestavy.</p></article>
+        <article class="zp-decision-card"><h4>Liftkar PT Plus</h4><p>Provedení s vlastním připojitelným křeslem. Katalog uvádí nosnost 115 kg a prostor 90 × 90 cm. Vyžádejte si potvrzení rozměrů úplné sestavy a bezpečného přesunu do křesla.</p></article>
+        <article class="zp-decision-card"><h4>Jolly Standard</h4><p>Pásové zařízení pro rovná schodiště. Hmotnost 52 kg, nosnost 130 kg včetně vozíku, uvedený prostor 110 × 110 cm. Pro točité schodiště tato varianta podle dodavatele není určena.</p></article>
+      </div>
+      <p class="zp-muted-copy"><a class="zp-text-link" href="https://www.schodolezy-cr.cz/schodolez-pujcovna" target="_blank" rel="noopener noreferrer">Zdroj katalogových údajů všech čtyř modelů</a>. Nejde o nezávislé zkoušky ani potvrzení konkrétní nabídky.</p>
+      <h3>Co se zeptat před telefonátem do půjčovny</h3>
+      <ol class="zp-guide-steps">
+        <li>Je možné předem odborně prověřit všechna ramena schodiště, podesty a přístup ke dveřím?</li>
+        <li>Jaký konkrétní stroj a vozík či sedačka budou předány, jak je definovaná nosnost a jak se prokáže kompatibilita?</li>
+        <li>Kdo zaškolí obsluhu na místě, kdo bude pomáhat při každé cestě a jak se řeší porucha?</li>
+        <li>Kolik zaplatíte celkem za požadované období, včetně DPH, dopravy tam i zpět, školení a kauce? Jak probíhá ukončení nájmu?</li>
+      </ol>
+      <p>Pokud jde jen o plánovanou cestu k lékaři, zvažte raději ověřenou dopravu s potřebnou asistencí než dlouhý pronájem. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/prevoz-seniora-k-lekari/#vyber-dopravy' ) ); ?>">Porovnat možnosti převozu k lékaři</a>.</p>
+      <p><a class="zp-btn" href="#co-zmerit-schody">Připravit rozměry schodiště</a> · <a class="zp-text-link" href="#prispevek-schody">Prověřit možnosti financování</a></p>
+    </div>
+  </section>
+
   <section id="co-zmerit-schody" class="zp-section">
     <div class="zp-wrap">
       <p class="zp-kicker">Kontrolní seznam pro technika a rodinu</p>
@@ -167,7 +236,7 @@ get_header();
       <div class="zp-decision-grid">
         <article class="zp-decision-card">
           <h3>Krátkodobé řešení</h3>
-          <p>Máte-li potvrzený vhodný typ zařízení, lze se ptát specializovaného poskytovatele na půjčení, potřebné zaškolení, dovoz a vyzkoušení konkrétního schodiště. Nejdřív ověřte reálnou proveditelnost, teprve potom cenu.</p>
+          <p>Máte-li potvrzený vhodný typ zařízení, lze se ptát specializovaného poskytovatele na půjčení, potřebné zaškolení, dovoz a vyzkoušení konkrétního schodiště. Nejdřív ověřte reálnou proveditelnost, teprve potom cenu. <a href="#pujceni-schodolezu">Porovnat konkrétní půjčovny a náklady</a>.</p>
         </article>
         <article class="zp-decision-card">
           <h3>Dlouhodobá úprava</h3>

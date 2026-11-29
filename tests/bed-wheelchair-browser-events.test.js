@@ -9,7 +9,7 @@ import { getWheelchairProducts } from "../src/wheelchair/catalog.js";
 import { previewAdjustableBed, previewWheelchair } from "../src/decision/product-preview.js";
 import { merchantOfferPresentation } from "../src/evidence/freshness.js";
 
-function create(kind, now = "2026-11-18T12:00:00Z") {
+function create(kind, now = "2026-11-29T12:00:00Z") {
   const prefix=kind==="bed"?"bed":"wheelchair";
   const isWheelchair=kind==="wheelchair";
   const requiredAttr=isWheelchair?"zpWheelchairRequired":"zpBedRequired";
@@ -106,21 +106,26 @@ function create(kind, now = "2026-11-18T12:00:00Z") {
 
 for(const kind of ["bed","wheelchair"]){
   test(kind+" displays stale merchant evidence only after actual fit completion",()=>{
-    const h=create(kind);
+    const h=create(kind,"2026-12-30T12:00:00Z");
     h.submitButton.click();
-    assert.doesNotMatch(h.preview.innerHTML,/data-zp-offer-freshness|merchant-link/);
+    assert.doesNotMatch(h.preview.innerHTML,/data-zp-offer-freshness|merchant-link|data-zp-merchant-snapshot/);
     for(const name of h.fitFields)
       h.form.change(name,name==="wheelType"?"pneumatic":name==="seatWidthVariant"?"48":"yes");
     h.submitButton.click();
     assert.match(h.result.innerHTML,/data-zp-offer-freshness="stale"/);
     assert.match(h.result.innerHTML,/30 dnech znovu ověřena/);
     assert.match(h.result.innerHTML,/data-zp-.*merchant-link/);
-    const early=create(kind,"2026-10-17T12:00:00Z");
+    assert.doesNotMatch(h.result.innerHTML,/data-zp-merchant-snapshot/);
+    const early=create(kind,"2026-11-29T12:00:00Z");
     early.submitButton.click();
     for(const name of early.fitFields)
       early.form.change(name,name==="wheelType"?"pneumatic":name==="seatWidthVariant"?"48":"yes");
     early.submitButton.click();
     assert.doesNotMatch(early.result.innerHTML,/data-zp-offer-freshness/);
+    assert.match(early.result.innerHTML,/data-zp-merchant-snapshot="1"/);
+    assert.match(early.result.innerHTML,kind==="bed"?/20\s441 Kč/:/3\s610 Kč/);
+    assert.match(early.result.innerHTML,/29\. 11\. 2026/);
+    assert.match(early.result.innerHTML,/Prodejce tehdy uváděl skladem/);
   });
   test(kind+" first click reveals actual model, not merchant link",()=>{
     const h=create(kind);
@@ -212,6 +217,8 @@ test("Hospital capacity confirmation is relevant, optional for CLASSIC but manda
   h.form.change("userCapacityVerified","yes");
   h.submitButton.click();
   assert.match(h.result.innerHTML,/data-zp-bed-merchant-link/,"separate supplier confirmation may unlock verified fit");
+  assert.match(h.result.innerHTML,/35\s039 Kč/);
+  assert.match(h.result.innerHTML,/zboží na cestě; termín není potvrzen/);
 });
 
 

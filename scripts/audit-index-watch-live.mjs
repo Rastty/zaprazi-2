@@ -146,6 +146,8 @@ export function selectIndexWatchScope(event,sourceRelease,readiness){
     return {release:"0.8.256",mode:"predeploy_verified_256_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.258"&&readiness.release==="0.8.257")
     return {release:"0.8.257",mode:"predeploy_verified_257_only"};
+  if(event==="pull_request"&&sourceRelease==="0.8.259"&&readiness.release==="0.8.258")
+    return {release:"0.8.258",mode:"predeploy_verified_258_only"};
   throw Error("INDEX_LIVE_RELEASE_INTEGRITY_MISMATCH");
 }
 async function fetchReadiness(fetcher){

@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_258 */
+/* ZP_RELEASE_0_8_259 */
 /*
 Template Name: Zápraží — Rollátor pro seniory
 */
@@ -12,7 +12,7 @@ get_header();
       <h1>Rollátor pro seniory: kdy dává smysl čtyřkolové chodítko s brzdami?</h1>
       <p class="zp-lead">Rollátor dává smysl jen tehdy, když člověk bezpečně zvládá ruční brzdy. Vedle šířky a výšky řešte také sedátko, skládání, nosnost a prostor pro bezpečné otáčení.</p>
       <a class="zp-btn" data-zp-journey="advisor" href="#poradce-rollator">Spustit poradce</a>
-      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Co změřit a ověřit před výběrem rollátoru</a> · <a class="zp-text-link" href="#rollator-uzke-dvere">Projde rollátor dveřmi 60 cm?</a> · <a class="zp-text-link" href="#rollator-v-zime">Rollátor v zimě</a> · <a class="zp-text-link" href="#bezpecne-pouziti-rollatoru">Co ověřit před výběrem</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
+      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Co změřit a ověřit před výběrem rollátoru</a> · <a class="zp-text-link" href="#rollator-uzke-dvere">Projde rollátor dveřmi 60 cm?</a> · <a class="zp-text-link" href="#cena-rollatoru-meyra">MEYRA: ceny a varianty</a> · <a class="zp-text-link" href="#rollator-v-zime">Rollátor v zimě</a> · <a class="zp-text-link" href="#bezpecne-pouziti-rollatoru">Co ověřit před výběrem</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
     </div>
   </section>
 
@@ -184,6 +184,50 @@ get_header();
         <article class="zp-card"><h3>Brzdy a sedátko</h3><p>Výrobce uvádí přítlačné brzdy s možností aretace, sedátko, podnos a košík.</p></article>
         <article class="zp-card"><h3>Úhrada</h3><p>Pro konkrétní model MEYRA Ideal Rollator 3061982 výrobce uvádí kód ZP 07-5005963. Úhradu a případný doplatek je nutné posoudit podle účinného měsíčního seznamu SÚKL a správné cesty výdeje. Údaj o doplatku na stránce výrobce není automatickým potvrzením nároku konkrétní osoby.</p><p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Jak ověřit úhradu chodítka</a></p></article>
       </div>
+    </div>
+  </section>
+
+
+  <section id="cena-rollatoru-meyra" class="zp-section" aria-labelledby="cena-rollatoru-meyra-nadpis">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Cena, přesná varianta a způsob pořízení</p>
+      <h2 id="cena-rollatoru-meyra-nadpis" class="zp-section-title">Kolik stojí rollátor MEYRA Ideal a Rollator 2? Tři katalogové příklady.</h2>
+      <p>Než porovnáte částky, ověřte, že se jedná o stejný výrobek. Dvě položky výrobce mají podobný název a stejnou zveřejněnou cenu, ale odlišné rozměry. Třetí položka v lékárně má navíc rozporné technické údaje. Proto zde nejde o žebříček obchodů ani potvrzení, že levnější nabídka je zaměnitelná.</p>
+      <p class="zp-disclaimer">Ceny včetně DPH pocházejí z veřejných katalogových výpisů čtených 29. 11. 2026; produktové výpisy byly zachyceny v předchozích měsících. Jsou pouze historickou orientací, nikoli aktuální nabídkou. Potvrďte cenu, dostupnost, dopravu a přesný dodávaný kus. Uvedené částky nejsou výpočtem úhrady pojišťovny.</p>
+      <div class="zp-walker-compare-grid">
+        <article class="zp-walker-compare-card">
+          <h3>MEYRA IDEAL ROLLATOR</h3>
+          <p class="zp-walker-compare-model">Výrobce · 3061982</p>
+          <p><strong>3 408 Kč</strong> · historická katalogová cena</p>
+          <dl><div><dt>Šířka</dt><dd>61,5 cm</dd></div><div><dt>Výška madel</dt><dd>79–97 cm</dd></div><div><dt>Hmotnost</dt><dd>10,2 kg</dd></div></dl>
+          <p>Jde o konkrétní katalogový model, který je kandidátem ve stávajícím poradci. Neznamená to automatické doporučení pro člověka. Při zájmu o úhradu před nákupem ověřte přesné provedení, preskripci a výdej.</p>
+          <p><a class="zp-btn" href="#poradce-rollator">Ověřit vhodnost v poradci</a></p>
+        </article>
+        <article class="zp-walker-compare-card">
+          <h3>MEYRA ROLLATOR 2</h3>
+          <p class="zp-walker-compare-model">Výrobce · 3061982-R</p>
+          <p><strong>3 408 Kč</strong> · historická katalogová cena</p>
+          <dl><div><dt>Šířka</dt><dd>59 cm</dd></div><div><dt>Výška madel</dt><dd>79–95 cm</dd></div><div><dt>Hmotnost</dt><dd>9,5 kg</dd></div></dl>
+          <p>Jiná katalogová položka. Nezaměňujte s 3061982 a nepovažujte shodnou cenu ani stejný zveřejněný kód SÚKL za důkaz zaměnitelnosti. Tato varianta není samostatně ověřeným doporučením poradce.</p>
+          <p><a class="zp-text-link" href="#zp-meyra-varianty-nadpis">Porovnat úplné rozměry variant</a></p>
+        </article>
+        <article class="zp-walker-compare-card">
+          <h3>MEYRA Ideal · Lékárna.cz</h3>
+          <p class="zp-walker-compare-model">Obchodní kód 473021</p>
+          <p><strong>3 899 Kč</strong> · historická katalogová cena</p>
+          <dl><div><dt>Šířka dle obchodu</dt><dd>59 cm</dd></div><div><dt>Výška madel dle obchodu</dt><dd>79–99 cm</dd></div><div><dt>Hmotnost dle obchodu</dt><dd>11 kg</dd></div><div><dt>EAN dle obchodu</dt><dd>04032766034827</dd></div></dl>
+          <p><strong>Rozpor s přiloženým návodem:</strong> odlišná šířka a výška madel. Skutečná dodávaná varianta vyžaduje potvrzení. Obchod výslovně neumožňuje uplatnit poukaz při tomto online nákupu.</p>
+          <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#poptavka-choditka' ) ); ?>">Připravit dotaz na přesný model</a></p>
+        </article>
+      </div>
+      <p class="zp-muted-copy">Technické zdroje obou výrobních variant jsou uvedeny <a class="zp-text-link" href="#zp-meyra-varianty-nadpis">v jejich rozměrovém srovnání</a>. Katalog Lékárna.cz byl čten 29. 11. 2026 pod obchodním kódem 473021; jde o starší výpis a nikoli potvrzení skutečného nákupu nebo dodání.</p>
+      <div class="zp-panel">
+        <h3>Rozdíl 491 Kč: jak srovnat úplné náklady?</h3>
+        <p>Mezi historickou cenou výrobce 3 408 Kč a uvedenou cenou lékárny 3 899 Kč je rozdíl 491 Kč. Ten ještě není dosažitelnou úsporou: nejprve potvrďte stejnou dodanou variantu, úplnou cenu včetně dopravy, možnost seřízení a podmínky vrácení. Nárok na úhradu a případný doplatek prověřte samostatně před platbou.</p>
+        <p>Při krátkodobé potřebě může dávat smysl půjčení: modelový pronájem za 600 Kč měsíčně znamená za tři měsíce 1 800 Kč bez dopravy a dalších poplatků. Vratná kauce zvyšuje počáteční výdaj, ale při plném vrácení není nákladem. Nejde o potvrzení, že půjčovna nabízí stejný model.</p>
+        <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Porovnat půjčení a koupi v kalkulačce</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Prověřit úhradu před objednáním</a></p>
+      </div>
+      <p class="zp-disclaimer">Při nejistém ovládání brzd, potřebě fyzické pomoci nebo nepotvrzených rozměrech neobjednávejte na základě ceny. Konkrétní nabídky zůstávají podmíněné bezpečnostními kontrolami stávajícího poradce.</p>
     </div>
   </section>
 

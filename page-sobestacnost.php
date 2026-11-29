@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_258 */
+/* ZP_RELEASE_0_8_259 */
 /*
 Template Name: Zápraží — Soběstačnost
 */

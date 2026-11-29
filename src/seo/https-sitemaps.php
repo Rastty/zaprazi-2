@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_258 */
+/* ZP_RELEASE_0_8_259 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -102,6 +102,13 @@ add_filter( 'wpseo_sitemap_index_links', 'zaprazi_2_https_sitemap_index_links', 
  */
 function zaprazi_2_material_sitemap_page_dates() {
   return array(
+    'najezdova-rampa-na-jeden-schod' => '2026-11-29T00:00:00+00:00',
+    'prahy-pro-choditko-a-vozik' => '2026-11-29T00:00:00+00:00',
+    'schody-pro-seniora-doma' => '2026-11-29T00:00:00+00:00',
+    'choditko-do-bytu-pro-seniory' => '2026-11-29T00:00:00+00:00',
+    'toaletni-zidle-pro-seniory' => '2026-11-29T00:00:00+00:00',
+    'sprchovaci-zidle-pro-seniory' => '2026-11-29T00:00:00+00:00',
+    'nastavec-na-wc-pro-seniory' => '2026-11-29T00:00:00+00:00',
     'prevoz-seniora-k-lekari' => '2026-11-29T00:00:00+00:00',
     'oblekani-ponozek-a-kalhot-bez-ohybani' => '2026-11-29T00:00:00+00:00',
     'vstavani-z-kresla-pro-seniora' => '2026-11-29T00:00:00+00:00',
@@ -113,8 +120,8 @@ function zaprazi_2_material_sitemap_page_dates() {
     'kompenzacni-pomucky-pro-seniory' => '2026-11-09T00:00:00+00:00',
     'co-zmerit-pred-vyberem-choditka' => '2026-11-16T00:00:00+00:00',
     'choditka-pro-seniory' => '2026-11-17T00:00:00+00:00',
-    'rollator-pro-seniory' => '2026-11-27T00:00:00+00:00',
-    'senior-nemuze-vstat-z-postele' => '2026-11-09T00:00:00+00:00',
+    'rollator-pro-seniory' => '2026-11-29T00:00:00+00:00',
+    'senior-nemuze-vstat-z-postele' => '2026-11-29T00:00:00+00:00',
     'jak-vybrat-pecovatelskou-sluzbu' => '2026-11-10T00:00:00+00:00',
     'navrat-z-nemocnice' => '2026-11-10T00:00:00+00:00',
     'otazky-pred-propustenim-z-nemocnice' => '2026-11-10T00:00:00+00:00',

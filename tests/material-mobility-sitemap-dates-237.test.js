@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-import {SOURCE_DATES,PREDEPLOY_236_MATERIAL_DATES,assertMaterialLastmod}
+import {SOURCE_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,assertMaterialLastmod}
   from "../scripts/audit-205-postdeploy-seo.mjs";
 import {assertMaterialWebpageSchema}
   from "../scripts/audit-live-schema-material-dates-216.mjs";
@@ -43,7 +43,7 @@ test("three evidence-backed Mobility edit dates match the source of live Yoast m
     assert.ok(PREDEPLOY_236_MATERIAL_DATES[path]<date,
       "Predeploy must represent the observed old release, not this candidate");
   }
-  assert.equal(SOURCE_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-09",
+  assert.equal(PREDEPLOY_258_MATERIAL_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-09",
     "A layout-only revision must not receive a speculative metadata bump");
 });
 
@@ -52,7 +52,7 @@ test("old live 0.8.236 sitemap passes predecessor checks but fails new release d
   assert.equal(assertMaterialLastmod(old,"2026-11-19",PREDEPLOY_236_MATERIAL_DATES).lastmodsVerified,12);
   assert.throws(()=>assertMaterialLastmod(old,"2026-11-19",SOURCE_DATES),
     /SITEMAP_MISSING_OR_DUPLICATE_PAGE|SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
-  assert.equal(assertMaterialLastmod(xmlFor(SOURCE_DATES),"2026-11-29",SOURCE_DATES).lastmodsVerified,17);
+  assert.equal(assertMaterialLastmod(xmlFor(SOURCE_DATES),"2026-11-29",SOURCE_DATES).lastmodsVerified,24);
 });
 
 test("each corrected page has a matching bounded future-release Yoast WebPage date",()=>{

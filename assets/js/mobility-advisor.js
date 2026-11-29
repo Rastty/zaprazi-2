@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_258
+// ZP_RELEASE_0_8_259
 import { recommendMobility } from "../../src/mobility/engine.js";
 import { getMobilityNextSteps, getMobilitySafeRecovery, getMobilityQuickGuide } from "../../src/mobility/next-steps.js";
 import { getMobilityProducts } from "../../src/mobility/catalog.js";
@@ -168,7 +168,7 @@ if (form && result && submitButton && errorBox) {
           const rel = offer.isAffiliate ? "noopener nofollow sponsored" : "noopener nofollow";
           return `
             <div class="zp-offer"><small class="zp-affiliate-policy">Výběr produktu se neřídí výší provize.</small>
-              <strong>${escapeHtml(offer.merchantName)}</strong>
+              <strong>${escapeHtml(offer.merchantName)}</strong>${offer.freshnessStatus === "fresh" && Number.isSafeInteger(offer.priceSnapshotKc) && offer.priceSnapshotKc > 0 && ["in_stock", "on_the_way"].includes(offer.availabilitySnapshot) ? `<p class="zp-muted-copy" data-zp-merchant-snapshot="1"><strong>${escapeHtml(new Intl.NumberFormat("cs-CZ").format(offer.priceSnapshotKc))} Kč</strong> · katalogový snímek ${escapeHtml(offer.checkedAt.split("-").reverse().map(Number).join(". "))}. ${offer.availabilitySnapshot === "on_the_way" ? "Prodejce tehdy uváděl zboží na cestě; termín není potvrzen." : "Prodejce tehdy uváděl skladem."} Aktuální cenu, dostupnost a úplné náklady ověřte u prodejce.</p>` : ""}
               <p>${escapeHtml(offer.note)}</p>
               ${offer.freshnessStatus === "fresh" ? "" : '<p class="zp-stale-evidence">Nabídka nebyla v posledních 30 dnech znovu ověřena. Před nákupem zkontrolujte aktuální cenu a dostupnost.</p>'}
               <a class="zp-link-btn" data-zp-merchant-link="1" href="${escapeHtml(offer.resolvedUrl)}" target="_blank" rel="${rel}">

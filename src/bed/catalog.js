@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_258
+// ZP_RELEASE_0_8_259
 export const ADJUSTABLE_BED_PRODUCTS = Object.freeze([
   {
     id: "unizdrav-p2777",
@@ -40,7 +40,9 @@ export const ADJUSTABLE_BED_PRODUCTS = Object.freeze([
         url: "https://unizdrav.cz/zbozi/2777/elektricka-polohovaci-postel-classic",
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
-        checkedAt: "2026-10-07"
+        checkedAt: "2026-11-29",
+        priceSnapshotKc: 20441,
+        availabilitySnapshot: "in_stock"
       }
     ]
   },
@@ -84,7 +86,9 @@ export const ADJUSTABLE_BED_PRODUCTS = Object.freeze([
         url: "https://unizdrav.cz/zbozi/4707/elektricka-polohovaci-postel-hospital",
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
-        checkedAt: "2026-10-07"
+        checkedAt: "2026-11-29",
+        priceSnapshotKc: 35039,
+        availabilitySnapshot: "on_the_way"
       }
     ]
   },
@@ -129,7 +133,9 @@ export const ADJUSTABLE_BED_PRODUCTS = Object.freeze([
         url: "https://unizdrav.cz/zbozi/4044/elektricka-polohovaci-postel-s-matraci-multibed",
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
-        checkedAt: "2026-10-07"
+        checkedAt: "2026-11-29",
+        priceSnapshotKc: 33390,
+        availabilitySnapshot: "in_stock"
       }
     ]
   }

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
+import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,PREDEPLOY_258_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
 
 const html=String.raw`<html><main>
 <article class="zp-decision-card"><h3>Chůze a opora</h3>
@@ -27,9 +27,9 @@ test("Exact visible homepage decision cards link to matching useful guides",()=>
   assert.throws(()=>assertHomepageCards(html.replace("/co-zmerit-pred-vyberem-choditka/","/co-zmerit-pred-vyberem-choditka/?symptom=x")),
     /MISSING_CONTEXTUAL_HOME_LINK/);
 });
-test("All 17 source-declared material changes have bounded real sitemap dates",()=>{
+test("All 24 source-declared material changes have bounded real sitemap dates",()=>{
   const v=assertMaterialLastmod(xml,"2026-11-29");
-  assert.equal(v.lastmodsVerified,17);
+  assert.equal(v.lastmodsVerified,24);
   assert.deepEqual(v.pages.map(x=>x.path),Object.keys(SOURCE_DATES));
   assert.throws(()=>assertMaterialLastmod(xml.replaceAll("<lastmod>","<lastmid>"),"2026-11-29"),
     /SITEMAP_LASTMOD_UNVERIFIED/);
@@ -64,7 +64,7 @@ test("Only prior four changed pages are asserted before 0.8.209 deploy; full six
   assert.throws(()=>selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.216",liveRelease:"0.8.214",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
   const post=selectLiveSitemapScope({event:"schedule",sourceRelease:"0.8.215",liveRelease:"0.8.215",integrity:"ok"});
   assert.equal(post.mode,"postdeploy_exact_release");
-  assert.equal(assertMaterialLastmod(xml,"2026-11-29",post.dates).lastmodsVerified,17);
+  assert.equal(assertMaterialLastmod(xml,"2026-11-29",post.dates).lastmodsVerified,24);
   const pre220=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.221",liveRelease:"0.8.220",integrity:"ok"});
   assert.equal(pre220.mode,"predeploy_verified_220_dates_only");
   assert.equal(pre220.dates["/choditka-pro-seniory/"],"2026-11-10");
@@ -160,21 +160,22 @@ test("0.8.211 actual first-screen safety answer and repeated safe navigation pas
   ])assert.throws(()=>assertBedFirstAnswer(v,"0.8.211"));
 });
 test("0.8.211's dated bed page must appear once, with actual verified date",()=>{
-  assert.equal(Object.keys(SOURCE_DATES).length,17);
-  assert.equal(SOURCE_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-09");
+  assert.equal(Object.keys(SOURCE_DATES).length,24);
+  assert.equal(PREDEPLOY_258_MATERIAL_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-09");
+  assert.equal(SOURCE_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-29");
   const missing=xml.replace(/<url><loc>https:\/\/zaprazi\.cz\/senior-nemuze-vstat-z-postele\/<\/loc>[\s\S]*?<\/url>/,"");
   assert.throws(()=>assertMaterialLastmod(missing,"2026-11-18"),/SITEMAP_MISSING_OR_DUPLICATE_PAGE/);
-  const invalid=xml.replace('<loc>https://zaprazi.cz/senior-nemuze-vstat-z-postele/</loc><lastmod>2026-11-09',
+  const invalid=xml.replace('<loc>https://zaprazi.cz/senior-nemuze-vstat-z-postele/</loc><lastmod>2026-11-29',
     '<loc>https://zaprazi.cz/senior-nemuze-vstat-z-postele/</loc><lastmod>2026-10-09');
   assert.throws(()=>assertMaterialLastmod(invalid,"2026-11-18"),/SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
 });
 
 
-test("all 17 source material lastmods are captured; no hardcoded ten-page blind spot",()=>{
-  assert.equal(Object.keys(SOURCE_DATES).length,17);
+test("all 24 source material lastmods are captured; no hardcoded ten-page blind spot",()=>{
+  assert.equal(Object.keys(SOURCE_DATES).length,24);
   assert.equal(SOURCE_DATES["/senior-malo-pije/"],"2026-11-18");
   assert.equal(SOURCE_DATES["/choditko-na-pojistovnu/"],"2026-11-27");
-  assert.equal(SOURCE_DATES["/rollator-pro-seniory/"],"2026-11-27");
+  assert.equal(SOURCE_DATES["/rollator-pro-seniory/"],"2026-11-29");
   assert.equal(SOURCE_DATES["/choditka-pro-seniory/"],"2026-11-17");
   assert.equal(SOURCE_DATES["/jak-vybrat-pecovatelskou-sluzbu/"],"2026-11-10");
   assert.equal(SOURCE_DATES["/navrat-z-nemocnice/"],"2026-11-10");
@@ -194,7 +195,7 @@ test("all 17 source material lastmods are captured; no hardcoded ten-page blind 
     "'pujceni-choditka' => '2026-11-29T00:00:00+00:00',"
   )),/SITEMAP_MATERIAL_DATE_DUPLICATE/);
   assert.throws(()=>materialLastmodDates(source.replace(
-    "'rollator-pro-seniory' => '2026-11-27T00:00:00+00:00',",
+    "'rollator-pro-seniory' => '2026-11-29T00:00:00+00:00',",
     "'rollator-pro-seniory' => '2026-13-10T00:00:00+00:00',"
   )),/SITEMAP_MATERIAL_DATE_INVALID/);
 });
@@ -222,4 +223,14 @@ test("0.8.258 predeploy checks exactly the 14 live 0.8.257 dates, not three new 
  assert.equal(Object.keys(pre.dates).length,14);
  for(const path of ["/prevoz-seniora-k-lekari/","/oblekani-ponozek-a-kalhot-bez-ohybani/","/vstavani-z-kresla-pro-seniora/"]) {assert.equal(SOURCE_DATES[path],"2026-11-29");assert.equal(pre.dates[path],undefined);}
  assert.throws(()=>selectLiveSitemapScope({event:"schedule",sourceRelease:"0.8.258",liveRelease:"0.8.257",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
+});
+
+test("0.8.259 predeploy checks only exact 0.8.258 material dates; all nine revisions require deployment",()=>{
+ const pre=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.259",liveRelease:"0.8.258",integrity:"ok"});
+ assert.deepEqual(pre.dates,PREDEPLOY_258_MATERIAL_DATES);
+ assert.equal(Object.keys(pre.dates).length,17);
+ for(const path of ["/najezdova-rampa-na-jeden-schod/","/prahy-pro-choditko-a-vozik/","/schody-pro-seniora-doma/","/choditko-do-bytu-pro-seniory/","/toaletni-zidle-pro-seniory/","/sprchovaci-zidle-pro-seniory/","/nastavec-na-wc-pro-seniory/"]){assert.equal(pre.dates[path],undefined);assert.equal(SOURCE_DATES[path],"2026-11-29");}
+ assert.equal(pre.dates["/rollator-pro-seniory/"],"2026-11-27");
+ assert.equal(pre.dates["/senior-nemuze-vstat-z-postele/"],"2026-11-09");
+ assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.259",liveRelease:"0.8.258",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
 });

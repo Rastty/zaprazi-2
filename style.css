@@ -706,6 +706,14 @@ a{color:inherit}
 .zp-walker-compare-grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:850px){.zp-walker-compare-grid-two{grid-template-columns:minmax(0,1fr)}}
 
+/* Compact catalogue facts: opt-in for editorial cards, no advisor or offer-state changes. */
+.zp-catalog-facts{display:grid;gap:6px;margin:12px 0 16px;min-width:0}
+.zp-catalog-facts>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:baseline;gap:4px 12px;padding:9px 10px;background:var(--zp-accent-2);border-radius:8px;min-width:0}
+.zp-catalog-facts dt{margin:0;font-size:.92rem;line-height:1.45;overflow-wrap:anywhere;min-width:0}
+.zp-catalog-facts dd{margin:0;text-align:right;font-weight:700;line-height:1.45;overflow-wrap:anywhere;min-width:0;font-variant-numeric:tabular-nums}
+@media(max-width:380px){.zp-catalog-facts>div{grid-template-columns:minmax(0,1fr);gap:3px}.zp-catalog-facts dd{text-align:left}}
+
+
 /* Bed/wheelchair guided stages: compact mobile-first flow, shared site palette. */
 .zp-guided-advisor{gap:16px}
 .zp-advisor-steps{padding:14px;background:var(--zp-paper);border:1px solid var(--zp-line);border-radius:16px}

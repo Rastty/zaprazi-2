@@ -508,3 +508,10 @@ This documented change requests a **fresh complete read-only postdeploy QA** aft
 - Independent public exact-release acceptance [46242390779](https://github.com/Rastty/zaprazi-2/actions/runs/46242390779), monitor [46238823382](https://github.com/Rastty/zaprazi-2/actions/runs/46238823382): live 0.8.256, integrity ok, 25/25 slots. Earlier full run failed at a hidden wheelchair question; #970 corrected real edit navigation with no runtime changes.
 - PR [46243338994](https://github.com/Rastty/zaprazi-2/actions/runs/46243338994) verified all 14 production advisors, including wheelchair edit and revocation. PR skips seven postdeploy-only jobs. Source main/dev synchronized at `be5c15945bdd3e3879b2e309e928039118d3de83` before this handoff. This push requests the established full non-PR Chrome and public sitemap acceptance on the exact live release. No WordPress write, no new deployment, no commission or traffic claim.
 - Keep safety_qa.verifiedRelease 0.8.255 and runtime candidate #971 on HOLD until full successful exact 0.8.256 receipt. Do not retry old-head runs.
+
+
+## 2026-11-29 — 0.8.258 exact live observed; complete main-branch acceptance
+
+- Read-only PR Chrome [46262599349 / browser-qa](https://github.com/Rastty/zaprazi-2/actions/runs/46262599349/job/141345423095) independently read the actual public readiness at 12:30 UTC: `LIVE_RELEASE_COHERENCE {"release":"0.8.258","integrity":"ok","pages":4,"affiliate_slots":25,"readiness_checks":2}`. All 14 Advisor basic journeys and the full applicable PR browser job passed; editorial SEO job passed. Seven postdeploy-only jobs were skipped, so the PR workflow is not full exact-main acceptance.
+- Source runtime main/dev `cd198e2b8d90fc3eb88083cd42afe17a161d58a7`, [#975](https://github.com/Rastty/zaprazi-2/pull/975). This documentation-only main push requests existing non-PR Chrome and public sitemap QA against that same runtime version; no owner acknowledgment is asserted, no WordPress write or new deployment.
+- Keep Growth Graph verifiedRelease 0.8.257 and #981 runtime merge on HOLD until the exact-source full acceptance succeeds. No traffic, delivery or commission claim.

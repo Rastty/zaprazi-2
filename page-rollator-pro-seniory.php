@@ -201,7 +201,7 @@ get_header();
           <p><strong>3 408 Kč</strong> · historická katalogová cena</p>
           <dl><div><dt>Šířka</dt><dd>61,5 cm</dd></div><div><dt>Výška madel</dt><dd>79–97 cm</dd></div><div><dt>Hmotnost</dt><dd>10,2 kg</dd></div></dl>
           <p>Jde o konkrétní katalogový model, který je kandidátem ve stávajícím poradci. Neznamená to automatické doporučení pro člověka. Při zájmu o úhradu před nákupem ověřte přesné provedení, preskripci a výdej.</p>
-          <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-rollator">Ověřit vhodnost v poradci</a></p>
+          <p><a class="zp-btn" href="#poradce-rollator">Ověřit vhodnost v poradci</a></p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>MEYRA ROLLATOR 2</h3>

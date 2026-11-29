@@ -154,28 +154,28 @@ get_header();
         <article class="zp-decision-card">
           <h3>Schodolezy CZ · celá ČR</h3>
           <p><strong>3 025 Kč za první měsíc</strong> včetně uvedené DPH a zaškolení, bez dopravy.</p>
-          <dl><dt>14 dní včetně zaškolení a DPH</dt><dd>2 299 Kč + doprava</dd><dt>Každý další měsíc</dt><dd>2 420 Kč včetně DPH</dd><dt>Kauce</dt><dd>Ve zkoumaném ceníku nezjištěna</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>14 dní včetně zaškolení a DPH</dt><dd>2 299 Kč + doprava</dd></div><div><dt>Každý další měsíc</dt><dd>2 420 Kč včetně DPH</dd></div><div><dt>Kauce</dt><dd>Ve zkoumaném ceníku nezjištěna</dd></div></dl>
           <p>Půjčovna uvádí kolečková i pásová zařízení. Potvrďte typ, termín, dopravu a podmínky vrácení. Výpočet: (2 000 + 500) × 1,21.</p>
           <p><a class="zp-text-link" href="https://www.schodolezy-cr.cz/schodolez-pujcovna" target="_blank" rel="noopener noreferrer">Ceník a technické příklady Schodolezy CZ</a></p>
         </article>
         <article class="zp-decision-card">
           <h3>Schodolez.eu · ČR a Slovensko</h3>
           <p><strong>2 500 Kč za měsíc</strong> + doprava.</p>
-          <dl><dt>Zaškolení</dt><dd>V uvedeném tarifu bez příplatku</dd><dt>Kauce</dt><dd>Podle poskytovatele bez kauce</dd><dt>Typ</dt><dd>Kolečkový nebo pásový, dle ověření</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Zaškolení</dt><dd>V uvedeném tarifu bez příplatku</dd></div><div><dt>Kauce</dt><dd>Podle poskytovatele bez kauce</dd></div><div><dt>Typ</dt><dd>Kolečkový nebo pásový, dle ověření</dd></div></dl>
           <p>Zeptejte se na konkrétní zapůjčený stroj, kompatibilitu, servis a dopravu při vrácení. Zveřejněné podmínky odpočtu části nájmu při pozdější koupi neznamenají automatickou slevu pro každého.</p>
           <p><a class="zp-text-link" href="https://schodolez.eu/pujcovna/" target="_blank" rel="noopener noreferrer">Podmínky půjčovny Schodolez.eu</a></p>
         </article>
         <article class="zp-decision-card">
           <h3>AKTIV · kód PUJC024</h3>
           <p><strong>1 600 Kč za měsíc</strong> včetně uvedené DPH.</p>
-          <dl><dt>Vratná kauce</dt><dd>5 000 Kč</dd><dt>Uvedená cena přepravy</dt><dd>1 500 Kč po ČR; Písecko a Strakonicko 1 000 Kč</dd><dt>Zaškolení</dt><dd>Cenu a podmínky potvrdit</dd><dt>Dostupnost</dt><dd>Ve výpisu na dotaz</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Vratná kauce</dt><dd>5 000 Kč</dd></div><div><dt>Uvedená cena přepravy</dt><dd>1 500 Kč po ČR; Písecko a Strakonicko 1 000 Kč</dd></div><div><dt>Zaškolení</dt><dd>Cenu a podmínky potvrdit</dd></div><div><dt>Dostupnost</dt><dd>Ve výpisu na dotaz</dd></div></dl>
           <p>Konkrétní model není přiřazen k tomuto půjčovnímu kódu. Ověřte ho předem; cenu jedné přepravy nelze bez potvrzení považovat za cenu obou cest.</p>
           <p><a class="zp-text-link" href="https://www.aktiv.cz/pujcovna-zdravotnich-pristroju/pujceni-schodolez/" target="_blank" rel="noopener noreferrer">Ceník AKTIV</a></p>
         </article>
         <article class="zp-decision-card">
           <h3>AVZ servis · Praha</h3>
           <p><strong>2 500 Kč za měsíc</strong> za kolečkový či pásový schodolez podle ceníku od 1. 4. 2025.</p>
-          <dl><dt>Kolečkový včetně vozíku</dt><dd>2 700 Kč / měsíc</dd><dt>Kauce</dt><dd>2 500 Kč, s vozíkem 2 700 Kč</dd><dt>Školení</dt><dd>300 Kč</dd><dt>Dovoz</dt><dd>18 Kč/km, nejméně 500 Kč</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Kolečkový včetně vozíku</dt><dd>2 700 Kč / měsíc</dd></div><div><dt>Kauce</dt><dd>2 500 Kč, s vozíkem 2 700 Kč</dd></div><div><dt>Školení</dt><dd>300 Kč</dd></div><div><dt>Dovoz</dt><dd>18 Kč/km, nejméně 500 Kč</dd></div></dl>
           <p>Historický ceník uvádí i krátké zápůjčky za 300 Kč/den s minimálním půjčovným 600 Kč. Potvrďte platnost, DPH, typ stroje a obě cesty.</p>
           <p><a class="zp-text-link" href="https://www.avzservis.cz/cenik-pujcovna" target="_blank" rel="noopener noreferrer">Ceník AVZ (PDF)</a></p>
         </article>

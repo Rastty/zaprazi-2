@@ -142,7 +142,7 @@ get_header();
       <div class="zp-panel" id="sprchovaci-zidle-3v1">
         <h3>Čtvrtý příklad: UNIZDRAV P4003 — sprchovací židle 3 v 1</h3>
         <p><strong>2 261 Kč</strong> · katalogová cena 29. 11. 2026. Výrobce/prodejce uvádí tři způsoby sestavení, opěradlo, područky a výškově nastavitelné nohy.</p>
-        <dl><div><dt>Celková výška</dt><dd>71–86 cm</dd></div><div><dt>Výška sedu</dt><dd>39–54 cm</dd></div><div><dt>Sedák</dt><dd>50 × 30 cm</dd></div><div><dt>Nosnost</dt><dd>150 kg</dd></div><div><dt>Hmotnost</dt><dd>3,2 kg</dd></div><div><dt>Celkový půdorys</dt><dd>V dostupné tabulce neuveden</dd></div></dl>
+        <dl class="zp-catalog-facts"><div><dt>Celková výška</dt><dd>71–86 cm</dd></div><div><dt>Výška sedu</dt><dd>39–54 cm</dd></div><div><dt>Sedák</dt><dd>50 × 30 cm</dd></div><div><dt>Nosnost</dt><dd>150 kg</dd></div><div><dt>Hmotnost</dt><dd>3,2 kg</dd></div><div><dt>Celkový půdorys</dt><dd>V dostupné tabulce neuveden</dd></div></dl>
         <p><strong>Než ji zařadíte do výběru:</strong> potvrďte rozteč a skutečné rozměry nohou, nejširší místo sestavy a povolenou konfiguraci podle návodu. Název 3 v 1 neznamená automaticky možnost bezpečného přesunu přes okraj vany. P4003 není ověřený nákupní kandidát poradce. <a class="zp-text-link" href="https://unizdrav.cz/zbozi/4003/sprchovaci-zidle-3-v-1" target="_blank" rel="noopener noreferrer">Katalog P4003</a>.</p>
       </div>
       <h3>Jak velký rozdíl udělá skládací konstrukce v malém koutě?</h3>

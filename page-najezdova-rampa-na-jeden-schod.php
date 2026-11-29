@@ -14,9 +14,10 @@ get_header();
       <a class="zp-btn" href="#rozhodnuti-rampa-schod">Co udělat podle situace</a>
       <a class="zp-text-link" href="#vypocet-sklonu-rampy">Příklady sklonu</a>
       <a class="zp-text-link" href="#mereni-rampy-schod">Co změřit před nákupem</a>
+      <a class="zp-text-link" href="#srovnani-ramp-na-schod">Pět modelů a ceny</a>
       <a class="zp-text-link" href="#pracovni-list-rampa-schod">Pracovní list</a>
     </div>
-    <p class="zp-muted-copy">Praktický návod · 26. 10. 2026. Nejde o statický či stavební projekt ani schválení bezpečnosti konkrétní rampy.</p>
+    <p class="zp-muted-copy">Praktický návod · 26. 10. 2026 · katalogové srovnání doplněno 29. 11. 2026. Nejde o statický či stavební projekt ani schválení bezpečnosti konkrétní rampy.</p>
   </div></section>
 
   <section id="rozhodnuti-rampa-schod" class="zp-section zp-section-soft" aria-labelledby="rozhodnuti-rampa-nadpis"><div class="zp-wrap">
@@ -84,6 +85,72 @@ get_header();
     </div>
   </div></section>
 
+
+  <section id="srovnani-ramp-na-schod" class="zp-section" aria-labelledby="srovnani-ramp-nadpis"><div class="zp-wrap">
+    <p class="zp-kicker">Konkrétní modely · technická orientace</p>
+    <h2 id="srovnani-ramp-nadpis" class="zp-section-title">Pět příkladů ramp: délka, šířka, nosnost, hmotnost a cena.</h2>
+    <p>Porovnejte údaje ze stejného typu rampy, nikoli jen nejnižší cenu. Krátká nájezdová plocha, delší skládací rampa a dvojice teleskopických ližin mají rozdílné požadavky na prostor a kola. Následující příklady nejsou pořadím nejlepších ramp ani doporučením pro konkrétního člověka. <strong>Nejdřív změřte vstup a ověřte bezpečné použití s odborníkem.</strong></p>
+    <p class="zp-disclaimer">Technické údaje a orientační ceny pocházejí z veřejně dostupných katalogových výpisů čtených 29. 11. 2026; výpisy mohou být starší. Ceny jsou historická orientace, nikoli dnešní nabídka. Skutečný sklad, dodání, případné změny návodu a úplnou cenu potvrzuje dodavatel. U žádného modelu zde není ověřená vhodnost pro konkrétní vstup ani affiliate nabídka.</p>
+    <h3>Krátké jednodílné nájezdy</h3>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card">
+        <h4>DMA TRP-DM5 · 50 cm</h4>
+        <p><strong>2 000 Kč</strong> · katalogová cena</p>
+        <dl><dt>Délka</dt><dd>50 cm</dd><dt>Celková a vnitřní šířka</dt><dd>70 cm</dd><dt>Hmotnost rampy</dt><dd>3,4 kg</dd><dt>Nosnost</dt><dd>250 kg</dd></dl>
+        <p><strong>Ověřit:</strong> krátká délka může znamenat výrazný sklon; katalogový rozměr není povolená výška schodu. Dodavatel musí potvrdit použitelnou délku, opření a omezení.</p>
+        <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-dm_z810/" target="_blank" rel="noopener noreferrer">Technické údaje DMA (varianta DM5)</a></p>
+      </article>
+      <article class="zp-decision-card">
+        <h4>DMA TRP-DM7 · 77 cm</h4>
+        <p><strong>3 040 Kč</strong> · katalogová cena</p>
+        <dl><dt>Délka</dt><dd>77 cm</dd><dt>Celková a vnitřní šířka</dt><dd>70 cm</dd><dt>Hmotnost rampy</dt><dd>5,4 kg</dd><dt>Nosnost</dt><dd>250 kg</dd></dl>
+        <p><strong>Ověřit:</strong> oproti DM5 potřebuje více místa a váží o 2 kg více. Ani delší model automaticky neřeší otevírání dveří, protiskluz nebo bezpečné zastavení.</p>
+        <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-dm_z810/" target="_blank" rel="noopener noreferrer">Technické údaje DMA (varianta DM7)</a></p>
+      </article>
+    </div>
+    <h3>Delší skládací nájezdy</h3>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card">
+        <h4>UNIZDRAV P3558 · 120 cm</h4>
+        <p><strong>4 860 Kč</strong> · katalogová cena</p>
+        <dl><dt>Celková délka</dt><dd>120 cm</dd><dt>Šířka jedné části</dt><dd>35 cm</dd><dt>Hmotnost rampy</dt><dd>8,9 kg</dd><dt>Nosnost</dt><dd>275 kg</dd></dl>
+        <p><strong>Ověřit:</strong> prodejce udává šířku jedné části, nikoli ověřenou čistou průjezdnou šířku celé sestavy. Vyžádejte si rozměr mezi okraji v rozloženém stavu a podmínky přejezdu.</p>
+        <p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/3558/sklapeci-najezdova-rampa-120-cm" target="_blank" rel="noopener noreferrer">Katalog P3558</a></p>
+      </article>
+      <article class="zp-decision-card">
+        <h4>UNIZDRAV P3857 · 150 cm</h4>
+        <p><strong>5 490 Kč</strong> · katalogová cena</p>
+        <dl><dt>Celková délka</dt><dd>150 cm</dd><dt>Šířka jedné části</dt><dd>35 cm</dd><dt>Hmotnost rampy</dt><dd>11,3 kg</dd><dt>Nosnost</dt><dd>275 kg</dd></dl>
+        <p><strong>Ověřit:</strong> proti P3558 je o 30 cm delší a o 2,4 kg těžší. Zkontrolujte možnost bezpečného přenášení, uskladnění, skutečný průjezd a dovolený sklon. Aktuální dostupnost není potvrzena.</p>
+        <p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/3857/sklapeci-najezdova-rampa-150-cm" target="_blank" rel="noopener noreferrer">Katalog P3857</a></p>
+      </article>
+    </div>
+    <h3>Půjčení teleskopických ližin</h3>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card">
+        <h4>DMA MR 107 · dvě teleskopické ližiny</h4>
+        <p><strong>280 Kč / 2 týdny · 400 Kč / měsíc</strong> · zveřejněný tarif</p>
+        <dl><dt>Délka rozložená / složená</dt><dd>210 / 124 cm</dd><dt>Šířka jedné ližiny celková / vnitřní</dt><dd>21,5 / 16 cm</dd><dt>Hmotnost</dt><dd>2 × 5,5 kg</dd><dt>Katalogová nosnost</dt><dd>250 kg (rozložení zatížení ověřit)</dd><dt>Vratná kauce</dt><dd>800 Kč</dd></dl>
+        <p><strong>Ověřit:</strong> u dvou ližin je nutné potvrdit rozchod kol, šířku pneumatik, souosost předních a zadních kol a bezpečné vedení vozíku. Vyžádejte si přesné vymezení nosnosti sestavy; nelze ji násobit počtem ližin. Půjčení je na dotaz, nikoli potvrzená rezervace.</p>
+        <p><a class="zp-text-link" href="https://www.dmapraha.cz/mr-107_z944/" target="_blank" rel="noopener noreferrer">Parametry a podmínky půjčovny DMA</a></p>
+      </article>
+      <article class="zp-decision-card">
+        <h4>Rozpočet: když pomůcku potřebujete jen dočasně</h4>
+        <p>Při neměnném uvedeném tarifu MR 107 a vrácení celé kauce vychází dva týdny na 280 Kč, jeden měsíc na 400 Kč a tři měsíce na 1 200 Kč. Při měsíčním půjčení by počáteční výdaj včetně kauce činil 1 200 Kč; kauce není automaticky náklad, pokud se vrátí celá.</p>
+        <p>Nezahrnuje to dopravu, převzetí, případné zaškolení, prodloužení ani další poplatky. Tříměsíční částka je početní příklad při nezměněných podmínkách, nikoli garantovaný tarif. Ližiny nelze cenově zaměňovat za souvislou rampu, pokud nejsou oba typy vhodné.</p>
+        <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/projede-invalidni-vozik-dvermi/#mereni-pruchodu' ) ); ?>">Připravit rozměry vozíku a průchodů</a></p>
+      </article>
+    </div>
+    <h3>Tři kontroly, které dokážou změnit výběr</h3>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card"><h4>1. Délka výrobku není vodorovný prostor</h4><p>Pro schod 15 cm a vodorovný průmět 150 cm vychází geometrický sklon 10 %. Z katalogové délky 150 cm ale nelze tento průmět bez zaměření odvodit. Část délky může být nutná na bezpečné dosednutí. Zbývající rovná plocha je samostatný požadavek.</p></article>
+      <article class="zp-decision-card"><h4>2. Nosnost se týká celé zátěže</h4><p>Například vozík 25 kg, uživatel 80 kg a příslušenství 5 kg představují 110 kg. To je pouze součet, nikoli potvrzení bezpečného zatížení, sklonu či kompatibility. U elektrického vozíku mohou být další hmotnosti i omezení podstatně odlišné.</p></article>
+      <article class="zp-decision-card"><h4>3. Průjezdná šířka není šířka sedu</h4><p>Ověřte vnější rozměr vozíku včetně kol, stupaček a příslušenství, skutečnou šířku rampy a celý průchod dveřmi. Pokud jsou údaje neúplné, model nezvolte podle fotografie ani součtu šířek skládacích částí.</p></article>
+    </div>
+    <p class="zp-disclaimer"><strong>Další krok:</strong> pošlete dodavateli rozměry vstupu a přesné označení pomůcky, požádejte o návod a ověření konkrétní sestavy. Bez potvrzené bezpečné trasy ani jeden z pěti příkladů nepoužívejte k přepravě člověka.</p>
+    <p><a class="zp-btn" href="#pracovni-list-rampa-schod">Připravit údaje před poptávkou</a></p>
+  </div></section>
+
   <section id="pracovni-list-rampa-schod" class="zp-section zp-section-soft" aria-labelledby="pracovni-list-rampa-nadpis"><div class="zp-wrap">
     <p class="zp-kicker">Pracovní list pro rodinu a dodavatele</p>
     <h2 id="pracovni-list-rampa-nadpis" class="zp-section-title">Osm odpovědí před cenovou nabídkou rampy.</h2>
@@ -105,6 +172,7 @@ get_header();
     <p class="zp-kicker">Odpovědi na konkrétní otázky</p>
     <h2 class="zp-section-title">Nájezdová rampa na jeden schod: časté otázky.</h2>
     <details><summary>Jak dlouhou rampu potřebuji na schod 10 cm?</summary><p>Samotná výška 10 cm nestačí. Změřte vodorovné místo, ověřte návod konkrétní rampy a vozíku, rovné plochy a bezpečný způsob jízdy. Výpočet procent sklonu popisuje geometrii, nikoliv schválení použití.</p></details>
+    <details><summary>Kolik stojí nájezdová rampa na jeden schod?</summary><p>Katalogové příklady krátkých a skládacích nájezdů se pohybují od 2 000 do 5 490 Kč; nejde o celé cenové rozpětí trhu ani aktuální cenovou nabídku. U půjčení se ptejte také na kauci, dopravu a podmínky vrácení. <a href="#srovnani-ramp-na-schod">Porovnat konkrétní příklady a parametry</a>.</p></details>
     <details><summary>Stačí skládací rampa délky 60 nebo 100 cm?</summary><p>Délka v katalogu neřeší šířku, opření, podestu ani bezpečné ovládání. Potřebný typ a délku musí potvrdit parametry konkrétní pomůcky, skutečný vstup a odborné posouzení způsobu použití.</p></details>
     <details><summary>Je prahová rampa použitelná také s chodítkem?</summary><p>Ne automaticky. Chodítko, rollátor i vozík se chovají odlišně a při přenosu váhy se mohou stát nestabilní. Pokud bezpečná chůze není ověřená, zvažte stavební odstranění překážky a postup určený odborníkem.</p></details>
     <details><summary>Co když se dveře otvírají nad horní část rampy?</summary><p>Musí zůstat místo pro otevření dveří, bezpečné zastavení i změnu směru. Přenést nájezd přímo do dveřního křídla bez místa pro manipulaci není řešení.</p></details>

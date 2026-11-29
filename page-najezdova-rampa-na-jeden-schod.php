@@ -96,14 +96,14 @@ get_header();
       <article class="zp-decision-card">
         <h4>DMA TRP-DM5 · 50 cm</h4>
         <p><strong>2 000 Kč</strong> · katalogová cena</p>
-        <dl><dt>Délka</dt><dd>50 cm</dd><dt>Celková a vnitřní šířka</dt><dd>70 cm</dd><dt>Hmotnost rampy</dt><dd>3,4 kg</dd><dt>Nosnost</dt><dd>250 kg</dd></dl>
+        <dl class="zp-catalog-facts"><div><dt>Délka</dt><dd>50 cm</dd></div><div><dt>Celková a vnitřní šířka</dt><dd>70 cm</dd></div><div><dt>Hmotnost rampy</dt><dd>3,4 kg</dd></div><div><dt>Nosnost</dt><dd>250 kg</dd></div></dl>
         <p><strong>Ověřit:</strong> krátká délka může znamenat výrazný sklon; katalogový rozměr není povolená výška schodu. Dodavatel musí potvrdit použitelnou délku, opření a omezení.</p>
         <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-dm_z810/" target="_blank" rel="noopener noreferrer">Technické údaje DMA (varianta DM5)</a></p>
       </article>
       <article class="zp-decision-card">
         <h4>DMA TRP-DM7 · 77 cm</h4>
         <p><strong>3 040 Kč</strong> · katalogová cena</p>
-        <dl><dt>Délka</dt><dd>77 cm</dd><dt>Celková a vnitřní šířka</dt><dd>70 cm</dd><dt>Hmotnost rampy</dt><dd>5,4 kg</dd><dt>Nosnost</dt><dd>250 kg</dd></dl>
+        <dl class="zp-catalog-facts"><div><dt>Délka</dt><dd>77 cm</dd></div><div><dt>Celková a vnitřní šířka</dt><dd>70 cm</dd></div><div><dt>Hmotnost rampy</dt><dd>5,4 kg</dd></div><div><dt>Nosnost</dt><dd>250 kg</dd></div></dl>
         <p><strong>Ověřit:</strong> oproti DM5 potřebuje více místa a váží o 2 kg více. Ani delší model automaticky neřeší otevírání dveří, protiskluz nebo bezpečné zastavení.</p>
         <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-dm_z810/" target="_blank" rel="noopener noreferrer">Technické údaje DMA (varianta DM7)</a></p>
       </article>
@@ -113,14 +113,14 @@ get_header();
       <article class="zp-decision-card">
         <h4>UNIZDRAV P3558 · 120 cm</h4>
         <p><strong>4 860 Kč</strong> · katalogová cena</p>
-        <dl><dt>Celková délka</dt><dd>120 cm</dd><dt>Šířka jedné části</dt><dd>35 cm</dd><dt>Hmotnost rampy</dt><dd>8,9 kg</dd><dt>Nosnost</dt><dd>275 kg</dd></dl>
+        <dl class="zp-catalog-facts"><div><dt>Celková délka</dt><dd>120 cm</dd></div><div><dt>Šířka jedné části</dt><dd>35 cm</dd></div><div><dt>Hmotnost rampy</dt><dd>8,9 kg</dd></div><div><dt>Nosnost</dt><dd>275 kg</dd></div></dl>
         <p><strong>Ověřit:</strong> prodejce udává šířku jedné části, nikoli ověřenou čistou průjezdnou šířku celé sestavy. Vyžádejte si rozměr mezi okraji v rozloženém stavu a podmínky přejezdu.</p>
         <p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/3558/sklapeci-najezdova-rampa-120-cm" target="_blank" rel="noopener noreferrer">Katalog P3558</a></p>
       </article>
       <article class="zp-decision-card">
         <h4>UNIZDRAV P3857 · 150 cm</h4>
         <p><strong>5 490 Kč</strong> · katalogová cena</p>
-        <dl><dt>Celková délka</dt><dd>150 cm</dd><dt>Šířka jedné části</dt><dd>35 cm</dd><dt>Hmotnost rampy</dt><dd>11,3 kg</dd><dt>Nosnost</dt><dd>275 kg</dd></dl>
+        <dl class="zp-catalog-facts"><div><dt>Celková délka</dt><dd>150 cm</dd></div><div><dt>Šířka jedné části</dt><dd>35 cm</dd></div><div><dt>Hmotnost rampy</dt><dd>11,3 kg</dd></div><div><dt>Nosnost</dt><dd>275 kg</dd></div></dl>
         <p><strong>Ověřit:</strong> proti P3558 je o 30 cm delší a o 2,4 kg těžší. Zkontrolujte možnost bezpečného přenášení, uskladnění, skutečný průjezd a dovolený sklon. Aktuální dostupnost není potvrzena.</p>
         <p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/3857/sklapeci-najezdova-rampa-150-cm" target="_blank" rel="noopener noreferrer">Katalog P3857</a></p>
       </article>
@@ -130,7 +130,7 @@ get_header();
       <article class="zp-decision-card">
         <h4>DMA MR 107 · dvě teleskopické ližiny</h4>
         <p><strong>280 Kč / 2 týdny · 400 Kč / měsíc</strong> · zveřejněný tarif</p>
-        <dl><dt>Délka rozložená / složená</dt><dd>210 / 124 cm</dd><dt>Šířka jedné ližiny celková / vnitřní</dt><dd>21,5 / 16 cm</dd><dt>Hmotnost</dt><dd>2 × 5,5 kg</dd><dt>Katalogová nosnost</dt><dd>250 kg (rozložení zatížení ověřit)</dd><dt>Vratná kauce</dt><dd>800 Kč</dd></dl>
+        <dl class="zp-catalog-facts"><div><dt>Délka rozložená / složená</dt><dd>210 / 124 cm</dd></div><div><dt>Šířka jedné ližiny celková / vnitřní</dt><dd>21,5 / 16 cm</dd></div><div><dt>Hmotnost</dt><dd>2 × 5,5 kg</dd></div><div><dt>Katalogová nosnost</dt><dd>250 kg (rozložení zatížení ověřit)</dd></div><div><dt>Vratná kauce</dt><dd>800 Kč</dd></div></dl>
         <p><strong>Ověřit:</strong> u dvou ližin je nutné potvrdit rozchod kol, šířku pneumatik, souosost předních a zadních kol a bezpečné vedení vozíku. Vyžádejte si přesné vymezení nosnosti sestavy; nelze ji násobit počtem ližin. Půjčení je na dotaz, nikoli potvrzená rezervace.</p>
         <p><a class="zp-text-link" href="https://www.dmapraha.cz/mr-107_z944/" target="_blank" rel="noopener noreferrer">Parametry a podmínky půjčovny DMA</a></p>
       </article>

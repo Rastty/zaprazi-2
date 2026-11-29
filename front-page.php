@@ -44,6 +44,18 @@
       <p>Odpovězte na několik praktických otázek. Neptáme se na diagnózu a odpovědi se v této verzi nikam neukládají.</p>
 
       <div id="zp-mobility-advisor" class="zp-advisor-form" role="form" aria-describedby="zp-advisor-privacy">
+        <nav id="zp-mobility-steps" class="zp-advisor-steps zp-mobility-journey" aria-label="Průběh poradce" hidden>
+          <ol>
+            <li data-zp-journey-step="1" aria-current="step"><span>1</span><strong>Vaše potřeby</strong></li>
+            <li data-zp-journey-step="2"><span>2</span><strong>Kontrola modelu</strong></li>
+            <li data-zp-journey-step="3"><span>3</span><strong>Možnosti pořízení</strong></li>
+          </ol>
+          <p>Nejdřív vybereme typ pomůcky. Nabídka konkrétního výrobku se zpřístupní až po všech jeho kontrolách.</p>
+        </nav>
+        <details id="zp-mobility-needs-stage" class="zp-bath-needs-stage" open>
+          <summary>1. Vaše potřeby a způsob chůze</summary>
+          <div class="zp-bath-needs-fields">
+            <p class="zp-advisor-stage-intro">Odpovězte podle skutečné situace. Pokud si nejste jistí, zvolte „Nevím“, kde je tato možnost k dispozici.</p>
         <fieldset class="zp-fieldset" data-zp-required-group="environment">
           <legend>Kde člověk potřebuje oporu při chůzi?</legend>
           <label class="zp-choice"><input type="radio" name="environment" value="indoor" required><span><strong>Hlavně doma</strong><small>Byt, dům, krátké přesuny mezi místnostmi.</small></span></label>
@@ -87,8 +99,13 @@
           <label class="zp-choice"><input type="radio" name="duration" value="unknown" checked><span><strong>Nevím</strong></span></label>
         </fieldset>
 
+          </div>
+        </details>
         <div id="zp-advisor-errors" class="zp-advisor-errors" role="alert" aria-live="assertive" hidden></div>
-        <button class="zp-btn zp-submit" type="button" id="zp-mobility-submit">Zjistit vhodný další krok</button>
+        <div class="zp-advisor-action">
+          <p id="zp-mobility-progress" class="zp-advisor-progress" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+          <button class="zp-btn zp-submit" type="button" id="zp-mobility-submit">Zjistit vhodný další krok</button>
+        </div>
         <p id="zp-advisor-privacy" class="zp-privacy-note">Odpovědi z poradce se neodesílají na server a nejsou součástí adresy stránky.</p>
       </div>
       <noscript><p class="zp-disclaimer">Pro spuštění Domácího poradce je potřeba JavaScript. Bez něj se žádné odpovědi neodesílají.</p></noscript>

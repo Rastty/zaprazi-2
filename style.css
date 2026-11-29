@@ -788,3 +788,13 @@ a{color:inherit}
 .zp-acquisition-options a{overflow-wrap:anywhere}
 .zp-acquisition-options details>summary{min-height:44px;padding:8px 0;cursor:pointer;font-weight:750}
 @media(max-width:540px){:is(#zp-bathroom-preview,#zp-bathroom-result) .zp-facts,.zp-acquisition-summary .zp-acquisition-options{grid-template-columns:minmax(0,1fr)}}
+
+/* Homepage mobility: keep model checks immediately within reach on mobile. */
+#zp-mobility-result .zp-advisor-next{padding:14px 16px;border-radius:12px;border-left:4px solid var(--zp-accent);background:var(--zp-accent-2)}
+.zp-mobility-result-jump{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.zp-mobility-result-jump .zp-link-btn,.zp-mobility-result-jump .zp-advisor-back{flex:1 1 200px;display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;margin:0;white-space:normal;line-height:1.4}
+#zp-mobility-models{scroll-margin-top:24px}
+#zp-mobility-result .zp-mobility-product-card .zp-fit-locked-offers .zp-offer .zp-link-btn{min-height:52px}
+#zp-mobility-result .zp-acquisition-summary>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#zp-mobility-result .zp-acquisition-summary>div>article{min-width:0;padding:16px;border:1px solid var(--zp-line);border-radius:12px;background:var(--zp-paper)}
+@media(max-width:540px){.zp-mobility-result-jump{display:grid;grid-template-columns:minmax(0,1fr)}#zp-mobility-result .zp-acquisition-summary>div{grid-template-columns:minmax(0,1fr)}}

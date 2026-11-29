@@ -31,13 +31,45 @@ if (form && result && submitButton && errorBox) {
   });
 
   installMobilityProductFitGate(result);
+  const steps = document.querySelector("#zp-mobility-steps");
+  const needsStage = document.querySelector("#zp-mobility-needs-stage");
+  const progress = document.querySelector("#zp-mobility-progress");
+  const setNeedsOpen = open => { if (needsStage) needsStage.open = open; };
+  // Presentational only: inspect the actual offer visibility AFTER the existing
+  // per-model gate listener. Never count checkboxes as an independent approval.
+  const syncJourney = (step = 1, message = "") => {
+    if (steps) {
+      steps.hidden = false;
+      steps.querySelectorAll("[data-zp-journey-step]").forEach(item => {
+        if (Number(item.dataset.zpJourneyStep) === step) item.setAttribute("aria-current", "step");
+        else item.removeAttribute("aria-current");
+      });
+    }
+    if (!progress) return;
+    if (step === 1 && !message) {
+      const groups = [...form.querySelectorAll("[data-zp-required-group]")].filter(group => !group.hidden);
+      const answered = groups.filter(group => checkedValue(group.dataset.zpRequiredGroup)).length;
+      message = "Povinné otázky: " + answered + " z " + groups.length + " zodpovězeno. Odpověď není potvrzením vhodnosti.";
+    }
+    if (progress.textContent !== message) progress.textContent = message;
+    progress.hidden = false;
+  };
+  if (steps) result.addEventListener("change", event => {
+    if (!event.target?.matches?.("[data-zp-mobility-fit-confirm]")) return;
+    const sections = [...result.querySelectorAll(".zp-fit-locked-offers")];
+    const opened = sections.filter(section => !section.hidden).length;
+    syncJourney(opened ? 3 : 2, opened
+      ? "Nabídky zpřístupněny u " + opened + " z " + sections.length + " modelů. Každý model má vlastní kontroly."
+      : "Nabídky zůstávají uzamčené. Dokončete kontroly konkrétního modelu níže.");
+  });
 
   // A blocked result must provide a practical way back to the question
   // which decides whether we can safely continue. Keep all old offers
   // hidden until the person deliberately makes a new choice.
   result.addEventListener("click", (event) => {
-    const editButton = event.target?.closest?.("[data-zp-edit-answers]");
+    const editButton = event.target?.closest?.("[data-zp-edit-answers]") || event.target?.closest?.("[data-zp-mobility-edit-top]");
     if (!editButton) return;
+    setNeedsOpen(true);
     const fromStart = editButton.dataset?.zpEditFocus === "start";
     const environment = form.querySelector('input[name="environment"]:checked')?.value;
     const support = form.querySelector('input[name="supportNeed"]:checked')?.value;
@@ -93,12 +125,17 @@ if (form && result && submitButton && errorBox) {
     const facts = [
       product.facts.heightCm ? `výška madel / chodítka: ${product.facts.heightCm} cm` : null,
       product.facts.widthCm ? `šířka: ${product.facts.widthCm} cm` : null,
+      product.facts.depthCm ? `hloubka: ${product.facts.depthCm} cm` : null,
+      product.facts.innerWidthCm ? `vnitřní šířka: ${product.facts.innerWidthCm} cm` : null,
+      product.facts.foldedCm ? `rozměry ve složeném stavu: ${product.facts.foldedCm} cm` : null,
+      product.facts.frontWheelDiameterCm ? `průměr předních koleček: ${product.facts.frontWheelDiameterCm} cm` : null,
+      product.facts.wheelCm ? `rozměry kol: ${product.facts.wheelCm} cm` : null,
       product.facts.weightKg ? `hmotnost: ${product.facts.weightKg} kg` : null,
       product.facts.maxUserWeightKg ? `max. nosnost: ${product.facts.maxUserWeightKg} kg` : null,
       product.facts.seatHeightCm ? `výška sedátka: ${product.facts.seatHeightCm} cm` : null
     ].filter(Boolean);
 
-    return facts.map((fact) => `<li>${escapeHtml(fact)}</li>`).join("");
+    return facts.map((fact) => `<li>${escapeHtml(fact.replace(/(\d)\.(\d)/g, "$1,$2"))}</li>`).join("");
   };
 
   const resolveOffer = (offer) => {
@@ -208,8 +245,8 @@ if (form && result && submitButton && errorBox) {
     if (!products.length) return "";
 
     return `
-      <section class="zp-product-section">
-        <h3>Ověřené výrobky k porovnání</h3>
+      <section id="zp-mobility-models" class="zp-product-section">
+        <h3>2. Konkrétní modely k ověření</h3>
         <p class="zp-muted-copy">Nejde o potvrzení individuální zdravotní vhodnosti. Shortlist vychází z praktických odpovědí a ověřených technických údajů.</p>
         <div class="zp-product-grid">
           ${products.map((product) => `
@@ -315,6 +352,7 @@ if (form && result && submitButton && errorBox) {
       : `Doplňte prosím ${missing.length} zvýrazněné otázky.`;
     errorBox.hidden = false;
 
+    setNeedsOpen(true);
     const firstMissing = missing[0];
     firstMissing.setAttribute("tabindex", "-1");
     firstMissing.focus();
@@ -348,8 +386,10 @@ if (form && result && submitButton && errorBox) {
   };
 
   updateConditionalQuestions();
+  syncJourney(1);
 
   form.addEventListener("change", (event) => {
+    setNeedsOpen(true);
     if (["environment", "supportNeed", "seatNeeded"].includes(event.target?.name)) {
       updateConditionalQuestions();
     }
@@ -367,6 +407,7 @@ if (form && result && submitButton && errorBox) {
       }
     }
 
+    syncJourney(1);
     if (!builderStarted) {
       builderStarted = true;
       track("builder_start");
@@ -467,10 +508,11 @@ if (form && result && submitButton && errorBox) {
     result.innerHTML = `
       ${statusLabel(output.status, output.missing) ? `<p class="zp-result-status">${escapeHtml(statusLabel(output.status, output.missing))}</p>` : ""}
       <h2>${escapeHtml(output.headline)}</h2>
-      <p>${escapeHtml(output.nextStep)}</p>
+      <div class="zp-advisor-next"><strong>Co udělat dál</strong><p>${escapeHtml(output.nextStep)}</p></div>
       ${quickGuideMarkup}
-      ${recommendations}
+      ${output.status === "candidate" && products.length ? '<p class="zp-mobility-result-jump"><a class="zp-link-btn" href="#zp-mobility-models">Přejít na model a jeho kontroly</a> <button type="button" class="zp-advisor-back" data-zp-mobility-edit-top="1" data-zp-edit-focus="start">Upravit úvodní odpovědi</button></p>' : ""}
       ${renderProducts(products, fitOptions, duration)}
+      ${recommendations}
       ${acquisition}
       ${renderAcquisitionEvidence(ids, duration)}
       ${environmentGuide}
@@ -489,6 +531,11 @@ if (form && result && submitButton && errorBox) {
     });
 
     result.hidden = false;
+    const hasModel = output.status === "candidate" && products.length > 0;
+    setNeedsOpen(!hasModel);
+    syncJourney(hasModel ? 2 : 1, hasModel
+      ? "Nyní ověřte konkrétní model. Nabídky jsou dosud uzamčené."
+      : "Výsledek je níže. Pokud nelze bezpečně vybrat model, postupujte podle dalšího doporučeného kroku.");
     result.focus();
   });
 }

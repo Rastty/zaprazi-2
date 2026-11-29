@@ -60,7 +60,7 @@ function renderSpecialist(advisor, affiliate = true) {
     recommendMobility, getMobilityProducts, renderMobilityProductFitGate,
     installMobilityProductFitGate, getMobilityNextSteps, getMobilitySafeRecovery,
     EVIDENCE_FRESHNESS_DAYS,
-    evidenceFreshness:(checkedAt,days)=>evidenceFreshness(checkedAt,days,new Date("2026-11-19T12:00:00Z"))
+    evidenceFreshness:(checkedAt,days)=>evidenceFreshness(checkedAt,days,new Date("2026-11-29T12:00:00Z"))
   }, { timeout: 1500, filename: `${advisor}-advisor.js` });
   assert.ok(submit.clickHandler);
   submit.clickHandler();

@@ -3,8 +3,8 @@
   "changes": [
     {
       "path": "/rollator-pro-seniory/",
-      "mergedDate": "2026-11-27",
-      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/952"
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
     },
     {
       "path": "/choditka-pro-seniory/",
@@ -23,8 +23,8 @@
     },
     {
       "path": "/senior-nemuze-vstat-z-postele/",
-      "mergedDate": "2026-11-16",
-      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/809"
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
     },
     {
       "path": "/prevoz-seniora-k-lekari/",
@@ -40,6 +40,41 @@
       "path": "/vstavani-z-kresla-pro-seniora/",
       "mergedDate": "2026-11-29",
       "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/975"
+    },
+    {
+      "path": "/choditko-do-bytu-pro-seniory/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
+    },
+    {
+      "path": "/najezdova-rampa-na-jeden-schod/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
+    },
+    {
+      "path": "/nastavec-na-wc-pro-seniory/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
+    },
+    {
+      "path": "/prahy-pro-choditko-a-vozik/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
+    },
+    {
+      "path": "/schody-pro-seniora-doma/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
+    },
+    {
+      "path": "/sprchovaci-zidle-pro-seniory/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
+    },
+    {
+      "path": "/toaletni-zidle-pro-seniory/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
     }
   ]
 }

@@ -79,5 +79,5 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
     "kompenzacni-pomucky-pro-seniory","co-zmerit-pred-vyberem-choditka",
     "choditka-pro-seniory","rollator-pro-seniory","senior-nemuze-vstat-z-postele",
     "jak-vybrat-pecovatelskou-sluzbu","navrat-z-nemocnice",
-    "otazky-pred-propustenim-z-nemocnice","senior-malo-pije","prevoz-seniora-k-lekari","oblekani-ponozek-a-kalhot-bez-ohybani","vstavani-z-kresla-pro-seniora"].sort());
+    "otazky-pred-propustenim-z-nemocnice","senior-malo-pije","prevoz-seniora-k-lekari","oblekani-ponozek-a-kalhot-bez-ohybani","vstavani-z-kresla-pro-seniora","najezdova-rampa-na-jeden-schod","prahy-pro-choditko-a-vozik","schody-pro-seniora-doma","choditko-do-bytu-pro-seniory","toaletni-zidle-pro-seniory","sprchovaci-zidle-pro-seniory","nastavec-na-wc-pro-seniory"].sort());
 });

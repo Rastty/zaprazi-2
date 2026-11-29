@@ -40,9 +40,14 @@ export function materialLastmodDates(source) {
 export const SOURCE_DATES=materialLastmodDates(
   readFileSync(new URL("../src/seo/https-sitemaps.php",import.meta.url),"utf8")
 );
+// Exact observed 0.8.258 material baseline; seven new URLs and two revised dates belong only to 0.8.259.
+export const PREDEPLOY_258_MATERIAL_DATES=Object.freeze(Object.fromEntries(
+  Object.entries(SOURCE_DATES).filter(([path])=>!["/najezdova-rampa-na-jeden-schod/","/prahy-pro-choditko-a-vozik/","/schody-pro-seniora-doma/","/choditko-do-bytu-pro-seniory/","/toaletni-zidle-pro-seniory/","/sprchovaci-zidle-pro-seniory/","/nastavec-na-wc-pro-seniory/"].includes(path))
+    .map(([path,date])=>[path,path==="/rollator-pro-seniory/"?"2026-11-27":path==="/senior-nemuze-vstat-z-postele/"?"2026-11-09":date])
+));
 // Exact observed 0.8.257 material set, before three editorial expansions in 0.8.258.
 export const PREDEPLOY_257_MATERIAL_DATES=Object.freeze(Object.fromEntries(
-  Object.entries(SOURCE_DATES).filter(([path])=>!["/prevoz-seniora-k-lekari/","/oblekani-ponozek-a-kalhot-bez-ohybani/","/vstavani-z-kresla-pro-seniora/"].includes(path))
+  Object.entries(PREDEPLOY_258_MATERIAL_DATES).filter(([path])=>!["/prevoz-seniora-k-lekari/","/oblekani-ponozek-a-kalhot-bez-ohybani/","/vstavani-z-kresla-pro-seniora/"].includes(path))
 ));
 // Exact observed predecessor of the three substantive 0.8.257 edits.
 export const PREDEPLOY_256_MATERIAL_DATES=Object.freeze(Object.fromEntries(
@@ -249,6 +254,8 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
     return {dates:PREDEPLOY_256_MATERIAL_DATES,mode:"predeploy_verified_256_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.258"&&liveRelease==="0.8.257")
     return {dates:PREDEPLOY_257_MATERIAL_DATES,mode:"predeploy_verified_257_dates_only"};
+  if(event==="pull_request"&&sourceRelease==="0.8.259"&&liveRelease==="0.8.258")
+    return {dates:PREDEPLOY_258_MATERIAL_DATES,mode:"predeploy_verified_258_dates_only"};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

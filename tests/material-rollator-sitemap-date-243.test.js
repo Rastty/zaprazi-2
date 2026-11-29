@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {
-  SOURCE_DATES,PREDEPLOY_242_MATERIAL_DATES,PREDEPLOY_250_MATERIAL_DATES,
+  SOURCE_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_242_MATERIAL_DATES,PREDEPLOY_250_MATERIAL_DATES,
   assertMaterialLastmod,selectLiveSitemapScope
 } from "../scripts/audit-205-postdeploy-seo.mjs";
 
@@ -14,9 +14,10 @@ const xmlFor=dates=>"<urlset>"+Object.entries(dates).map(([slug,date])=>
 
 test("20 November rollator date is tied to merged substantive editorial evidence",()=>{
   assert.equal(PREDEPLOY_250_MATERIAL_DATES[path],"2026-11-20");
-  assert.equal(SOURCE_DATES[path],"2026-11-27");
+  assert.equal(PREDEPLOY_258_MATERIAL_DATES[path],"2026-11-27");
+  assert.equal(SOURCE_DATES[path],"2026-11-29");
   assert.equal(PREDEPLOY_242_MATERIAL_DATES[path],"2026-11-10");
-  assert.deepEqual(Object.keys(SOURCE_DATES).filter(p=>!["/madlo-k-wc-pro-seniory/","/sedatko-do-vany-pro-seniory/","/prevoz-seniora-k-lekari/","/oblekani-ponozek-a-kalhot-bez-ohybani/","/vstavani-z-kresla-pro-seniora/"].includes(p)),Object.keys(PREDEPLOY_242_MATERIAL_DATES));
+  assert.deepEqual(Object.keys(PREDEPLOY_258_MATERIAL_DATES).filter(p=>!["/madlo-k-wc-pro-seniory/","/sedatko-do-vany-pro-seniory/","/prevoz-seniora-k-lekari/","/oblekani-ponozek-a-kalhot-bez-ohybani/","/vstavani-z-kresla-pro-seniora/"].includes(p)),Object.keys(PREDEPLOY_242_MATERIAL_DATES));
   assert.deepEqual(edits.changes.filter(change=>change.path===path),[{
     path,mergedDate:"2026-11-27",
     pullRequest:"https://github.com/Rastty/zaprazi-2/pull/952"
@@ -29,7 +30,7 @@ test("old live sitemap is valid only as a predeploy predecessor",()=>{
   assert.equal(assertMaterialLastmod(old,"2026-11-20",PREDEPLOY_242_MATERIAL_DATES).lastmodsVerified,12);
   assert.throws(()=>assertMaterialLastmod(old,"2026-11-20",SOURCE_DATES),
     /SITEMAP_MISSING_OR_DUPLICATE_PAGE|SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
-  assert.equal(assertMaterialLastmod(updated,"2026-11-29",SOURCE_DATES).lastmodsVerified,17);
+  assert.equal(assertMaterialLastmod(updated,"2026-11-29",SOURCE_DATES).lastmodsVerified,24);
   assert.throws(()=>assertMaterialLastmod(updated,"2026-11-19",SOURCE_DATES),
     /SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
 });

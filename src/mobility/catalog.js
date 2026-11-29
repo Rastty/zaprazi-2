@@ -39,7 +39,7 @@ export const MOBILITY_PRODUCTS = Object.freeze([
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
         note: "Obchod uvádí, že nespolupracuje se zdravotními pojišťovnami a nákup je plně hrazen zákazníkem.",
-        checkedAt: "2026-11-19"
+        checkedAt: "2026-11-29"
       }
     ]
   },
@@ -81,7 +81,7 @@ export const MOBILITY_PRODUCTS = Object.freeze([
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
         note: "Obchod uvádí, že nespolupracuje se zdravotními pojišťovnami a nákup je plně hrazen zákazníkem.",
-        checkedAt: "2026-11-19"
+        checkedAt: "2026-11-29"
       }
     ]
   },

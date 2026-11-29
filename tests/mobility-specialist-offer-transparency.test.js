@@ -8,7 +8,7 @@ import { renderMobilityProductFitGate, installMobilityProductFitGate } from "../
 import { getMobilityNextSteps, getMobilitySafeRecovery } from "../src/mobility/next-steps.js";
 import { EVIDENCE_FRESHNESS_DAYS, evidenceFreshness } from "../src/evidence/freshness.js";
 
-function renderSpecialist(advisor, affiliate = true) {
+function renderSpecialist(advisor, affiliate = true, now = "2026-11-29T12:00:00Z") {
   const indoor = advisor === "indoor-walker";
   const state = indoor
     ? { supportNeed: "steady", canLiftWalker: "no", duration: "unknown" }
@@ -60,7 +60,7 @@ function renderSpecialist(advisor, affiliate = true) {
     recommendMobility, getMobilityProducts, renderMobilityProductFitGate,
     installMobilityProductFitGate, getMobilityNextSteps, getMobilitySafeRecovery,
     EVIDENCE_FRESHNESS_DAYS,
-    evidenceFreshness:(checkedAt,days)=>evidenceFreshness(checkedAt,days,new Date("2026-11-29T12:00:00Z"))
+    evidenceFreshness:(checkedAt,days)=>evidenceFreshness(checkedAt,days,new Date(now))
   }, { timeout: 1500, filename: `${advisor}-advisor.js` });
   assert.ok(submit.clickHandler);
   submit.clickHandler();
@@ -102,3 +102,18 @@ for (const advisor of ["indoor-walker", "rollator"]) {
     }
   });
 }
+
+
+test("WA21 dated merchant snapshot stays inside fit gate and expires after 30 days",()=>{
+  const {html}=renderSpecialist("indoor-walker");
+  const [outside,inside]=html.split('<div class="zp-fit-locked-offers" hidden>');
+  assert.doesNotMatch(outside,/data-zp-merchant-snapshot/);
+  assert.match(inside,/data-zp-merchant-snapshot="1"/);
+  assert.match(inside,/1\s990 Kč/);
+  assert.match(inside,/29\. 11\. 2026/);
+  assert.match(inside,/Prodejce tehdy uváděl skladem/);
+  const old=renderSpecialist("indoor-walker",true,"2026-12-30T12:00:00Z").html;
+  assert.doesNotMatch(old,/data-zp-merchant-snapshot/);
+  assert.match(old,/30 dnech znovu ověřena/);
+  assert.doesNotMatch(renderSpecialist("rollator").html,/data-zp-merchant-snapshot/);
+});

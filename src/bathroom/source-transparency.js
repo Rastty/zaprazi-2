@@ -66,7 +66,16 @@ export function renderBathroomProductEvidence(product,escapeHtml){
 export function renderBathroomOfferFreshness(offer, escapeHtml, now = new Date()) {
   if (typeof escapeHtml !== "function") throw new Error("HTML escaping is required");
   const { status } = evidenceFreshness(offer?.checkedAt, EVIDENCE_FRESHNESS_DAYS.merchantOffer, now);
-  if (status === "fresh") return "";
+  if (status === "fresh") {
+    if (!Number.isSafeInteger(offer?.priceSnapshotKc) || offer.priceSnapshotKc <= 0 ||
+        !["in_stock", "on_the_way"].includes(offer.availabilitySnapshot)) return "";
+    const price = new Intl.NumberFormat("cs-CZ").format(offer.priceSnapshotKc);
+    const date = offer.checkedAt.split("-").reverse().map(Number).join(". ");
+    const availability = offer.availabilitySnapshot === "on_the_way"
+      ? "Prodejce tehdy uváděl zboží na cestě; termín není potvrzen."
+      : "Prodejce tehdy uváděl skladem.";
+    return `<p class="zp-muted-copy" data-zp-merchant-snapshot="1"><strong>${escapeHtml(price)} Kč</strong> · katalogový snímek ${escapeHtml(date)}. ${escapeHtml(availability)} Aktuální cenu, dostupnost a úplné náklady ověřte u prodejce.</p>`;
+  }
   const message = status === "stale"
     ? `Obchodní nabídka nebyla v posledních ${EVIDENCE_FRESHNESS_DAYS.merchantOffer} dnech znovu ověřena (${dateLabel(offer.checkedAt)}).`
     : "Datum poslední kontroly obchodní nabídky není spolehlivě doloženo.";

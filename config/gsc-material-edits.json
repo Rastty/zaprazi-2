@@ -75,6 +75,11 @@
       "path": "/toaletni-zidle-pro-seniory/",
       "mergedDate": "2026-11-29",
       "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/981"
+    },
+    {
+      "path": "/pujceni-choditka/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/988"
     }
   ]
 }

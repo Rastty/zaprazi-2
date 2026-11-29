@@ -74,3 +74,31 @@ test("Merchant offer age is disclosed across every bathroom Advisor without disa
     assert.match(src,/data-zp-[a-z-]+-merchant-link/,key+" must preserve gated outbound links");
   }
 });
+
+
+test("Seven exact dated bathroom offers show price only while fresh; variant-uncertain offers do not",()=>{
+  const expected={"unizdrav-p2868":785,"besco-bs15":1990,"unizdrav-p2015":1123,"unizdrav-p2807":1915,"unizdrav-p2062":1618,"besco-bs008":1150,"unizdrav-p2203":2118};
+  const products=getBathroomProducts(Object.keys(expected));
+  assert.equal(products.length,7);
+  for(const product of products){
+    const offer=product.offers[0];
+    assert.equal(offer.priceSnapshotKc,expected[product.id]);
+    const html=renderBathroomOfferFreshness(offer,escapeHtml,new Date("2026-11-29T12:00:00Z"));
+    assert.match(html,/data-zp-merchant-snapshot="1"/);
+    assert.ok(html.includes(new Intl.NumberFormat("cs-CZ").format(expected[product.id])+" Kč"));
+    assert.match(html,/29\. 11\. 2026/);
+    assert.match(html,/Prodejce tehdy uváděl skladem/);
+    assert.doesNotMatch(html,/<a\b/);
+    const expired=renderBathroomOfferFreshness(offer,escapeHtml,new Date("2026-12-30T12:00:00Z"));
+    assert.match(expired,/data-zp-bath-offer-freshness="stale"/);
+    assert.doesNotMatch(expired,/data-zp-merchant-snapshot/);
+  }
+  for(const priceSnapshotKc of [0,-1,1.5,"1000",NaN]){
+    assert.equal(renderBathroomOfferFreshness({checkedAt:"2026-11-29",priceSnapshotKc,availabilitySnapshot:"in_stock"},escapeHtml,new Date("2026-11-29T12:00:00Z")),"");
+  }
+  assert.doesNotMatch(renderBathroomOfferFreshness(getBathroomProducts(["unizdrav-p2131"])[0].offers[0],escapeHtml,new Date("2026-11-29T12:00:00Z")),/data-zp-merchant-snapshot/);
+  for(const key of ["bathroom","toilet-riser","toilet-chair","shower-chair","toilet-support","bath-transfer"]){
+    const src=readFileSync(new URL("../assets/js/"+key+"-advisor.js",import.meta.url),"utf8");
+    assert.ok(src.indexOf("renderBathroomOfferFreshness(offer") < src.indexOf("merchant-link"),key+" shows evidence before the CTA");
+  }
+});

@@ -35,7 +35,7 @@ get_header();
           <li><a href="#urgentni-situace-prevoz">Kdy volat 155</a></li>
           <li><a href="#vyber-dopravy">Výběr dopravy</a></li>
           <li><a href="#senior-taxi-k-lekari">Senior Taxi a úhrada</a></li>
-          <li><a href="#ceny-senior-taxi">Ceny a rezervace v devíti lokalitách</a></li>
+          <li><a href="#senior-taxi-mesta">Ceny a rezervace v devíti lokalitách</a></li>
           <li><a href="#kdo-vystavuje-prikaz">Příkaz tam i zpět</a></li>
           <li><a href="#vozik-a-schody">Vozík a schody</a></li>
           <li><a href="#otazky-pro-lekare">7 otázek pro lékaře</a></li>
@@ -139,7 +139,7 @@ get_header();
       <p class="zp-muted-copy">Podklady ověřeny 28. 11. 2026: <a class="zp-text-link" href="https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/prispevek-na-dopravu-taxi-sluzbou" target="_blank" rel="noopener noreferrer">VZP – doprava taxi</a> a <a class="zp-text-link" href="https://www.vzp.cz/poskytovatele/informace-pro-praxi/poradna/vyuctovani-nahrady-cestovnich-nakladu-soukromym-vozidlem" target="_blank" rel="noopener noreferrer">VZP – vyúčtování cestovních nákladů</a>. Podmínky se vztahují na zdravotně indikovanou dopravu, nikoli automaticky na všechny seniory či všechny jízdy.</p>
       <h3>Kolik stojí Senior Taxi? Podmínky se liší podle obce.</h3>
       <p>Neexistuje jednotná cena Senior Taxi ani celostátní věková hranice. Následujících devět příkladů vychází z veřejných informací samospráv a městského dopravního podniku, prověřených 28.–29. 11. 2026. Uvedené částky jsou zveřejněné tarify, nikoli nabídka Zápraží ani potvrzení dostupnosti vozu.</p>
-      <nav class="zp-guide-jump-inner" aria-label="Najít místní tarif Senior Taxi">
+      <nav id="senior-taxi-mesta" class="zp-guide-jump-inner" aria-label="Najít místní tarif Senior Taxi">
         <p class="zp-guide-jump-label">Vyberte své město</p>
         <ul class="zp-guide-jump-list">
           <li><a href="#senior-taxi-zlin">Zlín</a></li>
@@ -307,7 +307,7 @@ get_header();
     <div class="zp-wrap zp-faq">
       <p class="zp-kicker">Časté otázky</p>
       <h2 class="zp-section-title">Na co se rodiny nejčastěji ptají?</h2>
-      <details><summary>Kolik stojí Senior Taxi k lékaři a zpět?</summary><p>Cenu stanovuje konkrétní obec nebo provozovatel. V příkladech ověřených 28. 11. 2026 vychází dvě standardní jízdy ve Zlíně na 80 Kč a v Praze 6 na 100 Kč. Nejde o celostátní sazbu. <a class="zp-text-link" href="#ceny-senior-taxi">Srovnání devíti místních tarifů a podmínek</a> pomůže zjistit, co je třeba ověřit před rezervací.</p></details>
+      <details><summary>Kolik stojí Senior Taxi k lékaři a zpět?</summary><p>Cenu stanovuje konkrétní obec nebo provozovatel. V příkladech ověřených 28. 11. 2026 vychází dvě standardní jízdy ve Zlíně na 80 Kč a v Praze 6 na 100 Kč. Nejde o celostátní sazbu. <a class="zp-text-link" href="#senior-taxi-mesta">Srovnání devíti místních tarifů a podmínek</a> pomůže zjistit, co je třeba ověřit před rezervací.</p></details>
       <details><summary>Stačí vysoký věk, aby byl převoz sanitkou zdarma?</summary><p>Ne. Rozhodují prokazatelné zdravotní důvody a aktuální posouzení lékaře; samotný věk, osamělost nebo špatné dopravní spojení nárok nezakládají.</p></details>
       <details><summary>Můžeme objednat běžnou sanitku a předpokládat, že odveze i invalidní vozík?</summary><p>Ne. O přepravě vozíku se musí dopravce výslovně informovat. NZIP upozorňuje, že sanitní přepravce nemusí převážet kompenzační pomůcku, pokud na ni není vozidlo vybavené. U zdravotně indikované přepravy osob převážně na vozíku existují zvláštní podmínky pro upraveného dopravce.</p></details>
       <details><summary>Kdo vystaví příkaz na cestu zpět?</summary><p>Posuzuje to lékař, který poskytl zdravotní péči. Příkaz na cestu tam automaticky nezaručuje zpáteční jízdu; nezapomeňte ji předem domluvit.</p></details>

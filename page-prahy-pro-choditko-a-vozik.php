@@ -15,9 +15,10 @@ get_header();
         <a class="zp-btn" href="#mereni-prahu">Sedm měření před úpravou</a>
         <a class="zp-text-link" href="#reseni-prahu">Které řešení dává smysl?</a>
         <a class="zp-text-link" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Chodítko doma: ověřit vhodný typ v poradci</a>
+        <a class="zp-text-link" href="#srovnani-klinu-na-prah">Šest variant a ceny</a>
         <a class="zp-text-link" href="#pracovni-list-prahy">Seznam pro rodinu</a>
       </div>
-      <p class="zp-muted-copy">Praktická reference · zpracováno 26. 10. 2026 · bez zadávání zdravotních údajů. Nejde o stavební posudek, individuální rehabilitační doporučení ani projekt rampy.</p>
+      <p class="zp-muted-copy">Praktická reference · zpracováno 26. 10. 2026 · katalogové srovnání doplněno 29. 11. 2026 · bez zadávání zdravotních údajů. Nejde o stavební posudek, individuální rehabilitační doporučení ani projekt rampy.</p>
     </div>
   </section>
 
@@ -103,6 +104,74 @@ get_header();
     </div>
   </section>
 
+
+  <section id="srovnani-klinu-na-prah" class="zp-section" aria-labelledby="kliny-na-prah-nadpis">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Konkrétní příklady · před objednávkou</p>
+      <h2 id="kliny-na-prah-nadpis" class="zp-section-title">Nájezdový klín na práh 2–4 cm, nebo přejezdový můstek? Šest variant a ceny.</h2>
+      <p>Při hledání nájezdové rampy přes dveřní práh lze narazit na gumové klíny a na hliníkové či duralové přejezdové můstky. První typ se přikládá k překážce z potřebné strany, druhý má jiný profil a může překlenout překážku z obou stran. Nejde o univerzální náhradu stavební úpravy ani o automatické doporučení pro vozík či chodítko.</p>
+      <p class="zp-disclaimer">Údaje z veřejných katalogových výpisů dodavatele DMA čtených 29. 11. 2026; výpisy mohou být starší. Ceny jsou orientační historický snímek, nikoli garantované nabídky. Výběr zahrnuje jediného dodavatele, není žebříčkem trhu ani nezávislou zkouškou. Skutečné dodání a návod přesné varianty je třeba potvrdit.</p>
+      <h3>Gumové nájezdové klíny pro nízké překážky</h3>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h4>DMA RTN 2521 · 2,5 cm</h4>
+          <p><strong>720 Kč</strong> · cena z katalogu</p>
+          <dl><dt>Výška výrobku</dt><dd>2,5 cm</dd><dt>Celková šířka</dt><dd>110 cm</dd><dt>Celková délka</dt><dd>21 cm</dd><dt>Hmotnost</dt><dd>3,7 kg</dd><dt>Katalogová nosnost</dt><dd>400 kg</dd></dl>
+          <p><strong>Co prověřit:</strong> Široké provedení se zkosenými konci. Předem zkontrolujte prostor kolem zárubní a směr otevírání dveří.</p>
+          <p><a class="zp-text-link" href="https://www.dmapraha.cz/rtn_z35354/" target="_blank" rel="noopener noreferrer">Zdroj parametrů RTN 2521</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h4>DMA 2030 · 3 cm</h4>
+          <p><strong>950 Kč</strong> · cena z katalogu</p>
+          <dl><dt>Výška výrobku</dt><dd>3 cm</dd><dt>Celková šířka</dt><dd>90 cm</dd><dt>Celková délka</dt><dd>20 cm</dd><dt>Hmotnost</dt><dd>4 kg</dd><dt>Katalogová nosnost</dt><dd>270 kg</dd></dl>
+          <p><strong>Co prověřit:</strong> Dodavatel připouští úpravu šířky seříznutím; postup a zachování bezpečné funkce potvrďte s ním.</p>
+          <p><a class="zp-text-link" href="https://www.dmapraha.cz/2030_z26388/" target="_blank" rel="noopener noreferrer">Zdroj parametrů 2030</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h4>DMA RTN 3838 · 3,8 cm</h4>
+          <p><strong>1 120 Kč</strong> · cena z katalogu</p>
+          <dl><dt>Výška výrobku</dt><dd>3,8 cm</dd><dt>Celková šířka</dt><dd>110 cm</dd><dt>Celková délka</dt><dd>32 cm</dd><dt>Hmotnost</dt><dd>9 kg</dd><dt>Katalogová nosnost</dt><dd>400 kg</dd></dl>
+          <p><strong>Co prověřit:</strong> Oproti 2521 potřebuje více místa a je výrazně těžší. Ověřte manipulaci a stabilní dosednutí.</p>
+          <p><a class="zp-text-link" href="https://www.dmapraha.cz/rtn_z35354/" target="_blank" rel="noopener noreferrer">Zdroj parametrů RTN 3838</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h4>DMA 2040 · 4 cm</h4>
+          <p><strong>1 300 Kč</strong> · cena z katalogu</p>
+          <dl><dt>Výška výrobku</dt><dd>4 cm</dd><dt>Celková šířka</dt><dd>90 cm</dd><dt>Celková délka</dt><dd>20 cm</dd><dt>Hmotnost</dt><dd>6,5 kg</dd><dt>Katalogová nosnost</dt><dd>270 kg</dd></dl>
+          <p><strong>Co prověřit:</strong> Má stejnou katalogovou délku jako 2030, ale větší výšku. Není automaticky zaměnitelný s klínem 3 cm.</p>
+          <p><a class="zp-text-link" href="https://www.dmapraha.cz/2040_z37455/" target="_blank" rel="noopener noreferrer">Zdroj parametrů 2040</a></p>
+        </article>
+      </div>
+      <h3>Oboustranné přejezdové rampy</h3>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h4>DMA TRP-DB6 · 6 cm</h4>
+          <p><strong>2 800 Kč</strong> · cena z katalogu</p>
+          <dl><dt>Výška výrobku</dt><dd>6 cm</dd><dt>Celková šířka</dt><dd>70 cm</dd><dt>Celková délka</dt><dd>60 cm</dd><dt>Hmotnost</dt><dd>3,2 kg</dd><dt>Katalogová nosnost</dt><dd>250 kg</dd></dl>
+          <p><strong>Co prověřit:</strong> Oboustranný můstek s uvedenými díly 25 + 10 + 25 cm. Zkontrolujte profil prahu, opření a volný prostor na obou stranách.</p>
+          <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-db_z811/" target="_blank" rel="noopener noreferrer">Zdroj parametrů TRP-DB6</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h4>DMA TRP-DB10 · 10 cm</h4>
+          <p><strong>3 680 Kč</strong> · cena z katalogu</p>
+          <dl><dt>Výška výrobku</dt><dd>10 cm</dd><dt>Celková šířka</dt><dd>70 cm</dd><dt>Celková délka</dt><dd>98 / 100 (rozpor) cm</dd><dt>Hmotnost</dt><dd>6,2 kg</dd><dt>Katalogová nosnost</dt><dd>250 kg</dd></dl>
+          <p><strong>Co prověřit:</strong> Výpis uvádí 98 cm v parametrech, 100 cm ve variantě. Přesnou délku a použitelný profil musí potvrdit dodavatel; pro zaměření nelze vybrat jedno číslo odhadem.</p>
+          <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-db_z811/" target="_blank" rel="noopener noreferrer">Zdroj parametrů TRP-DB10</a></p>
+        </article>
+      </div>
+      <p class="zp-disclaimer">Výška výrobku není potvrzená nejvyšší překonatelná překážka. Nosnost neřeší stabilitu, rozložení zatížení ani omezení vozíku. U všech variant ověřte přesný návod, volný prostor, způsob opření a bezpečný pohyb; při nejasnosti výběr pozastavte.</p>
+      <h3>Kolik zaplatíte, pokud se práh musí řešit ze dvou stran?</h3>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h4>Jeden klín, nebo dva různé?</h4><p>Pokud odborník potvrdí dva vhodné klíny, například 2030 a RTN 2521, součet uvedených cen činí 1 670 Kč. Nejde o doporučenou kombinaci. Různé výšky se nesčítají a dvě pomůcky se neskládají na sebe.</p></article>
+        <article class="zp-decision-card"><h4>Rozpočet na přejezdový můstek</h4><p>Uvedených 2 800 Kč za TRP-DB6 je cena samotného výrobku. Zahrňte dopravu, případné technické posouzení, potřebnou úpravu vstupu a podmínky vrácení. Bez rozměrů nelze porovnat celkovou cenu stavebního řešení.</p></article>
+      </div>
+      <h3>Jak porovnat dva podobné klíny bez nákupu naslepo</h3>
+      <p>Příklad: výška prahu je 3 cm z jedné strany a 2,5 cm z druhé. U dveří je navíc místo jen 18 cm před překážkou. Katalogová délka 20 nebo 21 cm již v tomto modelovém prostoru vyvolá otázku, zda se výrobek vůbec vejde; délka sama nezaručuje ani nevyvrací bezpečné použití. Pokud by klín zasahoval do otevřených dveří nebo do potřebného místa pro zastavení, proberte jiné řešení s odborníkem.</p>
+      <p>Nechte potvrdit, zda lze klín stabilně umístit na danou podlahu, zda neomezí zavírání a zda konkrétní pomůcka zvládne nájezd a sjezd. U chodítka zůstává rozhodující bezpečné vedení rámu a opora při chůzi. Při neověřeném způsobu přesunu nezkoušejte přejezd s člověkem.</p>
+      <p><a class="zp-btn" href="#pracovni-list-prahy">Připravit rozměry pro dodavatele</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#vypocet-sklonu-rampy' ) ); ?>">Když jde o jeden schod, porovnat geometrii rampy</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#srovnani-ramp-na-schod' ) ); ?>">Pět příkladů delších nájezdových ramp</a></p>
+    </div>
+  </section>
+
   <section id="pracovni-list-prahy" class="zp-section">
     <div class="zp-wrap">
       <p class="zp-kicker">Pro rodinu a odborníka</p>
@@ -136,7 +205,7 @@ get_header();
   <section class="zp-section">
     <div class="zp-wrap zp-faq">
       <h2 class="zp-section-title">Časté otázky: prahy, lišty a pomůcky.</h2>
-      <details><summary>Stačí přes práh položit nájezdovou lištu?</summary><p>Ne vždy. Lišta musí odpovídat výšce z obou stran, volné délce, fixaci, povrchu i konkrétní pomůcce. U nejisté chůze nebo vozíku nelze bez posouzení určit bezpečnou volbu.</p></details>
+      <details><summary>Stačí přes práh položit nájezdovou lištu?</summary><p>Ne vždy. Lišta musí odpovídat výšce z obou stran, volné délce, fixaci, povrchu i konkrétní pomůcce. U nejisté chůze nebo vozíku nelze bez posouzení určit bezpečnou volbu. <a href="#srovnani-klinu-na-prah">Porovnejte rozměry a ceny šesti příkladů</a>; jde o katalogové údaje, nikoli výběr bezpečné pomůcky.</p></details>
       <details><summary>Je bezpečné přejíždět práh se čtyřkolovým rollátorem?</summary><p>Záleží na modelu, návodu, povrchu a schopnosti člověka bezpečně brzdit a vést pomůcku. Pokud kolečka narážejí nebo je pohyb nejistý, nepřekonávejte práh silou.</p></details>
       <details><summary>Můžu odstranit práh u vchodových dveří?</summary><p>Možné technické úpravy závisí na konstrukci dveří, těsnění, vodě a případných stavebních požadavcích. Nejprve je má posoudit příslušný dodavatel; odstraněním prahu nesmí vzniknout zatékání či jiný problém.</p></details>
       <details><summary>Co když vozík projede dveřmi, ale nemůže se otočit?</summary><p>Samotná průjezdná šířka není dostatečná. Změřte zatáčení, délku vozíku včetně stupaček a prostor pro bezpečné ovládání. Použijte specializovaný <a href="<?php echo esc_url( home_url( '/projede-invalidni-vozik-dvermi/' ) ); ?>">kontrolní postup průjezdnosti</a>.</p></details>

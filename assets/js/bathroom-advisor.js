@@ -182,12 +182,12 @@ if (form && result && submitButton && errorBox) {
           return `
             <div class="zp-offer"><small class="zp-affiliate-policy">Výběr produktu se neřídí výší provize.</small>
               <strong>${escapeHtml(offer.merchantName)}</strong>
+              ${renderBathroomOfferFreshness(offer, escapeHtml)}
               ${offer.note ? `<p>${escapeHtml(offer.note)}</p>` : ""}
               <a class="zp-link-btn" data-zp-bath-merchant-link="1" href="${escapeHtml(offer.resolvedUrl)}" target="_blank" rel="${rel}">
                 ${offer.isAffiliate ? "Zobrazit cenu a dostupnost" : "Zobrazit produkt a dostupnost"}
               </a>
               ${offer.isAffiliate ? '<small class="zp-affiliate-label">Partnerský odkaz</small>' : ""}
-              ${renderBathroomOfferFreshness(offer, escapeHtml)}
             </div>
           `;
         }).join("")}

@@ -1,0 +1,22 @@
+name: Read existing exact main acceptance receipt (no QA)
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/read-main-258-receipt.yml"
+permissions:
+  actions: read
+jobs:
+  read-receipt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Read existing immutable main push workflow metadata only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for workflow in production-advisor-qa.yml public-seo-sitemap-audit.yml; do
+            echo "RECEIPT_WORKFLOW $workflow"
+            gh api "repos/Rastty/zaprazi-2/actions/workflows/$workflow/runs?branch=main&event=push&head_sha=c1a72e27d36698496e7d8ccb8907ef72f7ec72d5&per_page=20" \
+              --jq '.workflow_runs | map({id,head_sha,head_branch,event,status,conclusion,html_url})'
+          done

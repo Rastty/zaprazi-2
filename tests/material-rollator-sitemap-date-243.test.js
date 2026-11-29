@@ -12,15 +12,15 @@ const xmlFor=dates=>"<urlset>"+Object.entries(dates).map(([slug,date])=>
   "<url><loc>https://zaprazi.cz"+slug+"</loc><lastmod>"+date+
   "T00:00:00+00:00</lastmod></url>").join("")+"</urlset>";
 
-test("20 November rollator date is tied to merged substantive editorial evidence",()=>{
+test("Rollator predecessor dates and latest merged editorial evidence are distinct",()=>{
   assert.equal(PREDEPLOY_250_MATERIAL_DATES[path],"2026-11-20");
   assert.equal(PREDEPLOY_258_MATERIAL_DATES[path],"2026-11-27");
   assert.equal(SOURCE_DATES[path],"2026-11-29");
   assert.equal(PREDEPLOY_242_MATERIAL_DATES[path],"2026-11-10");
   assert.deepEqual(Object.keys(PREDEPLOY_258_MATERIAL_DATES).filter(p=>!["/madlo-k-wc-pro-seniory/","/sedatko-do-vany-pro-seniory/","/prevoz-seniora-k-lekari/","/oblekani-ponozek-a-kalhot-bez-ohybani/","/vstavani-z-kresla-pro-seniora/"].includes(p)),Object.keys(PREDEPLOY_242_MATERIAL_DATES));
   assert.deepEqual(edits.changes.filter(change=>change.path===path),[{
-    path,mergedDate:"2026-11-27",
-    pullRequest:"https://github.com/Rastty/zaprazi-2/pull/952"
+    path,mergedDate:"2026-11-29",
+    pullRequest:"https://github.com/Rastty/zaprazi-2/pull/981"
   }]);
 });
 

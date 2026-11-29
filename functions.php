@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.257' );
+  define( 'ZAPRAZI_RELEASE', '0.8.258' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => '69e04837e7dcabd2d723e671dd28e7539f7e8a94',
-    'src/mobility/offer-fit-gate.js' => '95f30f0448ab6634f4c1725993ded70c63ecc42e',
+    'src/mobility/engine.js' => 'b041c1d754bf6ea8fcfdab243cd4a00db1100ea5',
+    'src/mobility/offer-fit-gate.js' => '0a79e340f9df3cc89a31ad4ceaf2bb8270cedac9',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );
@@ -3097,7 +3097,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( zaprazi_2_is_toilet_riser_page() ) return 'Nástavec na WC 5, 10, 11,5 nebo 15 cm? Srovnejte 4 modely, nosnost, uchycení a madla. Ověřte kompatibilitu mísy a výslednou výšku sedu.';
   if ( zaprazi_2_is_toilet_chair_page() ) return 'Porovnejte 4 toaletní židle pro seniory: statickou, skládací a 4v1. Rozměry, nosnost, náhradní nádoby a bezpečný výběr židle vedle postele.';
   // Exact, already-live editorial routes: distinct search intent, no personal claims.
-  if ( is_page( 'prevoz-seniora-k-lekari' ) ) return 'Převoz seniora k lékaři: kdy požádat lékaře o zdravotnickou dopravu, ceny Senior Taxi v 6 lokalitách a jak řešit vozík, schody a návrat.';
+  if ( is_page( 'prevoz-seniora-k-lekari' ) ) return 'Převoz seniora k lékaři: kdy požádat lékaře o zdravotnickou dopravu, ceny Senior Taxi v 9 lokalitách a jak řešit vozík, schody a návrat.';
   if ( is_page( 'senior-nestihne-dojit-na-wc' ) ) return 'Senior nestíhá dojít na WC? Rozlište náhlé nucení, dlouhou cestu a obtížné vstávání. Sedm kontrol doma, varovné příznaky a bezpečné další kroky.';
   if ( is_page( 'prispevek-na-peci-pro-seniora' ) ) return 'Příspěvek na péči pro seniora: kde podat žádost, jak připravit přílohy a sociální šetření, kdy řešit změnu dávky a jak zajistit pomoc už dnes.';
   if ( is_page( 'jak-vybrat-pecovatelskou-sluzbu' ) ) return 'Jak vybrat pečovatelskou službu: ověřte registr MPSV, dostupnost v obci, skutečnou kapacitu, cenu a smlouvu. Sedm kroků a osm otázek pro rodinu.';
@@ -3107,7 +3107,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( zaprazi_2_is_senior_sos_page() ) return 'Senior sám doma: jak bezpečně přivolat pomoc? Srovnejte SOS tlačítko, tísňovou péči, detekci pádu, dosah, dispečink a 9 kontrol před výběrem.';
   if ( zaprazi_2_is_senior_car_access_page() ) return 'Jak senior bezpečně nastoupí a vystoupí z auta: otočný sedák, madlo, pomůcka pro nohy, 7 kontrol a kdy je potřeba pomoc terapeuta.';
   if ( zaprazi_2_is_bedbound_hygiene_page() ) return 'Hygiena ležícího seniora doma: jak na bezpečné mytí na lůžku, péči o kůži, inkontinenci, pomůcky a kdy požádat o pomoc.';
-  if ( zaprazi_2_is_dressing_without_bending_page() ) return 'Jak obléct ponožky a kalhoty bez předklonu: navlékač, podavač, bezpečný nácvik, 7 kontrol a pravidla po operaci kyčle.';
+  if ( zaprazi_2_is_dressing_without_bending_page() ) return 'Jak obléct ponožky a kalhoty bez předklonu: srovnání 7 modelů navlékačů a podavačů, rozměry, ceny, 7 kontrol a bezpečný nácvik po operaci kyčle.';
   if ( zaprazi_2_is_bed_hair_washing_page() ) return 'Mytí vlasů na lůžku doma: nafukovací vanička, bezoplachová čepice, bezpečný postup, sedm kontrol a kdy požádat o pomoc sestru.';
   if ( is_page( 'madlo-na-sadrokarton-u-wc' ) ) return 'Madlo do sádrokartonu u WC? Sedm kontrol nosné konstrukce, ukotvení, umístění a rozdíl proti samostatné toaletní opoře, než cokoli namontujete.';
   if ( is_page( 'toaletni-zidle-vedle-postele' ) ) return 'Toaletní židle k posteli: 7 kontrol volného prostoru, výšky sedu, osvětlení a bezpečného přesunu. Pomocník, kolečka, hygiena a bezpečný výběr.';
@@ -3115,7 +3115,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( is_page( 'sprchova-zidle-maly-kout-80x80' ) ) return 'Vejde se sprchová židle do koutu 80 × 80 cm? Sedm kontrol skutečné šířky, vstupu, vaničky, opory a bezpečného usedání před nákupem.';
   if ( is_page( 'senior-spadl-doma' ) ) return 'Senior spadl doma? Jak poznat, kdy volat 155, čemu se vyhnout při zvedání, sedm kroků pro rodinu a odkazy na praktické poradce pro bezpečnější byt.';
   if ( is_page( 'senior-nemuze-vstat-z-postele' ) ) return 'Senior nedokáže vstát z postele? Rozlište problém s posazením a postavením, rizika madel a zábran, sedm kontrol i vhodnou cestu k poradci.';
-  if ( is_page( 'vstavani-z-kresla-pro-seniora' ) ) return 'Obtížné vstávání z křesla? Rozlište nízký sed, oporu, bezpečný přesun a zvedací mechanismus. Sedm kontrol před koupí a odborné zdroje.';
+  if ( is_page( 'vstavani-z-kresla-pro-seniora' ) ) return 'Senior nemůže vstát z křesla? 4 zvedací modely, rozměry sedu, nosnost, katalogové ceny, prostor v bytě a 7 bezpečnostních kontrol před koupí.';
   if ( is_page( 'schody-pro-seniora-doma' ) ) return 'Senior doma nezvládá schody? Co udělat hned, sedm kontrol schodiště, sedačka vs. plošina vs. schodolez a jak ověřit příspěvek u Úřadu práce.';
   if ( zaprazi_2_is_bathroom_measurements_page() ) return 'Co změřit před nákupem pomůcky k WC, do sprchy nebo do vany? Praktický seznam rozměrů, kontrola uchycení a navazující poradce.';
   if ( zaprazi_2_is_wheelchair_doorway_page() ) {

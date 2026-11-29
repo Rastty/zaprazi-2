@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_257 */
+/* ZP_RELEASE_0_8_258 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -96,10 +96,15 @@ add_filter( 'wpseo_sitemap_index_links', 'zaprazi_2_https_sitemap_index_links', 
  * 2026-11-27: winter rollator decision guide (ice/snow, transport, footwear).
  * 2026-11-29: expanded walker rental tariffs/calculator and the WC support /
  * bath transfer model comparisons, with measured dimensions and price context.
+ * 2026-11-29: nine local transport tariffs and two substantial buying guides
+ * (dressing and lift chairs); only these three editorial URLs are added.
  * These are source-backed content changes, not release or deploy timestamps.
  */
 function zaprazi_2_material_sitemap_page_dates() {
   return array(
+    'prevoz-seniora-k-lekari' => '2026-11-29T00:00:00+00:00',
+    'oblekani-ponozek-a-kalhot-bez-ohybani' => '2026-11-29T00:00:00+00:00',
+    'vstavani-z-kresla-pro-seniora' => '2026-11-29T00:00:00+00:00',
     'pujceni-choditka' => '2026-11-29T00:00:00+00:00',
     'madlo-k-wc-pro-seniory' => '2026-11-29T00:00:00+00:00',
     'sedatko-do-vany-pro-seniory' => '2026-11-29T00:00:00+00:00',

@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_257 */
+/* ZP_RELEASE_0_8_258 */
 /*
 Template Name: Zápraží — Rollátor pro seniory
 */

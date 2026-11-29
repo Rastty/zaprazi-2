@@ -79,5 +79,5 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
     "kompenzacni-pomucky-pro-seniory","co-zmerit-pred-vyberem-choditka",
     "choditka-pro-seniory","rollator-pro-seniory","senior-nemuze-vstat-z-postele",
     "jak-vybrat-pecovatelskou-sluzbu","navrat-z-nemocnice",
-    "otazky-pred-propustenim-z-nemocnice","senior-malo-pije"].sort());
+    "otazky-pred-propustenim-z-nemocnice","senior-malo-pije","prevoz-seniora-k-lekari","oblekani-ponozek-a-kalhot-bez-ohybani","vstavani-z-kresla-pro-seniora"].sort());
 });

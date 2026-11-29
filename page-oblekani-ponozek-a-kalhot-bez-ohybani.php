@@ -1,8 +1,10 @@
 <?php
-/* ZP_RELEASE_0_8_257 */
+/* ZP_RELEASE_0_8_258 */
 /*
 Template Name: Zápraží — Oblékání ponožek a kalhot bez předklonu
 */
+$zp_dressing_date = current_time( 'Y-m-d' );
+$zp_dressing_prices_fresh = $zp_dressing_date >= '2026-11-29' && $zp_dressing_date <= '2026-12-29';
 get_header();
 ?>
 <main id="main-content" tabindex="-1">
@@ -14,9 +16,10 @@ get_header();
       <a class="zp-btn" href="#podle-problemu-oblekani">Co pomůže podle situace</a>
       <a class="zp-text-link" href="#postup-ponozky">Postup s navlékačem</a>
       <a class="zp-text-link" href="#postup-kalhoty">Postup s podavačem</a>
+      <a class="zp-text-link" href="#modely-oblekani">7 modelů a ceny</a>
       <a class="zp-text-link" href="#pred-vyberem-oblekani">Kontrolní seznam</a>
     </div>
-    <p class="zp-muted-copy">Praktický průvodce pro rodiny · 26. 10. 2026 · podklady: česká nemocnice a NHS. Bez dotazníku, ukládání zdravotních údajů a nepodložených slibů o nákupu.</p>
+    <p class="zp-muted-copy">Praktický průvodce pro rodiny · klinické podklady 26. 10. 2026 · katalogové srovnání doplněno 29. 11. 2026. Bez dotazníku, ukládání zdravotních údajů a nepodložených slibů o nákupu.</p>
   </div></section>
 
   <section id="bezpecnost-oblekani" class="zp-section"><div class="zp-wrap">
@@ -119,6 +122,62 @@ get_header();
       </article>
     </div>
     <p class="zp-muted-copy">Zatím žádný konkrétní model neoznačujeme jako „nejlepší“ a neuvádíme neověřené ceny či affiliate nabídky. Rozhodující jsou skutečná schopnost bezpečného použití, produktový návod a ověřené parametry.</p>
+  </div></section>
+
+  <section id="modely-oblekani" class="zp-section" aria-labelledby="modely-oblekani-nadpis"><div class="zp-wrap">
+    <p class="zp-kicker">Konkrétní pomůcky · 7 modelů a variant</p>
+    <h2 id="modely-oblekani-nadpis" class="zp-section-title">Navlékače ponožek a podavače: srovnání rozměrů, konstrukcí a cen</h2>
+    <p>Nejde o žebříček ani automatické doporučení. Porovnejte pouze typ, který odpovídá vašemu úkonu a bezpečně zvládnutému pohybu. Zdroje jsou katalogy dodavatelů, nikoli vlastní praktické testy; vhodnost, ovládací sílu a kompatibilitu s oděvem je nutné ověřit zvlášť. U kompresních punčoch žádný z těchto příkladů automaticky nedoporučujeme.</p>
+    <nav aria-label="Přejít na skupinu pomůcek"><p><a class="zp-btn" href="#modely-navlekace">Navlékače ponožek</a> <a class="zp-text-link" href="#modely-podavace">Podavače předmětů</a> <a class="zp-text-link" href="#rozpocet-oblekani">Rozpočet a výběr</a></p></nav>
+    <h3 id="modely-navlekace">Tři navlékače běžných ponožek</h3>
+    <div class="zp-walker-compare-grid">
+      <article class="zp-walker-compare-card"><h4>DMA DA 5301</h4><p class="zp-walker-compare-model">Textilní povrch na plastovém jádru</p>
+        <?php if ( $zp_dressing_prices_fresh ) : ?><p><strong>320 Kč</strong> · katalogový snímek načtený 29. 11. 2026.</p><?php else : ?><p>Aktuální cenu ověřte u dodavatele.</p><?php endif; ?>
+        <dl><div><dt>Délka šňůr</dt><dd>85 cm</dd></div><div><dt>Jádro</dt><dd>Plast</dd></div><div><dt>Povrch</dt><dd>Jemná textilie</dd></div></dl>
+        <p>Porovnejte, jak snadno se vaše běžná ponožka nasazuje na textilní povrch a jak pohodlně držíte šňůry. Delší šňůry samy o sobě nezaručují použití bez předklonu.</p>
+        <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://www.dmapraha.cz/da-5301_z794/" target="_blank" rel="noopener noreferrer">DMA DA 5301 – parametry a návod</a></p></details>
+      </article>
+      <article class="zp-walker-compare-card"><h4>DMA DA 5304</h4><p class="zp-walker-compare-model">Tvarovaný plastový navlékač</p>
+        <p>Aktuální cenu ověřte u dodavatele; dostupný snímek je starší.</p>
+        <dl><div><dt>Délka šňůr</dt><dd>80 cm</dd></div><div><dt>Konstrukce</dt><dd>Ergonomický plastový výlisek</dd></div></dl>
+        <p>Vhodnost posuzujte podle velikosti chodidla a ponožky, tvaru pomůcky a schopnosti udržet obě šňůry. Rozdíl 5 cm oproti DA 5301 je pouze rozdílem délky šňůr.</p>
+        <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://www.dmapraha.cz/da-5304_z582/" target="_blank" rel="noopener noreferrer">DMA DA 5304 – parametry a návod</a></p></details>
+      </article>
+      <article class="zp-walker-compare-card"><h4>UNIZDRAV P1857</h4><p class="zp-walker-compare-model">Lehký hladký plastový navlékač</p>
+        <?php if ( $zp_dressing_prices_fresh ) : ?><p><strong>195 Kč</strong> · katalogový snímek 29. 11. 2026; obchod tehdy uváděl „Zboží je na cestě“.</p><?php else : ?><p>Aktuální cenu a dostupnost ověřte u prodejce.</p><?php endif; ?>
+        <dl><div><dt>Délka pomůcky</dt><dd>24 cm</dd></div><div><dt>Hmotnost</dt><dd>48 g</dd></div><div><dt>Materiál</dt><dd>Hladký plast</dd></div></dl>
+        <p>Údaj 24 cm je délka pomůcky, nikoli šňůr ani maximální velikost chodidla. Délku šňůr a vhodnost konkrétní ponožky je potřeba zjistit samostatně.</p>
+        <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/1857/navlekac-ponozek" target="_blank" rel="noopener noreferrer">UNIZDRAV P1857 – technické údaje</a></p></details>
+      </article>
+    </div>
+    <h3 id="modely-podavace">Čtyři podavače pro lehké předměty a oděv</h3>
+    <p>Délka pomůcky není totéž co bezpečný dosah ruky. Zvolený podavač musí jít ovládat bez vychýlení ze stabilního sedu. Pro práci s oděvem ověřte jemnost čelistí, sílu potřebnou ke stisku a udržení látky; žádný z nich neslouží jako opora pro vstávání.</p>
+    <div class="zp-walker-compare-grid">
+      <article class="zp-walker-compare-card"><h4>DMA 710 a 711</h4><p class="zp-walker-compare-model">Dvě pevné délky s klešťovým úchopem</p>
+        <?php if ( $zp_dressing_prices_fresh ) : ?><p><strong>330 / 340 Kč</strong> · 710 / 711, katalogový snímek načtený 29. 11. 2026.</p><?php else : ?><p>Aktuální ceny obou délek ověřte u dodavatele.</p><?php endif; ?>
+        <dl><div><dt>710</dt><dd>62 cm</dd></div><div><dt>711</dt><dd>78 cm</dd></div><div><dt>Čelisti</dt><dd>Kladkový mechanismus</dd></div><div><dt>Konec čelistí</dt><dd>Magnet</dd></div></dl>
+        <p>Delší provedení přidává 16 cm nominální délky. Vyzkoušejte, zda v sedu zvládnete podavač přesně vést a udržet oděv. Údaj o bezpečné zátěži zde není ověřený.</p>
+        <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://www.dmapraha.cz/710-711_z468/" target="_blank" rel="noopener noreferrer">DMA 710/711 – volba varianty a návod</a></p></details>
+      </article>
+      <article class="zp-walker-compare-card"><h4>DMA 713</h4><p class="zp-walker-compare-model">Skládací podavač</p><p>Cenu ověřte u dodavatele; dostupný snímek je starší.</p>
+        <dl><div><dt>Délka</dt><dd>54 cm</dd></div><div><dt>Konstrukce</dt><dd>Skládací</dd></div><div><dt>Čelisti</dt><dd>Kladkový mechanismus</dd></div><div><dt>Konec čelistí</dt><dd>Magnet</dd></div></dl>
+        <p>Praktičnost skládání je odlišná od dosahu. Před použitím ověřte zajištění konstrukce dle návodu a schopnost ji bezpečně rozložit a ovládat.</p>
+        <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://www.dmapraha.cz/713_z470/" target="_blank" rel="noopener noreferrer">DMA 713 – parametry a návod</a></p></details>
+      </article>
+      <article class="zp-walker-compare-card"><h4>LIM W2600 / P0147</h4><p class="zp-walker-compare-model">Hliníkový skládací podavač</p>
+        <?php if ( $zp_dressing_prices_fresh ) : ?><p><strong>544 Kč</strong> · katalogový snímek 29. 11. 2026.</p><?php else : ?><p>Aktuální cenu ověřte u prodejce.</p><?php endif; ?>
+        <dl><div><dt>Délka</dt><dd>65 cm</dd></div><div><dt>Hmotnost</dt><dd>185 g</dd></div><div><dt>Konstrukce</dt><dd>Hliník, skládací</dd></div><div><dt>Ovládání</dt><dd>Páčka u rukojeti</dd></div><div><dt>Čelist</dt><dd>Protiskluzová vrstva</dd></div></dl>
+        <p>Příchytka a skládání mohou být praktické při ukládání. U oděvu posuzujte, zda jej čelist zachytí bez poškození. Podavač není určen k opírání ani zachycení pádu.</p>
+        <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/147/podavac-lim-w2600-65-cm" target="_blank" rel="noopener noreferrer">UNIZDRAV P0147 – technické údaje</a></p></details>
+      </article>
+    </div>
+    <p class="zp-muted-copy">Katalogy načteny 29. 11. 2026; stáří snímků se liší. Zobrazené ceny jsou historické cenové snímky, nikoli aktuální nabídky, potvrzení skladu, úhrady nebo vlastní praktický test. Po 29. 12. 2026 se ceny skryjí. Zdrojové odkazy nejsou affiliate odkazy; nové nákupní CTA ani provizní pozice nejsou aktivovány.</p>
+    <h3 id="rozpocet-oblekani">Kolik stojí pomůcky na oblékání a kdy stačí jedna?</h3>
+    <?php if ( $zp_dressing_prices_fresh ) : ?><p>Pouze jako rozpočtový příklad ze zobrazených snímků: DA 5301 za 320 Kč a DMA 710 za 330 Kč dávají součet <strong>650 Kč</strong> bez dopravy a dalších služeb. Nejde o doporučenou sadu ani tvrzení, že oba výrobky člověk potřebuje.</p><?php else : ?><p>Sečtěte cenu konkrétní pomůcky a dopravy. Pokud potřebujete dva odlišné nástroje, připočtěte cenu obou; nekupujte sadu jen proto, že má více položek.</p><?php endif; ?>
+    <p>Jestliže je problém pouze v dosahu k ponožce, začněte posouzením navlékače. Podavač řeší jiný úkon, například okraj kalhot nebo lehký předmět na podlaze. Pokud člověk nezvládá bezpečný sed nebo dotažení kalhot do pasu, ani oba nástroje dohromady nemusí situaci vyřešit.</p>
+    <h3>Jak si připravit praktickou zkoušku před pořízením</h3>
+    <ol class="zp-guide-steps"><li>V bezpečném sedu si s pomocí druhé osoby připravte běžné ponožky a oděv, které skutečně používáte. Nezkoušejte dosáhnout na podlahu za cenu nepovoleného předklonu.</li><li>Zeptejte se na možnost ukázky konkrétní pomůcky, sílu potřebnou k ovládání, čištění a podmínky vrácení. Rozlišujte rozměr těla pomůcky a délku šňůr.</li><li>Pokud je manipulace s pomůckou bolestivá, nejistá nebo vyžaduje zakázaný pohyb, nepokračujte silou; požádejte o individuální nácvik.</li></ol>
+    <p><a class="zp-btn" href="#pred-vyberem-oblekani">Přejít na 7 kontrol před pořízením</a></p>
   </div></section>
 
   <section id="pred-vyberem-oblekani" class="zp-section zp-section-soft"><div class="zp-wrap">

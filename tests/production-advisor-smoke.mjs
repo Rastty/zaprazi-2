@@ -475,6 +475,12 @@ try {
       nodes => nodes.some(el => !el.hidden));
     assert.equal(unlocked, true, "Mobility offer must unlock after all relevant checks");
     await assertAffiliateOffers(page, "#zp-mobility-result [data-zp-merchant-link]");
+    if (await count(page,"#zp-mobility-needs-stage")) {
+      assert.equal(await page.$eval("#zp-mobility-needs-stage",el=>el.open),false,"Candidate compacts completed initial answers");
+      assert.equal(await page.$eval('#zp-mobility-steps [aria-current="step"]',el=>el.dataset.zpJourneyStep),"3");
+      await click(page,"#zp-mobility-result [data-zp-mobility-edit-top]");
+      assert.equal(await page.$eval("#zp-mobility-needs-stage",el=>el.open),true);
+    }
     await choose(page, "supportNeed", "light");
     assert.equal(await visible(page, "#zp-mobility-result"), false, "Changed answer must hide previous result");
     await checkNoMerchant(page, "#zp-mobility-result");

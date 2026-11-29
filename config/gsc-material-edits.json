@@ -25,6 +25,21 @@
       "path": "/senior-nemuze-vstat-z-postele/",
       "mergedDate": "2026-11-16",
       "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/809"
+    },
+    {
+      "path": "/prevoz-seniora-k-lekari/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/975"
+    },
+    {
+      "path": "/oblekani-ponozek-a-kalhot-bez-ohybani/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/975"
+    },
+    {
+      "path": "/vstavani-z-kresla-pro-seniora/",
+      "mergedDate": "2026-11-29",
+      "pullRequest": "https://github.com/Rastty/zaprazi-2/pull/975"
     }
   ]
 }

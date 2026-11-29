@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - "scripts/auto-postdeploy-qa.mjs"
+      # Re-run the existing exact-release gate after browser audit-only repairs.
+      - "scripts/audit-live-*.mjs"
+      - ".github/workflows/production-advisor-qa.yml"
       - "tests/auto-postdeploy-qa.test.js"
       - ".github/workflows/auto-postdeploy-qa.yml"
   workflow_dispatch:

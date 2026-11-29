@@ -1387,7 +1387,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Jak vybrat obuv pro seniory: široké boty na suchý zip podle otevření, šířky, špičky a aktuální velikosti obou chodidel.';
   }
   if ( zaprazi_2_is_toilet_riser_page() ) {
-    return 'Jak vybrat nástavec na WC pro seniora: výška zvýšení, madla, kompatibilita s WC, nosnost a bezpečná opora chodidel po zvýšení.';
+    return 'Jak vybrat nástavec na WC pro seniora: výška zvýšení, madla, kompatibilita a nosnost. 4 cenové příklady a postup ověření úhrady.';
   }
   if ( zaprazi_2_is_shower_chair_page() ) {
     return 'Jak vybrat sprchovací židli pro seniora: rozměr sprchy, výška sedu, boční opory a nosnost. 4 cenové příklady, půjčení a bezpečný přesun.';

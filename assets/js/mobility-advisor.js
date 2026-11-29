@@ -246,7 +246,7 @@ if (form && result && submitButton && errorBox) {
 
     return `
       <section id="zp-mobility-models" class="zp-product-section">
-        <h3>2. Konkrétní modely k ověření</h3>
+        <h3>2. Ověřené výrobky k porovnání</h3>
         <p class="zp-muted-copy">Nejde o potvrzení individuální zdravotní vhodnosti. Shortlist vychází z praktických odpovědí a ověřených technických údajů.</p>
         <div class="zp-product-grid">
           ${products.map((product) => `
@@ -511,8 +511,8 @@ if (form && result && submitButton && errorBox) {
       <div class="zp-advisor-next"><strong>Co udělat dál</strong><p>${escapeHtml(output.nextStep)}</p></div>
       ${quickGuideMarkup}
       ${output.status === "candidate" && products.length ? '<p class="zp-mobility-result-jump"><a class="zp-link-btn" href="#zp-mobility-models">Přejít na model a jeho kontroly</a> <button type="button" class="zp-advisor-back" data-zp-mobility-edit-top="1" data-zp-edit-focus="start">Upravit úvodní odpovědi</button></p>' : ""}
-      ${renderProducts(products, fitOptions, duration)}
       ${recommendations}
+      ${renderProducts(products, fitOptions, duration)}
       ${acquisition}
       ${renderAcquisitionEvidence(ids, duration)}
       ${environmentGuide}

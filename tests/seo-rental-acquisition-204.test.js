@@ -32,8 +32,8 @@ test("high-intent insurance and rental pages have distinct truthful title and Yo
   }
   assert.match(description, /jak řešit ePoukaz/);
   assert.match(description, /u koho ověřit úhradu a doplatek/);
-  assert.match(description, /Čtyři kroky před objednáním/);
-  assert.match(description, /Sazby jsou příklady, ne závazná nabídka/);
+  assert.match(description, /8 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců/);
+  assert.match(description, /kauce, půjčovny podle města a porovnání nákladů s koupí/);
   assert.doesNotMatch(description, /aktuální ceník|garantovaná úhrada|0 Kč doplatek/i);
 });
 

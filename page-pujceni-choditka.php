@@ -23,6 +23,7 @@ get_header();
         <a class="zp-text-link" href="#jak-pujcit-choditko">Jak postupovat při půjčení chodítka</a>
         <a class="zp-text-link" href="#ceny">Příklady cen a osm možností (ověřeno 29. 11. 2026)</a>
         <a class="zp-text-link" href="#pujcovny-choditek-podle-mesta">Půjčovny podle města</a>
+        <a class="zp-text-link" href="#pujcovna-noano">NOANO: další tři možnosti pronájmu</a>
         <a class="zp-text-link" href="#rozpocet-pujceni-choditka"><?php echo $zp_rental_is_fresh ? 'Spočítat orientační půjčovné' : 'Proč nyní nelze přepočítat starší ceny'; ?></a>
         <a class="zp-text-link" href="#porovnani-koupe-a-pujceni">Porovnat koupi a půjčení</a>
         <a class="zp-text-link" href="#pujcovne-a-epoukaz">Kdy se vrací půjčovné</a>
@@ -294,6 +295,46 @@ get_header();
           <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Jak funguje chodítko na pojišťovnu</a></p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section id="pujcovna-noano" class="zp-section zp-section-soft" aria-labelledby="zp-noano-rental-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Další půjčovna · celá ČR</p>
+      <h2 id="zp-noano-rental-title" class="zp-section-title">NOANO: tři konstrukce chodítek a podmínky pronájmu</h2>
+      <p class="zp-guide-quick-answer"><strong>Pokud máte bezpečně vybraný typ chodítka,</strong> můžete porovnat také nabídku NOANO. Poskytovatel uvádí minimálně jeden měsíc pronájmu a dopravu sjednanou předem. Nejde o doporučení konkrétního modelu ani o potvrzenou dostupnost.</p>
+      <p class="zp-muted-copy">Veřejný přehled půjčovny kontrolován 29. 11. 2026. Níže jsou orientační počáteční sazby z tohoto přehledu; potvrďte skutečnou cenu pro svou dobu pronájmu a přesný model.<?php if ( ! $zp_rental_is_fresh ) : ?> Jde již o historický údaj.<?php endif; ?></p>
+      <div class="zp-rental-grid">
+        <article class="zp-rental-card">
+          <p class="zp-acquisition-label">NOANO · kloubové</p>
+          <h3>Pohyblivé chodítko</h3>
+          <dl><div><dt>Měsíční sazba</dt><dd><?php echo $zp_rental_is_fresh ? 'od 170 Kč' : 'historicky od 170 Kč'; ?></dd></div><div><dt>Minimální doba</dt><dd>1 měsíc</dd></div><div><dt>Kauce a doprava</dt><dd>ověřit</dd></div></dl>
+          <p>Nezaměňujte s pevným čtyřbodovým chodítkem. Ověřte bezpečné posouvání obou stran, šířku, nosnost a výšku madel podle přesného modelu.</p>
+          <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Nejdřív prověřit typ do bytu</a>
+        </article>
+        <article class="zp-rental-card">
+          <p class="zp-acquisition-label">NOANO · dvě přední kola</p>
+          <h3>Skládací chodítko 400-20660</h3>
+          <dl><div><dt>Měsíční sazba</dt><dd><?php echo $zp_rental_is_fresh ? 'od 228 Kč' : 'historicky od 228 Kč'; ?></dd></div><div><dt>Nosnost podle půjčovny</dt><dd>130 kg</dd></div><div><dt>Výška podle půjčovny</dt><dd>81–91 cm</dd></div><div><dt>Rozměry podle půjčovny</dt><dd>66 × 51 cm</dd></div></dl>
+          <p>Zdroj neoznačuje osy obou vodorovných rozměrů. Neodvozujte z nich bezpečnou průchodnost dveří; skutečnou šířku a stav zadních koncovek potvrďte před převzetím.</p>
+          <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#co-zmerit' ) ); ?>">Připravit měření</a>
+        </article>
+        <article class="zp-rental-card">
+          <p class="zp-acquisition-label">NOANO · čtyři kola</p>
+          <h3>Taima M ECO</h3>
+          <dl><div><dt>Měsíční sazba</dt><dd><?php echo $zp_rental_is_fresh ? 'od 324 Kč' : 'historicky od 324 Kč'; ?></dd></div><div><dt>Nosnost podle půjčovny</dt><dd>150 kg</dd></div><div><dt>Kauce a doprava</dt><dd>ověřit</dd></div></dl>
+          <p>Nejdřív ověřte, zda člověk zvládá bezpečně používat obě ruční brzdy a parkovací brzdu; následně si potvrďte parametry konkrétního zapůjčeného kusu.</p>
+          <a class="zp-text-link" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">Prověřit rollátor a brzdy</a>
+        </article>
+      </div>
+      <h3>Jak porovnat nabídku s RehaKomp nebo MEYRA?</h3>
+      <p>Porovnejte pouze stejnou konstrukci a dobu výpůjčky. NOANO uvádí možnost jednání o odkupu, standardně po deseti měsících; nepředpokládejte ale automatické započtení všech splátek. Vyžádejte si písemné podmínky, celkovou cenu dopravy a vrácení, kauci a potvrzený termín předání. U krátkého pronájmu může být minimální měsíční platba dražší než denní sazba jinde.</p>
+      <div class="zp-hero-actions">
+        <a class="zp-btn" href="#porovnani-koupe-a-pujceni">Porovnat vlastní úplnou nabídku</a>
+        <a class="zp-text-link" href="#zp-otazky-pujcovna">Připravit otázky před telefonátem</a>
+        <a class="zp-text-link" href="https://www.noano.eu/pujcovna/choditka/" target="_blank" rel="noopener noreferrer">Ověřit nabídku NOANO</a>
+      </div>
+      <p class="zp-muted-copy">Zdroje: <a href="https://www.noano.eu/pujcovna/choditka/" target="_blank" rel="noopener noreferrer">přehled chodítek</a>, <a href="https://www.noano.eu/pujcovna/choditka/choditko-pevne-skladaci-s-prednimi-koly/" target="_blank" rel="noopener noreferrer">model 400-20660</a> a <a href="https://www.noano.eu/pujcovna/" target="_blank" rel="noopener noreferrer">podmínky půjčovny</a>. Odkazy jsou nepartnerské; Zápraží za ně nyní nezískává provizi. Cena ani dostupnost nenahrazují individuální posouzení.</p>
     </div>
   </section>
 

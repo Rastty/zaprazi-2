@@ -6,6 +6,7 @@
 import assert from "node:assert/strict";
 import {pathToFileURL} from "node:url";
 import {resolve} from "node:path";
+import {readFileSync} from "node:fs";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";
 import {checkReadiness,isExactAnchor} from "./verify-live-release-and-guides.mjs";
 
@@ -173,7 +174,7 @@ export function assertMobilityAcquisition(pages,release){
 // It is intentionally read-only: no Advisor answers, merchant clicks or storage.
 export function assertMobility185UX(pages,pragueDate,rentalFreshThrough="2026-11-06"){
   assert.match(pragueDate,/^\d{4}-\d{2}-\d{2}$/,"Expected Prague calendar date");
-  assert.ok(["2026-11-06","2026-12-09"].includes(rentalFreshThrough),
+  assert.ok(["2026-11-06","2026-12-09","2026-12-29"].includes(rentalFreshThrough),
     "Accept only source-verified rental evidence expiry");
   const rental=clean(pages.rental),measuring=clean(pages.measuring);
   assert.ok(isExactAnchor(rental,"zp-otazky-pujcovna"),
@@ -264,10 +265,11 @@ export function assertMobility185UX(pages,pragueDate,rentalFreshThrough="2026-11
       "Expired rental price cards need a visible stale-evidence warning");
     const priceValues=[...priceSection.matchAll(/<dd\b[^>]*>([\s\S]*?)<\/dd>/gi)]
       .map(m=>m[1].replace(/<[^>]*>/g,"").replace(/\s+/g," ").trim());
-    assert.equal(priceValues.length,9,
-      "Expected all nine displayed rental rates/deposits in three provider cards");
+    const expanded=rentalFreshThrough==="2026-12-29";
+    assert.equal(priceValues.length,expanded?24:9,
+      expanded?"Expected all 24 displayed rental rates/deposits in eight cards":"Expected all nine displayed rental rates/deposits in three provider cards");
     for(const value of priceValues){
-      assert.match(value,/^(?:historicky\b|ověřit u půjčovny \(starší příklad:)/i,
+      assert.match(value,expanded?/^(?:historicky\b|ověřit u půjčovny \(starší příklad:|ověřit$)/i:/^(?:historicky\b|ověřit u půjčovny \(starší příklad:)/i,
         "Expired rental rate/deposit appears current instead of historical");
     }
     assert.doesNotMatch(rental,/<form\b[^>]*id="zp-walker-rental-budget"/i,
@@ -282,6 +284,10 @@ export function assertMobility185UX(pages,pragueDate,rentalFreshThrough="2026-11
   }else{
     assert.match(rental,/<form\b[^>]*id="zp-walker-rental-budget"/i,
       "Current-window calculator unexpectedly missing");
+    if(rentalFreshThrough==="2026-12-29"){
+      const rates=[...rental.matchAll(/data-monthly-price="(\d+)"/g)].map(m=>Number(m[1]));
+      assert.deepEqual(rates,[360,300,330,480,480,360,360,600],"Eight exact verified rental rate choices");
+    }
   }
   return {rental_call_questions:5,home_checks:7,
     rental_prices:pragueDate>rentalFreshThrough?"expired_fail_closed":"within_review_window"};
@@ -363,8 +369,8 @@ export async function verifyLiveMobilityAcquisition(){
   const mobility185=(release185[0]>0||release185[1]>8||
     (release185[1]===8&&release185[2]>=185))
     ?{...assertMobility185UX(pages,pragueDate,
-      (release185[0]>0||release185[1]>8||(release185[1]===8&&release185[2]>=204))
-        ?"2026-12-09":"2026-11-06"),...assertMobility185PrintAsset(pages.rental),
+      readFileSync(new URL("../page-pujceni-choditka.php",import.meta.url),"utf8")
+        .match(/\$zp_rental_fresh_through = '(\d{4}-\d{2}-\d{2})';/)?.[1]??"UNVERIFIED"),...assertMobility185PrintAsset(pages.rental),
       ...await assertMobility185PrintAssetLoaded(pages.rental)}:null;
   console.log("ZP_MOBILITY_ACQUISITION_POSTDEPLOY",JSON.stringify({
     status:"verified",...report,integrity:"ok",affiliate_slots:25,

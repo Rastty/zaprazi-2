@@ -208,21 +208,21 @@ get_header();
         <article class="zp-decision-card">
           <h3>RehaKomp · Praha, Brno, doprava po ČR</h3>
           <p><strong>390 Kč/měsíc</strong> za běžnou toaletní židli.</p>
-          <dl><div><dt>Na kolečkách</dt><dd>450 Kč/měsíc</dd></div><div><dt>Toaletní a sprchovací křeslo</dt><dd>600 Kč/měsíc</dd></div><div><dt>Toaletní a sprchovací na kolečkách</dt><dd>750 Kč/měsíc</dd></div><div><dt>Kauce a přeprava</dt><dd>Potvrdit konkrétní podmínky</dd></div></dl>
+          <dl class="zp-catalog-facts"><div><dt>Na kolečkách</dt><dd>450 Kč/měsíc</dd></div><div><dt>Toaletní a sprchovací křeslo</dt><dd>600 Kč/měsíc</dd></div><div><dt>Toaletní a sprchovací na kolečkách</dt><dd>750 Kč/měsíc</dd></div><div><dt>Kauce a přeprava</dt><dd>Potvrdit konkrétní podmínky</dd></div></dl>
           <p>Vyžádejte si rozměry přesného kusu a potvrzení, k jakému použití je určený. Kolečka ani kombinované provedení automaticky nepotvrzují bezpečný přesun.</p>
           <p><a class="zp-text-link" href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener noreferrer">Ceník RehaKomp</a></p>
         </article>
         <article class="zp-decision-card">
           <h3>Charita Bohumín</h3>
           <p><strong>10 Kč/den</strong> za toaletní stolek nebo křeslo.</p>
-          <dl><div><dt>30 dní</dt><dd>300 Kč</dd></div><div><dt>Vratná záloha</dt><dd>300 Kč</dd></div><div><dt>Vyúčtování</dt><dd>Měsíčně zpětně</dd></div></dl>
+          <dl class="zp-catalog-facts"><div><dt>30 dní</dt><dd>300 Kč</dd></div><div><dt>Vratná záloha</dt><dd>300 Kč</dd></div><div><dt>Vyúčtování</dt><dd>Měsíčně zpětně</dd></div></dl>
           <p>Kategorie sama neurčuje konstrukci ani rozměry. Domluvte termín, převzetí, čistění a způsob vrácení. Ceník je označen jako platný od 1. 10. 2025.</p>
           <p><a class="zp-text-link" href="https://bohumin.charita.cz/jak-pomahame/pujcovna-kompenzacnich-pomucek/dalsi-informace-o-sluzbe/" target="_blank" rel="noopener noreferrer">Ceník a podmínky Charity Bohumín</a></p>
         </article>
         <article class="zp-decision-card">
           <h3>Charita Hradec Králové</h3>
           <p><strong>300 Kč/měsíc</strong> za nepojízdnou toaletní židli.</p>
-          <dl><div><dt>Nepojízdná / den</dt><dd>10 Kč</dd></div><div><dt>Pojízdná / den</dt><dd>15 Kč</dd></div><div><dt>Pojízdná / měsíc</dt><dd>450 Kč</dd></div><div><dt>Další poplatky</dt><dd>Ověřit předem</dd></div></dl>
+          <dl class="zp-catalog-facts"><div><dt>Nepojízdná / den</dt><dd>10 Kč</dd></div><div><dt>Pojízdná / den</dt><dd>15 Kč</dd></div><div><dt>Pojízdná / měsíc</dt><dd>450 Kč</dd></div><div><dt>Další poplatky</dt><dd>Ověřit předem</dd></div></dl>
           <p>Ověřte provozní podmínky půjčovny, kompatibilitu a dostupnost konkrétní židle. Pojízdná konstrukce není náhradou libovolného vozíku.</p>
           <p><a class="zp-text-link" href="https://www.charitahk.cz/komu-a-jak-pomahame/pujcovna-pomucek/" target="_blank" rel="noopener noreferrer">Ceník Charity Hradec Králové</a></p>
         </article>

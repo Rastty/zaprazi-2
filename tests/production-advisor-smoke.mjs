@@ -550,10 +550,25 @@ try {
     assert.ok(await count(page, "#zp-wheelchair-result [data-zp-wheelchair-merchant-link]") > 0,
       "Manual wheelchair verified branch needs a specific offer");
     await assertAffiliateOffers(page, "#zp-wheelchair-result [data-zp-wheelchair-merchant-link]");
+    // The guided journey collapses initial answers after model preview. A
+    // real user must use the visible result edit control, not a hidden radio.
+    if (await count(page, "#zp-wheelchair-result [data-zp-result-edit='needs']")) {
+      assert.equal(await visible(page, "#zp-wheelchair-result [data-zp-result-edit='needs']"), true);
+      await click(page, "#zp-wheelchair-result [data-zp-result-edit='needs']");
+      assert.equal(await visible(page, "#zp-wheelchair-needs-stage"), true);
+      assert.equal(await visible(page, "#zp-wheelchair-preview"), false);
+      assert.equal(await visible(page, "#zp-wheelchair-fit-stage"), false);
+      assert.equal(await page.$eval("#zp-wheelchair-needs-stage", el => el === document.activeElement), true);
+      await checkNoMerchant(page, "#zp-wheelchair-result");
+    }
     await choose(page, "manualControlSafe", "no");
     assert.equal(await visible(page, "#zp-wheelchair-result"), false);
     await checkNoMerchant(page, "#zp-wheelchair-result");
-    console.log("PASS wheelchair manual controls, preview and fit");
+    await click(page, "#zp-wheelchair-submit");
+    assert.equal(await visible(page, "#zp-wheelchair-preview"), false,
+      "Unsafe manual control must remain blocked after reopening and submitting");
+    await checkNoMerchant(page, "#zp-wheelchair-result");
+    console.log("PASS wheelchair manual controls, preview, fit and result edit revocation");
     await page.close();
   }
 

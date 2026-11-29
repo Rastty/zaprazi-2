@@ -40,11 +40,17 @@ export function materialLastmodDates(source) {
 export const SOURCE_DATES=materialLastmodDates(
   readFileSync(new URL("../src/seo/https-sitemaps.php",import.meta.url),"utf8")
 );
+// Exact observed predecessor of the three substantive 0.8.257 edits.
+export const PREDEPLOY_256_MATERIAL_DATES=Object.freeze(Object.fromEntries(
+  Object.entries(SOURCE_DATES)
+    .filter(([path])=>!["/madlo-k-wc-pro-seniory/","/sedatko-do-vany-pro-seniory/"].includes(path))
+    .map(([path,date])=>[path,path==="/pujceni-choditka/"?"2026-11-09":date])
+));
 // Live 0.8.242 predates this evidence-backed rollator editorial lastmod.
 // A 0.8.243 PR may inspect its verified predecessor but must never treat the
 // new material date as deployed until real WordPress Pull + Deploy occurs.
 export const PREDEPLOY_250_MATERIAL_DATES=Object.freeze({
-  ...SOURCE_DATES,
+  ...PREDEPLOY_256_MATERIAL_DATES,
   "/rollator-pro-seniory/":"2026-11-20"
 });
 export const PREDEPLOY_249_MATERIAL_DATES=Object.freeze({
@@ -226,17 +232,17 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
   if(event==="pull_request"&&sourceRelease==="0.8.251"&&liveRelease==="0.8.250")
     return {dates:PREDEPLOY_250_MATERIAL_DATES,mode:"predeploy_verified_250_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.252"&&liveRelease==="0.8.251")
-    return {dates:SOURCE_DATES,mode:"predeploy_verified_251_dates_only"};
+    return {dates:PREDEPLOY_256_MATERIAL_DATES,mode:"predeploy_verified_251_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.253"&&liveRelease==="0.8.252")
-    return {dates:SOURCE_DATES,mode:"predeploy_verified_252_dates_only"};
+    return {dates:PREDEPLOY_256_MATERIAL_DATES,mode:"predeploy_verified_252_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.254"&&liveRelease==="0.8.253")
-    return {dates:SOURCE_DATES,mode:"predeploy_verified_253_dates_only"};
+    return {dates:PREDEPLOY_256_MATERIAL_DATES,mode:"predeploy_verified_253_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.255"&&liveRelease==="0.8.254")
-    return {dates:SOURCE_DATES,mode:"predeploy_verified_254_dates_only"};
+    return {dates:PREDEPLOY_256_MATERIAL_DATES,mode:"predeploy_verified_254_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.256"&&liveRelease==="0.8.255")
-    return {dates:SOURCE_DATES,mode:"predeploy_verified_255_dates_only"};
+    return {dates:PREDEPLOY_256_MATERIAL_DATES,mode:"predeploy_verified_255_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.257"&&liveRelease==="0.8.256")
-    return {dates:SOURCE_DATES,mode:"predeploy_verified_256_dates_only"};
+    return {dates:PREDEPLOY_256_MATERIAL_DATES,mode:"predeploy_verified_256_dates_only"};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

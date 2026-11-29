@@ -118,14 +118,14 @@ get_header();
           <p>Cenu ověřte u prodejce. Dostupný katalogový snímek je starší.</p>
           <dl><div><dt>Vnitřní šířka vany</dt><dd>41–65 cm</dd></div><div><dt>Rozměr sedátka</dt><dd>69 × 31 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Hmotnost</dt><dd>1,69 kg</dd></div><div><dt>Materiál</dt><dd>PP</dd></div><div><dt>Upevnění</dt><dd>4 nastavitelné rozpěrné nožičky</dd></div></dl>
           <p>Rozměr 69 cm je šířka sedačky, ne požadovaná vnitřní šířka vany. U van s atypickým okrajem nebo tvarováním vyžádejte potvrzení kompatibility. Nepoužívejte nepevné uchycení.</p>
-          <p><a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/besco-sedacka-na-vanu-s-madlem/" target="_blank" rel="noopener noreferrer">Katalog BES-BS008 a návod</a></p>
+          <p class="zp-muted-copy">Zdroj parametrů: produktový list RehabilitačníPomůcky.cz, BESCO BES-BS008 (dřívější doložený snímek).</p><p><a class="zp-link-btn" href="#poradce-sedatko-vana">Ověřit vhodnost a možnosti pořízení</a></p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P2203</h3><p class="zp-walker-compare-model">Transferová židle přes vanu</p>
           <?php if ( $zp_bath_seat_prices_fresh ) : ?><p><strong>2 118 Kč</strong> · katalogová cena 28. 11. 2026, bez dopravy a dalších služeb.</p><?php else : ?><p>Cenu ověřte v aktuálním katalogu.</p><?php endif; ?>
           <dl><div><dt>Celkový půdorys</dt><dd>81 × 61 cm</dd></div><div><dt>Celková výška</dt><dd>81,5–91,5 cm</dd></div><div><dt>Výška sedu</dt><dd>45,5–56 cm</dd></div><div><dt>Rozměr sedáku</dt><dd>68 × 41 cm</dd></div><div><dt>Nosnost</dt><dd>110 kg</dd></div><div><dt>Hmotnost</dt><dd>4,4 kg</dd></div></dl>
           <p>Část konstrukce stojí ve vaně a část na podlaze. Samotné celkové rozměry neukazují, kolik centimetrů bude konstrukce vyčnívat mimo vaši vanu. Rozložení nohou a stabilitu ověřte podle návodu a skutečného místa.</p>
-          <p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/2203/sprchovaci-zidle-do-vany" target="_blank" rel="noopener noreferrer">Katalog P2203 a technické podklady</a></p>
+          <p class="zp-muted-copy">Zdroj parametrů: produktový list UNIZDRAV P2203, kontrola 28. 11. 2026.</p><p><a class="zp-link-btn" href="#poradce-sedatko-vana">Ověřit vhodnost a možnosti pořízení</a></p>
         </article>
       </div>
       <p class="zp-muted-copy">Technické podklady načtené 28. 11. 2026, BS008 ze staršího snímku. U P2203 se datovaná cena po uplynutí kontrolního intervalu skryje. Nejde o potvrzenou dostupnost, hrazenou cenu ani individuální doporučení.</p>

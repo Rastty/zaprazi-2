@@ -1405,7 +1405,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Jak vybrat chodítko do bytu pro seniora: čtyřbodové nebo dvoukolové? Srovnání BESCO WA17 a WA21, rozměry, orientační ceny a bezpečný výběr.';
   }
   if ( zaprazi_2_is_rollator_page() ) {
-    return 'Rollátor se sedátkem pro seniory: kdy lze bezpečně odpočívat, jak vybrat brzdy a rozměry a kdy půjčit, koupit nebo prověřit úhradu.';
+    return 'Rollátor se sedátkem pro seniory: brzdy, rozměry, MEYRA Ideal a Rollator 2, tři cenové příklady a bezpečný výběr před nákupem či půjčením.';
   }
   if ( zaprazi_2_is_mobility_hub_page() ) {
     return 'Průvodce chodítky pro seniory: rozdíl mezi čtyřbodovým, dvoukolovým chodítkem a rollátorem, parametry před nákupem, půjčení a pojišťovna.';

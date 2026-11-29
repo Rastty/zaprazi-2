@@ -44,10 +44,11 @@ export function assertSpecialistOffer(observed, spec, phase, shouldBeStale) {
     `${spec.id}: merchant offer opened before all model checks`);
 }
 
-async function observe(page, spec) {
+export async function observe(page, spec) {
   const model = MOBILITY_PRODUCTS.find(p => p.id === spec.productId);
   assert.ok(model?.offers?.[0]?.affiliateKey, "Verified source affiliate model required");
-  return page.evaluate(({ resultId, attr, name, key }) => {
+  assert.ok(model.offers[0].note, "Verified source purchase/insurer note required");
+  return page.evaluate(({ resultId, attr, name, key, note }) => {
     const root = document.getElementById(resultId);
     const cards = [...root?.querySelectorAll(".zp-product-card") || []];
     const card = cards[0];
@@ -72,14 +73,16 @@ async function observe(page, spec) {
         .includes("Partnerský odkaz")),
       suitabilityPolicy: Boolean(offer?.querySelector(".zp-affiliate-policy")?.textContent
         .includes("neřídí výší provize")),
-      merchantNote: Boolean(offer?.querySelector(".zp-offer > p")?.textContent
-        .match(/(?:plně hrazen|úhrad|pojišťovn)/i)),
+      // A fresh dated price snapshot may precede the actual note. Require the exact
+      // catalogue note in its own merchant paragraph, not a generic stale warning.
+      merchantNote: [...offer?.querySelectorAll(".zp-offer > p:not([data-zp-merchant-snapshot]):not(.zp-stale-evidence)") || []]
+        .some(el => el.textContent.trim() === note && /(?:plně hrazen|úhrad|pojišťovn)/i.test(el.textContent)),
       staleWarning: Boolean(offer?.querySelector(".zp-stale-evidence")?.textContent
         .includes("Nabídka nebyla v posledních 30 dnech znovu ověřena")),
       unlocked: Boolean(offer && !offer.hidden)
     };
   }, { resultId: spec.result, attr: spec.link, name: model.name,
-    key: model.offers[0].affiliateKey });
+    key: model.offers[0].affiliateKey, note: model.offers[0].note });
 }
 
 async function select(page, name, value) {

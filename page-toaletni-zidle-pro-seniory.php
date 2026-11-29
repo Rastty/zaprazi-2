@@ -16,7 +16,8 @@ get_header();
         <a class="zp-btn" href="#poradce-toaletni-zidle">Spustit poradce</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Jak funguje pojišťovna</a>
         <a class="zp-text-link" href="#kontrola-toaletni-zidle">Co ověřit před výběrem</a>
-        <a class="zp-text-link" href="#srovnani-toaletnich-zidli">Srovnat 4 modely toaletních židlí</a>
+        <a class="zp-text-link" href="#srovnani-toaletnich-zidli">Srovnat 4 modely a ceny</a>
+        <a class="zp-text-link" href="#pujceni-toaletni-zidle">Ceny půjčení židle</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/toaletni-zidle-vedle-postele/#sedm-kontrol-zidle-postel' ) ); ?>">Toaletní židle vedle postele: 7 měření</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#kontrolni-list-koupelna' ) ); ?>">Kontrolní list měření</a>
       </div>
@@ -126,6 +127,7 @@ get_header();
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P2807</h3>
           <p class="zp-walker-compare-model">Statická, nastavitelná</p>
+          <p><strong>1 915 Kč</strong> · katalogový snímek 29. 11. 2026</p>
           <dl><div><dt>Půdorys (š × h)</dt><dd>60 × 60 cm</dd></div><div><dt>Sedák (š × h)</dt><dd>44 × 44 cm</dd></div><div><dt>Výška sedu</dt><dd>36–60 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Hmotnost</dt><dd>8,5 kg</dd></div></dl>
           <p>Nádoba se vyjímá shora; ověřte, zda lze sedátko pohodlně obsloužit, aniž je židle obsazená.</p>
           <p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/2807/toaletni-zidle-vyskove-nastavitelna-unizdrav" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
@@ -133,6 +135,7 @@ get_header();
         <article class="zp-walker-compare-card">
           <h3>DMA EH-CMDA</h3>
           <p class="zp-walker-compare-model">4v1, bez opěradla</p>
+          <p><strong>3 050 Kč</strong> · katalogový snímek 29. 11. 2026</p>
           <dl><div><dt>Půdorys (š × h)</dt><dd>51 × 40 cm</dd></div><div><dt>Sedák (š × h)</dt><dd>50 × 40 cm</dd></div><div><dt>Výška sedu</dt><dd>39–54 cm</dd></div><div><dt>Nosnost</dt><dd>150 kg</dd></div><div><dt>Hmotnost</dt><dd>3 kg</dd></div></dl>
           <p>Odnímatelná madla, použití také ve sprše a nad WC podle návodu. Nezaměňujte s variantou s opěradlem.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/eh-cmda_z35658/" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
@@ -140,6 +143,7 @@ get_header();
         <article class="zp-walker-compare-card">
           <h3>DMA 3515</h3>
           <p class="zp-walker-compare-model">Skládací, sklopné područky</p>
+          <p><strong>3 850 Kč</strong> · katalogový snímek 29. 11. 2026</p>
           <dl><div><dt>Půdorys (š × h)</dt><dd>55 × 56 cm</dd></div><div><dt>Sedák (š × h)</dt><dd>46 × 45 cm</dd></div><div><dt>Výška sedu</dt><dd>47 cm</dd></div><div><dt>Nosnost</dt><dd>110 kg</dd></div><div><dt>Hmotnost</dt><dd>9,5 kg</dd></div></dl>
           <p>Pevná výška sedu; nádoba se vysouvá dozadu. Potřebuje volné místo za rámem.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/3515_z124/" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
@@ -147,12 +151,13 @@ get_header();
         <article class="zp-walker-compare-card">
           <h3>DMA 3514</h3>
           <p class="zp-walker-compare-model">Užší sed, pevné područky</p>
+          <p><strong>3 240 Kč</strong> · katalogový snímek 29. 11. 2026</p>
           <dl><div><dt>Půdorys (š × h)</dt><dd>56 × 46–48 cm</dd></div><div><dt>Sedák (š × h)</dt><dd>40 × 42 cm</dd></div><div><dt>Výška sedu</dt><dd>46–51 cm</dd></div><div><dt>Nosnost</dt><dd>120 kg</dd></div><div><dt>Hmotnost</dt><dd>8,5 kg</dd></div></dl>
           <p>Nádoba přístupná zezadu nebo shora. Užší sed neznamená nejužší celou židli.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/3514_z638/" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
         </article>
       </div>
-      <p class="zp-muted-copy">Veřejné katalogové údaje načtené 28. 11. 2026; některé kopie jsou starší. Nejde o aktuální cenové nabídky, potvrzení skladu, úhrady ani pořadí podle kvality. P2807 a EH-CMDA jsou stávající kandidáti poradce, 3515 a 3514 pouze srovnávací příklady. Odkazy jsou zdroje údajů bez affiliate provize.</p>
+      <p class="zp-muted-copy">Technické údaje načtené 28. 11. 2026, cenové snímky 29. 11. 2026. Ceny jsou historická orientace; ověřte přesné provedení, dopravu a skutečnou dostupnost. Nejde o garantované nabídky, potvrzení úhrady ani pořadí podle kvality. P2807 a EH-CMDA jsou stávající kandidáti poradce, 3515 a 3514 pouze srovnávací příklady. Odkazy jsou zdroje údajů bez affiliate provize.</p>
       <h3>Proč užší křeslo nemusí zabrat méně místa?</h3>
       <p>DMA 3514 má sed široký 40 cm, ale celá konstrukce je široká 56 cm. Skládací 3515 má sed 46 cm, celkovou šířku 55 cm. Pokud máte mezi postelí a skříní volných 60 cm, geometricky zbývají u 3514 jen 4 cm a u 3515 jen 5 cm celkem. Nejde o dostatečný prostor pro přesun; tento příklad pouze ukazuje, proč je nutné měřit celý rám i skutečný prostor pro člověka. Za židlí 3515 navíc musí zbýt místo k vysunutí nádoby podle návodu.</p>
       <h3 id="nahradni-nadoba-toaletni-zidle">Náhradní nádoba do toaletní židle: pozor na rozdílné kódy</h3>
@@ -189,6 +194,49 @@ get_header();
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Prověřit možnosti úhrady</a>
       </div>
       <p class="zp-disclaimer">Pokud člověk potřebuje fyzické zvedání či jištění, nemá ověřený stabilní sed nebo bezpečný přesun, musí vhodný postup posoudit odborník. Srovnání není povolení k přesunu ani automatické doporučení výrobku.</p>
+    </div>
+  </section>
+
+
+  <section id="pujceni-toaletni-zidle" class="zp-section zp-section-soft" aria-labelledby="pujceni-toaletni-zidle-nadpis">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Krátkodobá potřeba · půjčení místo koupě</p>
+      <h2 id="pujceni-toaletni-zidle-nadpis" class="zp-section-title">Kolik stojí půjčení toaletní židle? Tři půjčovny a příklady celkových nákladů.</h2>
+      <p>Po návratu z nemocnice může být potřeba židle jen dočasná. Nejprve ověřte bezpečné dosedání, typ područek, rozměry a obsluhu nádoby. Potom se ptejte na zápůjčku přesně vhodného provedení, nikoli libovolného klozetového křesla.</p>
+      <p class="zp-disclaimer">Veřejné ceníky čtené 29. 11. 2026; některé výpisy jsou starší. Jde o časově označené příklady kategorií pomůcek, nikoli potvrzené nabídky, dostupnost, rezervaci nebo záruku totožného modelu.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>RehaKomp · Praha, Brno, doprava po ČR</h3>
+          <p><strong>390 Kč/měsíc</strong> za běžnou toaletní židli.</p>
+          <dl><div><dt>Na kolečkách</dt><dd>450 Kč/měsíc</dd></div><div><dt>Toaletní a sprchovací křeslo</dt><dd>600 Kč/měsíc</dd></div><div><dt>Toaletní a sprchovací na kolečkách</dt><dd>750 Kč/měsíc</dd></div><div><dt>Kauce a přeprava</dt><dd>Potvrdit konkrétní podmínky</dd></div></dl>
+          <p>Vyžádejte si rozměry přesného kusu a potvrzení, k jakému použití je určený. Kolečka ani kombinované provedení automaticky nepotvrzují bezpečný přesun.</p>
+          <p><a class="zp-text-link" href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener noreferrer">Ceník RehaKomp</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>Charita Bohumín</h3>
+          <p><strong>10 Kč/den</strong> za toaletní stolek nebo křeslo.</p>
+          <dl><div><dt>30 dní</dt><dd>300 Kč</dd></div><div><dt>Vratná záloha</dt><dd>300 Kč</dd></div><div><dt>Vyúčtování</dt><dd>Měsíčně zpětně</dd></div></dl>
+          <p>Kategorie sama neurčuje konstrukci ani rozměry. Domluvte termín, převzetí, čistění a způsob vrácení. Ceník je označen jako platný od 1. 10. 2025.</p>
+          <p><a class="zp-text-link" href="https://bohumin.charita.cz/jak-pomahame/pujcovna-kompenzacnich-pomucek/dalsi-informace-o-sluzbe/" target="_blank" rel="noopener noreferrer">Ceník a podmínky Charity Bohumín</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>Charita Hradec Králové</h3>
+          <p><strong>300 Kč/měsíc</strong> za nepojízdnou toaletní židli.</p>
+          <dl><div><dt>Nepojízdná / den</dt><dd>10 Kč</dd></div><div><dt>Pojízdná / den</dt><dd>15 Kč</dd></div><div><dt>Pojízdná / měsíc</dt><dd>450 Kč</dd></div><div><dt>Další poplatky</dt><dd>Ověřit předem</dd></div></dl>
+          <p>Ověřte provozní podmínky půjčovny, kompatibilitu a dostupnost konkrétní židle. Pojízdná konstrukce není náhradou libovolného vozíku.</p>
+          <p><a class="zp-text-link" href="https://www.charitahk.cz/komu-a-jak-pomahame/pujcovna-pomucek/" target="_blank" rel="noopener noreferrer">Ceník Charity Hradec Králové</a></p>
+        </article>
+      </div>
+      <h3>Rozpočet na 30 a 90 dní bez dopravy</h3>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h4>RehaKomp · běžná židle</h4><p>1 měsíc: <strong>390 Kč</strong><br>3 měsíce: <strong>1 170 Kč</strong><br>Při zachování měsíční sazby; případnou kauci a služby potvrďte.</p></article>
+        <article class="zp-decision-card"><h4>Charita Bohumín</h4><p>30 dní: <strong>300 Kč</strong><br>90 dní: <strong>900 Kč</strong><br>Se zálohou celkem 600 nebo 1 200 Kč uhrazených během zápůjčky. Nejde o jednorázovou platbu při převzetí; při vrácení celé zálohy zůstane jen nájem.</p></article>
+        <article class="zp-decision-card"><h4>Charita Hradec Králové · nepojízdná</h4><p>1 měsíc: <strong>300 Kč</strong><br>3 měsíce: <strong>900 Kč</strong><br>Další poplatky a dostupnost potvrďte.</p></article>
+      </div>
+      <p>Pro orientaci: 5 měsíců po 390 Kč stojí 1 950 Kč, což je o 35 Kč více než uvedená katalogová cena P2807. To není doporučení koupě: neporovnáváme prokazatelně stejný výrobek a chybí náklady na dopravu, údržbu a případný odkup nebo úhradu. Porovnejte celou cenu pro stejné vhodné řešení.</p>
+      <h3>Co potvrdit při objednání zápůjčky</h3>
+      <ul class="zp-checklist"><li>Přesný model, rozměry sedu a rámu, způsob přesunu, područky a omezení výrobce.</li><li>Zda je v ceně nádoba s víkem, jak se vyjímá a jaké jsou podmínky čištění.</li><li>Úplná cena za požadované období, doprava oběma směry, vratná kauce a termín vrácení.</li><li>Pokud je nejisté usedání nebo je nutné fyzické zvedání, nejdřív zajistěte odborné posouzení.</li></ul>
+      <div class="zp-hero-actions"><a class="zp-btn" href="#poradce-toaletni-zidle">Prověřit vhodný typ v poradci</a><a class="zp-text-link" href="#srovnani-toaletnich-zidli">Porovnat čtyři modely ke koupi</a><a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Prověřit úhradu před nákupem</a></div>
     </div>
   </section>
 

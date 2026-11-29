@@ -12,7 +12,7 @@ get_header();
       <h1>Chodítko do bytu pro seniory: čtyřbodové, nebo dvoukolové?</h1>
       <p class="zp-lead">Nejdůležitější rozdíl není značka, ale způsob používání. Čtyřbodové chodítko se při kroku lehce nadzvedává. Dvoukolové se posouvá po předních kolečkách a zadní nohy zůstávají opěrné.</p>
       <a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit vhodný typ v poradci</a>
-      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
+      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#srovnani-wa17-wa21">WA17 vs. WA21: rozměry a ceny</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
     </div>
   </section>
 
@@ -77,12 +77,35 @@ get_header();
     </div>
   </section>
 
-  <section class="zp-section zp-section-soft">
+  <section id="srovnani-wa17-wa21" class="zp-section zp-section-soft" aria-labelledby="zp-besco-comparison-title">
     <div class="zp-wrap">
-      <h2 class="zp-section-title">WA17 vs. WA21: hlavní rozdíl.</h2>
+      <p class="zp-kicker">Dva konkrétní modely · před nákupem</p>
+      <h2 id="zp-besco-comparison-title" class="zp-section-title">WA17 vs. WA21: hlavní rozdíl.</h2>
+      <p>Začněte tím, jak člověk bezpečně pohybuje rámem, ne rozdílem v ceně. Oba modely jsou skládací, ale čtyři pevné nohy a dvě přední kolečka vyžadují jiný způsob chůze. Následující údaje pomohou s přípravou rozměrů a rozpočtu; žádná karta sama nepotvrzuje vhodnost konkrétní pomůcky.</p>
       <div class="zp-decision-grid">
-        <article class="zp-decision-card"><h3>BESCO WA17</h3><p>Čtyři pevné opěrné body. Hmotnost 2,3 kg, šířka 59 cm, výška 80–98 cm, nosnost 110 kg. Při kroku se celé chodítko mírně nadzvedává.</p></article>
-        <article class="zp-decision-card"><h3>BESCO WA21</h3><p>Dvě přední kolečka a dvě zadní opěrné nohy. Hmotnost 2,8 kg, šířka 60 cm, výška 81–99 cm, nosnost 110 kg. Není potřeba zvedat celou konstrukci při každém kroku.</p></article>
+        <article class="zp-decision-card">
+          <h3>BESCO WA17</h3>
+          <p>Čtyři pevné opěrné body. Hmotnost 2,3 kg, šířka 59 cm, výška 80–98 cm, nosnost 110 kg. Při kroku se celé chodítko mírně nadzvedává.</p>
+          <p><strong>1 890 Kč</strong> · historický příklad ceny u RehabilitačníPomůcky.cz</p>
+          <dl><dt>Celková šířka × hloubka</dt><dd>59 × 47 cm</dd><dt>Vnitřní šířka</dt><dd>43 cm</dd><dt>Rozměry po složení (V × Š × H)</dt><dd>80 × 59 × 10 cm</dd><dt>Počet výškových poloh</dt><dd>8</dd><dt>EAN přesné varianty</dt><dd>6975196416086</dd></dl>
+          <p><strong>Co ověřit:</strong> bezpečné opakované nadzvednutí rámu, nastavení výšky, skutečný průchod a prostor pro ruce. Menší hmotnost není důvod ke změně vhodného typu opory.</p>
+          <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit, zda dává smysl pevné chodítko</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>BESCO WA21</h3>
+          <p>Dvě přední kolečka a dvě zadní opěrné nohy. Hmotnost 2,8 kg, šířka 60 cm, výška 81–99 cm, nosnost 110 kg. Není potřeba zvedat celou konstrukci při každém kroku.</p>
+          <p><strong>1 990 Kč</strong> · historický příklad ceny u RehabilitačníPomůcky.cz</p>
+          <dl><dt>Celková šířka × hloubka</dt><dd>60 × 50 cm</dd><dt>Vnitřní šířka</dt><dd>43 cm</dd><dt>Průměr předních koleček</dt><dd>12,5 cm</dd><dt>Počet výškových poloh</dt><dd>8</dd><dt>EAN přesné varianty</dt><dd>6975196416116</dd></dl>
+          <p><strong>Co ověřit:</strong> bezpečné posouvání po předních kolečkách a oporu zadních nohou. Rozměry po složení si nechte potvrdit; neodvozujte je z druhého modelu.</p>
+          <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit, zda dává smysl dvoukolové chodítko</a></p>
+        </article>
+      </div>
+      <p class="zp-muted-copy"><strong>Zdroj cen a doplňkových rozměrů:</strong> katalog RehabilitačníPomůcky.cz, položky WA17 a WA21, výpisy čtené 29. 11. 2026 (WA17 z předchozího dne, WA21 ze staršího týdne). Jde o historické ceny včetně DPH, nikoli nabídku v reálném čase. Sklad, dopravu a cenu potvrďte u prodejce. Uvedený obchod nabízí přímý nákup za úhradu zákazníkem; pokud chcete prověřit nárok na úhradu, začněte před objednávkou u <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">průvodce úhradou chodítka</a>.</p>
+      <div class="zp-panel">
+        <h3>Rozdíl 100 Kč, ale jiný způsob používání</h3>
+        <p>WA21 je v uvedeném cenovém příkladu o 100 Kč dražší, o 1 cm širší, o 3 cm hlubší a podle návodů o 0,5 kg těžší. Oba mají vnitřní šířku 43 cm. Tato čísla umožňují porovnat prostor a manipulaci, ne určit bezpečnější variantu bez posouzení člověka. Při nejisté chůzi nebo potřebě fyzické pomoci model neobjednávejte na základě srovnání.</p>
+        <p>Jestli má být chodítko potřeba jen několik týdnů, porovnejte úplné náklady na vhodnou zápůjčku s koupí včetně dopravy a vratné kauce. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Přejít na příklady půjčoven a kalkulačku nákladů</a>.</p>
+        <p><strong>Po srovnání:</strong> pokračujte v poradci. Konkrétní možnost pořízení se zpřístupní až po splnění potřebných kontrol. Pokud některý údaj neznáte, nechte jej ověřit; nabídku není nutné odemykat za každou cenu.</p>
       </div>
       <p class="zp-muted-copy" data-zp-besco-weight-sources="WA17,WA21"><strong>Odkud pochází hmotnost chodítek:</strong> U WA17 uvádí návod BESCO 2,3 kg, u WA21 2,8 kg. Obchod má současně v obecném poli „Hmotnost“ hodnoty 2,2 a 2,7 kg, ale v podrobnějším poli „Hmotnost chodítka“ uvádí stejně jako návody 2,3 a 2,8 kg. Pro naše srovnání používáme hodnoty z návodů; pokud je hmotnost rozhodující pro zvedání nebo převoz, ověřte si konkrétní provedení před pořízením. <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_ctyrbodove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA17 (PDF)</a> · <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_dvoukolove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA21 (PDF)</a>. <small>Podklady porovnány 3. 11. 2026.</small></p>
       <p class="zp-disclaimer"><strong>Pozor na úzké dveře:</strong> šířka chodítka v katalogu není totéž jako prostor potřebný k bezpečnému průchodu. <a class="zp-text-link" href="#zp-pruchod-choditko-byt">Zkontrolovat průchod ještě před objednáním</a>.</p>

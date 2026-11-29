@@ -1390,7 +1390,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Jak vybrat nástavec na WC pro seniora: výška zvýšení, madla, kompatibilita s WC, nosnost a bezpečná opora chodidel po zvýšení.';
   }
   if ( zaprazi_2_is_shower_chair_page() ) {
-    return 'Jak vybrat sprchovací židli pro seniora: rozměr sprchy, výška sedu, boční opory, stabilní podklad, nosnost a bezpečný přesun.';
+    return 'Jak vybrat sprchovací židli pro seniora: rozměr sprchy, výška sedu, boční opory a nosnost. 4 cenové příklady, půjčení a bezpečný přesun.';
   }
   if ( zaprazi_2_is_toilet_chair_page() ) {
     return 'Jak vybrat toaletní židli pro seniora: statická židle u lůžka nebo 4v1 pro WC i sprchu. 4 modely s cenami, 3 půjčovny, rozměry a bezpečný přesun.';

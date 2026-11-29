@@ -49,7 +49,7 @@ get_header();
         <article class="zp-decision-card">
           <h3>Vstávání z křesla nebo pohovky</h3>
           <p>Hluboký sed, slabá opora a potřeba fyzického zvedání znamenají různé postupy. Nejdřív ověřte bezpečný transfer, potom případné zvedací křeslo.</p>
-          <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/vstavani-z-kresla-pro-seniora/#jak-postupovat-kreslo' ) ); ?>">Poradce pro vstávání z křesla</a></p>
+          <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/vstavani-z-kresla-pro-seniora/#jak-postupovat-kreslo' ) ); ?>">Poradce pro vstávání z křesla</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/vstavani-z-kresla-pro-seniora/#modely-zvedacich-kresel' ) ); ?>">4 modely zvedacích křesel a rozměry</a></p>
         </article>
 
         <article class="zp-decision-card">

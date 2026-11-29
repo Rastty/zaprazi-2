@@ -16,9 +16,9 @@ test("all 25 PHP slots have exactly one matching, source-owned dated observation
   assert.deepEqual(new Set(report.results.map(x => x.group)),
     new Set(["mobility", "bathroom", "bed", "wheelchair", "adl", "footwear"]));
   assert.equal(new Set(report.results.map(x => x.key)).size, 25);
-  assert.equal(report.counts.fresh, 9, "Nine exact merchant listings were rechecked on November 29");
-  assert.equal(report.counts.stale, 16, "Unreviewed source observations remain aged");
-  assert.deepEqual(report.results.filter(x=>x.source_checked_at==="2026-11-29").map(x=>x.key).sort(), ["rehabilitacni-pomucky-cz:besco-wa17","rehabilitacni-pomucky-cz:besco-wa21","rehabilitacni-pomucky-cz:besco-bs15","rehabilitacni-pomucky-cz:besco-bs008","unizdrav-cz:p2868","unizdrav-cz:p2015","unizdrav-cz:p2807","unizdrav-cz:p2062","unizdrav-cz:p2203"].sort());
+  assert.equal(report.counts.fresh, 14, "Fourteen exact merchant listings were rechecked on November 29");
+  assert.equal(report.counts.stale, 11, "Unreviewed source observations remain aged");
+  assert.deepEqual(report.results.filter(x=>x.source_checked_at==="2026-11-29").map(x=>x.key).sort(), ["rehabilitacni-pomucky-cz:besco-wa17","rehabilitacni-pomucky-cz:besco-wa21","rehabilitacni-pomucky-cz:besco-bs15","rehabilitacni-pomucky-cz:besco-bs008","unizdrav-cz:p2868","unizdrav-cz:p2015","unizdrav-cz:p2807","unizdrav-cz:p2062","unizdrav-cz:p2203","unizdrav-cz:p2777","unizdrav-cz:p4707","unizdrav-cz:p4044","unizdrav-cz:p4384","unizdrav-cz:p2961"].sort());
   const serialized = JSON.stringify(report) + markdownOfferAgeSummary(report);
   assert.ok(!serialized.includes("https://"), "Never expose raw merchant or affiliate URLs in summary");
   assert.match(markdownSummary({counts:{},results:[],limitations:"HTTP",offer_evidence_age:report}),

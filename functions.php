@@ -1360,7 +1360,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Antidekubitní matrace na polohovací postel: 3 modely, pěna a kompresor, rozměry, zatížení, kompatibilita zábran, pronájem a kontrolní seznam.';
   }
   if ( zaprazi_2_is_one_step_ramp_page() ) {
-    return 'Jak vybrat nájezdovou rampu na jeden schod: výška překážky, délka, sklon, nosnost, bezpečné podesty a měření pro vozík i chodítko.';
+    return 'Nájezdová rampa na jeden schod: výpočet sklonu, 5 katalogových příkladů s cenami, nosností a půjčením. Co změřit a ověřit před nákupem.';
   }
   if ( zaprazi_2_is_suction_grab_bar_page() ) {
     return 'Přísavné madlo do koupelny bez vrtání: proč nestačí jako nosná opora, jak bezpečně řešit vstávání z WC či vany a co ověřit před koupí.';
@@ -3111,12 +3111,12 @@ function zaprazi_2_resource_description( $description ) {
   if ( zaprazi_2_is_bed_hair_washing_page() ) return 'Mytí vlasů na lůžku doma: nafukovací vanička, bezoplachová čepice, bezpečný postup, sedm kontrol a kdy požádat o pomoc sestru.';
   if ( is_page( 'madlo-na-sadrokarton-u-wc' ) ) return 'Madlo do sádrokartonu u WC? Sedm kontrol nosné konstrukce, ukotvení, umístění a rozdíl proti samostatné toaletní opoře, než cokoli namontujete.';
   if ( is_page( 'toaletni-zidle-vedle-postele' ) ) return 'Toaletní židle k posteli: 7 kontrol volného prostoru, výšky sedu, osvětlení a bezpečného přesunu. Pomocník, kolečka, hygiena a bezpečný výběr.';
-  if ( is_page( 'prahy-pro-choditko-a-vozik' ) ) return 'Chodítko nebo vozík naráží do vysokého prahu? Sedm měření, rozdíl mezi lištou a rampou, bezpečnostní rizika a cesta k vhodnému poradci.';
+  if ( is_page( 'prahy-pro-choditko-a-vozik' ) ) return 'Chodítko či vozík naráží do prahu? Porovnejte 6 nájezdových klínů a můstků, rozměry a orientační ceny. Sedm kontrol před úpravou.';
   if ( is_page( 'sprchova-zidle-maly-kout-80x80' ) ) return 'Vejde se sprchová židle do koutu 80 × 80 cm? Sedm kontrol skutečné šířky, vstupu, vaničky, opory a bezpečného usedání před nákupem.';
   if ( is_page( 'senior-spadl-doma' ) ) return 'Senior spadl doma? Jak poznat, kdy volat 155, čemu se vyhnout při zvedání, sedm kroků pro rodinu a odkazy na praktické poradce pro bezpečnější byt.';
-  if ( is_page( 'senior-nemuze-vstat-z-postele' ) ) return 'Senior nedokáže vstát z postele? Rozlište problém s posazením a postavením, rizika madel a zábran, sedm kontrol i vhodnou cestu k poradci.';
+  if ( is_page( 'senior-nemuze-vstat-z-postele' ) ) return 'Senior nemůže vstát z postele? Bezpečný první krok, 5 příkladů madel a hrazd, rozměry a omezení. Sedm kontrol lůžka před výběrem pomůcky.';
   if ( is_page( 'vstavani-z-kresla-pro-seniora' ) ) return 'Senior nemůže vstát z křesla? 4 zvedací modely, rozměry sedu, nosnost, katalogové ceny, prostor v bytě a 7 bezpečnostních kontrol před koupí.';
-  if ( is_page( 'schody-pro-seniora-doma' ) ) return 'Senior doma nezvládá schody? Co udělat hned, sedm kontrol schodiště, sedačka vs. plošina vs. schodolez a jak ověřit příspěvek u Úřadu práce.';
+  if ( is_page( 'schody-pro-seniora-doma' ) ) return 'Senior nezvládá schody? Sedačka, plošina nebo schodolez, 4 příklady půjčoven a náklady na 1–3 měsíce. Co ověřit před nákupem a žádostí.';
   if ( zaprazi_2_is_bathroom_measurements_page() ) return 'Co změřit před nákupem pomůcky k WC, do sprchy nebo do vany? Praktický seznam rozměrů, kontrola uchycení a navazující poradce.';
   if ( zaprazi_2_is_wheelchair_doorway_page() ) {
     return 'Jak změřit skutečnou šířku dveří pro invalidní vozík: otevřené křídlo, celková šířka vozíku, práh a zatáčení. Orientační výpočet a poradce.';

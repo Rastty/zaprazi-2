@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.256' );
+  define( 'ZAPRAZI_RELEASE', '0.8.257' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => '541843663beadd960b99e441c420dabb4b9b966a',
-    'src/mobility/offer-fit-gate.js' => 'd3c2d97ff7ff8400e9b3b3f6da005d385a0bed0d',
+    'src/mobility/engine.js' => '69e04837e7dcabd2d723e671dd28e7539f7e8a94',
+    'src/mobility/offer-fit-gate.js' => '95f30f0448ab6634f4c1725993ded70c63ecc42e',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );
@@ -1348,7 +1348,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Chodítko na pojišťovnu v roce 2026: jak řešit ePoukaz, u koho ověřit úhradu a doplatek a proč nekupovat pomůcku předem. Praktický postup.';
   }
   if ( is_page( 'pujceni-choditka' ) ) {
-    return 'Jak půjčit chodítko nebo rollátor? Čtyři kroky před objednáním: bezpečný typ, dostupnost, kauce, celkové náklady a předání. Sazby jsou příklady, ne závazná nabídka.';
+    return 'Půjčení chodítka nebo rollátoru: 8 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců, kauce, půjčovny podle města a porovnání nákladů s koupí.';
   }
   if ( zaprazi_2_is_bathroom_page() ) {
     return 'Jak vybrat pomůcky do koupelny pro seniory: nástavec na WC, madlo, sprchovací či toaletní židli a sedátko do vany podle přesunu, prostoru a stability.';
@@ -1396,10 +1396,10 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Jak vybrat toaletní židli pro seniora: statická židle u lůžka nebo 4v1 pro WC i sprchu, rozměry, výška sedu, nosnost a bezpečný přesun.';
   }
   if ( zaprazi_2_is_toilet_support_page() ) {
-    return 'Jak vybrat oporu k WC pro seniora: pevné madlo do zdi nebo toaletní rám podle kotvení, prostoru, nosnosti a způsobu vstávání.';
+    return 'Madlo k WC nebo samostatná toaletní opora? Porovnejte 2 modely, rozměry, nosnost, kotvení a ceny. Poradce pomůže ověřit další bezpečný krok.';
   }
   if ( zaprazi_2_is_bath_transfer_page() ) {
-    return 'Jak vybrat sedátko do vany pro seniora: sedačka přes okraj nebo transferová lavice podle samostatnosti přesunu, šířky vany, prostoru a nosnosti.';
+    return 'Sedátko do vany nebo transferová lavice? Srovnání 2 modelů, šířka vany, nosnost, prostor vedle vany a praktická kontrola před výběrem.';
   }
   if ( zaprazi_2_is_indoor_walker_page() ) {
     return 'Jak vybrat chodítko do bytu pro seniora: čtyřbodové nebo dvoukolové podle potřebné opory, schopnosti chodítko nadzvednout, šířky průchodů a hmotnosti.';

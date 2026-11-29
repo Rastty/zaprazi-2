@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_256 */
+/* ZP_RELEASE_0_8_257 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -94,11 +94,15 @@ add_filter( 'wpseo_sitemap_index_links', 'zaprazi_2_https_sitemap_index_links', 
  * Lékárna.cz product-table versus retailer-attached MEYRA 3061982 manual
  * discrepancy and the need to check the actual delivered variant before fit.
  * 2026-11-27: winter rollator decision guide (ice/snow, transport, footwear).
+ * 2026-11-29: expanded walker rental tariffs/calculator and the WC support /
+ * bath transfer model comparisons, with measured dimensions and price context.
  * These are source-backed content changes, not release or deploy timestamps.
  */
 function zaprazi_2_material_sitemap_page_dates() {
   return array(
-    'pujceni-choditka' => '2026-11-09T00:00:00+00:00',
+    'pujceni-choditka' => '2026-11-29T00:00:00+00:00',
+    'madlo-k-wc-pro-seniory' => '2026-11-29T00:00:00+00:00',
+    'sedatko-do-vany-pro-seniory' => '2026-11-29T00:00:00+00:00',
     'choditko-na-pojistovnu' => '2026-11-27T00:00:00+00:00',
     'koupelna-a-wc' => '2026-11-09T00:00:00+00:00',
     'kompenzacni-pomucky-pro-seniory' => '2026-11-09T00:00:00+00:00',

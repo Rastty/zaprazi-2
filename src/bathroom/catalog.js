@@ -18,7 +18,7 @@ export const BATHROOM_PRODUCTS = Object.freeze([
       { type: "independent_setup_guidance", url: "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/raised-toilet-seat", checkedAt: "2026-10-07" }
     ],
     offers: [
-      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2868", url: "https://unizdrav.cz/zbozi/2868/zvysovac-wc-s-priklopem-unizdrav-15-cm", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-10-07" }
+      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2868", url: "https://unizdrav.cz/zbozi/2868/zvysovac-wc-s-priklopem-unizdrav-15-cm", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-11-29" }
     ]
   },
   {
@@ -39,7 +39,7 @@ export const BATHROOM_PRODUCTS = Object.freeze([
       { type: "independent_setup_guidance", url: "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/raised-toilet-seat", checkedAt: "2026-10-07" }
     ],
     offers: [
-      { merchantId: "rehabilitacni-pomucky-cz", merchantName: "RehabilitačníPomůcky.cz", affiliateKey: "rehabilitacni-pomucky-cz:besco-bs15", url: "https://www.rehabilitacnipomucky.cz/besco-nastavec-na-wc-s-odnimatelnymi-madly/", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-10-07" }
+      { merchantId: "rehabilitacni-pomucky-cz", merchantName: "RehabilitačníPomůcky.cz", affiliateKey: "rehabilitacni-pomucky-cz:besco-bs15", url: "https://www.rehabilitacnipomucky.cz/besco-nastavec-na-wc-s-odnimatelnymi-madly/", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-11-29" }
     ]
   },
   {
@@ -58,7 +58,7 @@ export const BATHROOM_PRODUCTS = Object.freeze([
       { type: "merchant_product_page", url: "https://unizdrav.cz/zbozi/2015/toaletni-opora", checkedAt: "2026-10-07" }
     ],
     offers: [
-      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2015", url: "https://unizdrav.cz/zbozi/2015/toaletni-opora", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-10-07" }
+      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2015", url: "https://unizdrav.cz/zbozi/2015/toaletni-opora", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-11-29" }
     ]
   },
   {
@@ -78,7 +78,7 @@ export const BATHROOM_PRODUCTS = Object.freeze([
       { type: "independent_use_case_guidance", url: "https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/household-gadgets-and-equipment-to-make-life-easier/", checkedAt: "2026-10-07" }
     ],
     offers: [
-      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2807", url: "https://unizdrav.cz/zbozi/2807/toaletni-zidle-vyskove-nastavitelna-unizdrav", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-10-07" }
+      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2807", url: "https://unizdrav.cz/zbozi/2807/toaletni-zidle-vyskove-nastavitelna-unizdrav", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-11-29" }
     ]
   },
   {
@@ -97,7 +97,7 @@ export const BATHROOM_PRODUCTS = Object.freeze([
       { type: "merchant_product_page", url: "https://unizdrav.cz/zbozi/2062/sprchovaci-zidle-s-ruckami", checkedAt: "2026-10-07" }
     ],
     offers: [
-      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2062", url: "https://unizdrav.cz/zbozi/2062/sprchovaci-zidle-s-ruckami", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-10-07" }
+      { merchantId: "unizdrav-cz", merchantName: "UNIZDRAV", affiliateKey: "unizdrav-cz:p2062", url: "https://unizdrav.cz/zbozi/2062/sprchovaci-zidle-s-ruckami", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-11-29" }
     ]
   },
   {
@@ -138,7 +138,7 @@ export const BATHROOM_PRODUCTS = Object.freeze([
       { type: "independent_transfer_guidance", url: "https://www.northerncarealliance.nhs.uk/patient-information/patient-leaflets/orthopaedic-surgery-therapy-information-following-hip-surgery", checkedAt: "2026-10-07" }
     ],
     offers: [
-      { merchantId: "rehabilitacni-pomucky-cz", merchantName: "RehabilitačníPomůcky.cz", affiliateKey: "rehabilitacni-pomucky-cz:besco-bs008", url: "https://www.rehabilitacnipomucky.cz/besco-sedacka-na-vanu-s-madlem/", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-10-07" }
+      { merchantId: "rehabilitacni-pomucky-cz", merchantName: "RehabilitačníPomůcky.cz", affiliateKey: "rehabilitacni-pomucky-cz:besco-bs008", url: "https://www.rehabilitacnipomucky.cz/besco-sedacka-na-vanu-s-madlem/", affiliateUrl: null, acquisitionMode: "direct_pay", checkedAt: "2026-11-29" }
     ]
   },
   {
@@ -175,7 +175,7 @@ export const BATHROOM_PRODUCTS = Object.freeze([
         url: "https://unizdrav.cz/zbozi/2203/sprchovaci-zidle-do-vany",
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
-        checkedAt: "2026-10-07"
+        checkedAt: "2026-11-29"
       }
     ]
   },

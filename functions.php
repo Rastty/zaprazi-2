@@ -3107,7 +3107,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( zaprazi_2_is_senior_sos_page() ) return 'Senior sám doma: jak bezpečně přivolat pomoc? Srovnejte SOS tlačítko, tísňovou péči, detekci pádu, dosah, dispečink a 9 kontrol před výběrem.';
   if ( zaprazi_2_is_senior_car_access_page() ) return 'Jak senior bezpečně nastoupí a vystoupí z auta: otočný sedák, madlo, pomůcka pro nohy, 7 kontrol a kdy je potřeba pomoc terapeuta.';
   if ( zaprazi_2_is_bedbound_hygiene_page() ) return 'Hygiena ležícího seniora doma: jak na bezpečné mytí na lůžku, péči o kůži, inkontinenci, pomůcky a kdy požádat o pomoc.';
-  if ( zaprazi_2_is_dressing_without_bending_page() ) return 'Jak obléct ponožky a kalhoty bez předklonu: navlékač, podavač, bezpečný nácvik, 7 kontrol a pravidla po operaci kyčle.';
+  if ( zaprazi_2_is_dressing_without_bending_page() ) return 'Jak obléct ponožky a kalhoty bez předklonu: srovnání 7 modelů navlékačů a podavačů, rozměry, ceny, 7 kontrol a bezpečný nácvik po operaci kyčle.';
   if ( zaprazi_2_is_bed_hair_washing_page() ) return 'Mytí vlasů na lůžku doma: nafukovací vanička, bezoplachová čepice, bezpečný postup, sedm kontrol a kdy požádat o pomoc sestru.';
   if ( is_page( 'madlo-na-sadrokarton-u-wc' ) ) return 'Madlo do sádrokartonu u WC? Sedm kontrol nosné konstrukce, ukotvení, umístění a rozdíl proti samostatné toaletní opoře, než cokoli namontujete.';
   if ( is_page( 'toaletni-zidle-vedle-postele' ) ) return 'Toaletní židle k posteli: 7 kontrol volného prostoru, výšky sedu, osvětlení a bezpečného přesunu. Pomocník, kolečka, hygiena a bezpečný výběr.';

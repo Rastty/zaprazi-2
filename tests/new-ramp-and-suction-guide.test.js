@@ -24,12 +24,20 @@ test("one-step ramp separates mobility context from arithmetic and provides safe
  const worksheet=section(ramp,"pracovni-list-rampa-schod");
  assert.equal((worksheet.match(/<li>/g)||[]).length,8);
  const faq=section(ramp,"faq-rampa-schod");
- assert.equal((faq.match(/<details>/g)||[]).length,6);
+ assert.equal((faq.match(/<details>/g)||[]).length,7);
+ assert.match(faq,/Kolik stojí nájezdová rampa na jeden schod/);
  assert.match(faq,/Jak dlouhou rampu potřebuji na schod 10 cm/);
  assert.match(ramp,/access-board\.gov\/ada\/guides/);
  assert.match(ramp,/altech\.cz\/blog/);
  assert.equal((ramp.match(/<h1\b/g)||[]).length,1);
  assert.doesNotMatch(ramp,/data-zp-affiliate-target|data-zp-merchant-link|ehub\.cz\/system\/scripts\/click/i);
+});
+test("one-step ramp catalogue comparisons disclose limits, rental terms and evidence",()=>{
+ const compare=section(ramp,"srovnani-ramp-na-schod");
+ for(const phrase of ["TRP-DM5","TRP-DM7","P3558","P3857","MR 107","280 Kč / 2 týdny","400 Kč / měsíc","800 Kč","Ceny jsou historická orientace","nikoli ověřenou čistou průjezdnou šířku","nelze ji násobit počtem ližin","Bez potvrzené bezpečné trasy"])assert.ok(compare.includes(phrase),phrase);
+ for(const url of ["https://www.dmapraha.cz/trp-dm_z810/","https://unizdrav.cz/zbozi/3558/sklapeci-najezdova-rampa-120-cm","https://unizdrav.cz/zbozi/3857/sklapeci-najezdova-rampa-150-cm","https://www.dmapraha.cz/mr-107_z944/"])assert.ok(compare.includes(url),url);
+ assert.match(ramp,/href="#srovnani-ramp-na-schod"/);
+ assert.doesNotMatch(compare,/data-zp-affiliate-target|data-zp-merchant-link|<form\b/i);
 });
 test("bathroom suction-grab safety rejects use as load-bearing support",()=>{
  const decision=section(grab,"rozhodnuti-madlo-bez-vrtani");

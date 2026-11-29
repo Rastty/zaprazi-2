@@ -48,7 +48,7 @@ test("real, dated GA4 organic cohort evidence is not counted as 19 decision visi
   // Future or older source versions must never inherit the current QA.
   assert.equal(snapshot.nodes.safety_qa.verifiedRelease,"0.8.258");
   assert.equal(snapshot.nodes.safety_qa.evidenceUrl,
-    "https://github.com/Rastty/zaprazi-2/actions/runs/46248333854");
+    "https://github.com/Rastty/zaprazi-2/actions/runs/46263700638");
   assert.equal(p.tasks.find(t=>t.id==="safety_qa").status,
     p.sourceRelease==="0.8.258"?"verified":"needs_revalidation",
     "Production acceptance is version-scoped");

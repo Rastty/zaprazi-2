@@ -21,7 +21,7 @@ get_header();
         <a class="zp-btn" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/#poradce' ) ); ?>">Ověřit vhodný typ v poradci</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Porovnat typy chodítek</a>
         <a class="zp-text-link" href="#jak-pujcit-choditko">Jak postupovat při půjčení chodítka</a>
-        <a class="zp-text-link" href="#ceny">Příklady cen a šest možností (ověřeno 29. 11. 2026)</a>
+        <a class="zp-text-link" href="#ceny">Příklady cen a osm možností (ověřeno 29. 11. 2026)</a>
         <a class="zp-text-link" href="#pujcovny-choditek-podle-mesta">Půjčovny podle města</a>
         <a class="zp-text-link" href="#rozpocet-pujceni-choditka"><?php echo $zp_rental_is_fresh ? 'Spočítat orientační půjčovné' : 'Proč nyní nelze přepočítat starší ceny'; ?></a>
         <a class="zp-text-link" href="#porovnani-koupe-a-pujceni">Porovnat koupi a půjčení</a>
@@ -133,8 +133,20 @@ get_header();
           <dl><div><dt>Den</dt><dd><?php echo $zp_rental_is_fresh ? '16 Kč' : 'historicky 16 Kč'; ?></dd></div><div><dt>Měsíc</dt><dd><?php echo $zp_rental_is_fresh ? '480 Kč' : 'historicky 480 Kč'; ?></dd></div><div><dt>Kauce a doprava</dt><dd>ověřit</dd></div></dl>
           <p>Ověřte skutečnou hmotnost, rozměry ve složeném stavu a způsob brzdění. Samotné označení „odlehčené“ tyto údaje nenahrazuje.</p>
         </article>
+        <article class="zp-rental-card">
+          <p class="zp-acquisition-label">RehaKomp · trojfunkční</p>
+          <h3>Čtyřbodové krokovací chodítko trojfunkční</h3>
+          <dl><div><dt>Den</dt><dd><?php echo $zp_rental_is_fresh ? '12 Kč' : 'historicky 12 Kč'; ?></dd></div><div><dt>Měsíc</dt><dd><?php echo $zp_rental_is_fresh ? '360 Kč' : 'historicky 360 Kč'; ?></dd></div><div><dt>Kauce a doprava</dt><dd>ověřit</dd></div></dl>
+          <p>Nechte si vysvětlit konkrétní funkce dodávaného modelu a způsob zajištění konstrukce. Název kategorie sám neurčuje bezpečné nastavení.</p>
+        </article>
+        <article class="zp-rental-card">
+          <p class="zp-acquisition-label">RehaKomp · dvojúrovňové</p>
+          <h3>Dvojúrovňové čtyřbodové chodítko</h3>
+          <dl><div><dt>Den</dt><dd><?php echo $zp_rental_is_fresh ? '12 Kč' : 'historicky 12 Kč'; ?></dd></div><div><dt>Měsíc</dt><dd><?php echo $zp_rental_is_fresh ? '360 Kč' : 'historicky 360 Kč'; ?></dd></div><div><dt>Kauce a doprava</dt><dd>ověřit</dd></div></dl>
+          <p>Ověřte výšku obou úrovní úchopů a s odborníkem bezpečný způsob použití. Neberte druhou úroveň jako automatickou náhradu pomoci při vstávání.</p>
+        </article>
       </div>
-      <p class="zp-muted-copy">Zdroj všech tří kategorií: <a class="zp-text-link" href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener noreferrer">veřejný ceník RehaKomp</a>, kontrola 29. 11. 2026. Ceník neuvádí závaznou dostupnost ani přesný model. <a class="zp-text-link" href="#rozpocet-pujceni-choditka">Přejít k přepočtu půjčovného</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#co-zmerit' ) ); ?>">Připravit potřebná měření</a>.</p>
+      <p class="zp-muted-copy">Zdroj všech pěti kategorií: <a class="zp-text-link" href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener noreferrer">veřejný ceník RehaKomp</a>, kontrola 29. 11. 2026. Ceník neuvádí závaznou dostupnost ani přesný model. <a class="zp-text-link" href="#rozpocet-pujceni-choditka"><?php echo $zp_rental_is_fresh ? 'Přejít k přepočtu půjčovného' : 'Spočítat z vlastní aktuální nabídky'; ?></a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#co-zmerit' ) ); ?>">Připravit potřebná měření</a>.</p>
       <p class="zp-muted-copy">Před rozhodnutím si ověřte celkové náklady, přesný model a termín vrácení. <a class="zp-text-link" href="#zp-otazky-pujcovna">Připravit pět otázek pro půjčovnu</a>.</p>
     </div>
   </section>
@@ -154,6 +166,8 @@ get_header();
                 <option value="rehakomp-stepping" data-monthly-price="330" data-provider="RehaKomp" data-model="Čtyřbodové krokovací chodítko">RehaKomp · krokovací · 330 Kč/měsíc</option>
                 <option value="rehakomp-platform" data-monthly-price="480" data-provider="RehaKomp" data-model="Chodítko s pultem">RehaKomp · pultové · 480 Kč/měsíc</option>
                 <option value="rehakomp-light" data-monthly-price="480" data-provider="RehaKomp" data-model="Venkovní odlehčené chodítko">RehaKomp · odlehčené · 480 Kč/měsíc</option>
+                <option value="rehakomp-stepping-3" data-monthly-price="360" data-provider="RehaKomp" data-model="Čtyřbodové krokovací chodítko trojfunkční">RehaKomp · trojfunkční · 360 Kč/měsíc</option>
+                <option value="rehakomp-two-level" data-monthly-price="360" data-provider="RehaKomp" data-model="Dvojúrovňové čtyřbodové chodítko">RehaKomp · dvojúrovňové · 360 Kč/měsíc</option>
                 <option value="meyra-walker" data-monthly-price="600" data-provider="MEYRA" data-model="Chodítko — kategorie půjčovny">MEYRA · chodítko v půjčovně · 600 Kč/měsíc</option>
               </select>
             </label>

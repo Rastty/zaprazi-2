@@ -50,7 +50,7 @@ test("call preparation reuses existing light-on-dark accessible card style",()=>
 
 test("dated rental examples do not show historical deposits as current",()=>{
   const page=read("page-pujceni-choditka.php");
-  assert.match(page,/\$zp_rental_fresh_through = '2026-12-09'/);
+  assert.match(page,/\$zp_rental_fresh_through = '2026-12-29'/);
   assert.match(page,/\$zp_rental_today <= \$zp_rental_fresh_through/);
   assert.equal((page.match(/\$zp_rental_is_fresh \? '1 000 Kč' : 'historicky 1 000 Kč'/g)||[]).length,1,
     "Only MEYRA has a currently reverified fixed 1,000 Kč deposit");
@@ -63,7 +63,7 @@ test("dated rental examples do not show historical deposits as current",()=>{
 
 test("rental price entry and FAQ remain explicitly dated when price evidence expires",()=>{
   const page=read("page-pujceni-choditka.php");
-  assert.match(page,/href="#ceny">Příklady cen \(ověřeno 9\. 11\. 2026\)/);
+  assert.match(page,/href="#ceny">Příklady cen a osm možností \(ověřeno 29\. 11\. 2026\)/);
   assert.doesNotMatch(page,/href="#ceny">Aktuální příklady cen/);
   const prices=page.slice(page.indexOf('<section id="ceny"'),page.indexOf('<section id="rozpocet-pujceni-choditka"'));
   assert.match(prices,/href="#zp-otazky-pujcovna">Připravit pět otázek pro půjčovnu/);

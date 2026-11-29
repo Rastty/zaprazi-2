@@ -15,7 +15,7 @@ get_header();
         <a class="zp-btn" href="#poradce-nastavec-wc">Spustit poradce</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Jak funguje pojišťovna</a>
         <a class="zp-text-link" href="#vyska-nastavce-5-10-15">Nástavec 5, 10 nebo 15 cm: jakou výšku?</a>
-        <a class="zp-text-link" href="#srovnani-nastavcu-na-wc">Porovnat čtyři modely</a>
+        <a class="zp-text-link" href="#srovnani-nastavcu-na-wc">Porovnat čtyři modely a ceny</a>
         <a class="zp-text-link" href="#kontrola-nastavce-na-wc">Co ověřit před výběrem</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-wc' ) ); ?>">Změřit WC před nákupem nástavce</a>
       </div>
@@ -150,33 +150,47 @@ get_header();
         <article class="zp-walker-compare-card">
           <h3>Ashby Easyfit 63122</h3>
           <p><strong>5 cm · bez madel</strong></p>
+          <p><strong>925 Kč</strong> · katalogová cena 29. 11. 2026</p>
           <dl><div><dt>Zvýšení</dt><dd>5 cm</dd></div><div><dt>Nosnost</dt><dd>190 kg</dd></div><div><dt>Vnější rozměry</dt><dd>38 × 39 cm</dd></div><div><dt>Otvor</dt><dd>21 × 25 cm</dd></div></dl>
-          <p>Dva nastavitelné fixační šrouby (30–36 cm).</p>
+          <p>Dva nastavitelné fixační šrouby (30–36 cm), hmotnost 1,3 kg. Dodavatel uvádí kód 5018018 pro ověření úhrady.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/ashby-easyfit-63122_z36752/" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>A&E 575 B/DELUXE</h3>
           <p><strong>10 cm · s poklopem</strong></p>
+          <p><strong>925 Kč</strong> · katalogová cena 29. 11. 2026</p>
           <dl><div><dt>Zvýšení</dt><dd>10 cm</dd></div><div><dt>Nosnost</dt><dd>190 kg</dd></div><div><dt>Vnější rozměry</dt><dd>Vyžádat</dd></div><div><dt>Otvor</dt><dd>Vyžádat</dd></div></dl>
-          <p>Dva fixační šrouby, bez madel.</p>
+          <p>Dva fixační šrouby, bez madel. Dodavatel uvádí kód 5017967 pro ověření úhrady.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/575-b-deluxe_z36831/" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>BESCO BES-BS15</h3>
           <p><strong>11,5 cm · odnímatelná madla</strong></p>
+          <p><strong>1 990 Kč</strong> · katalogová cena 29. 11. 2026</p>
           <dl><div><dt>Zvýšení</dt><dd>11,5 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Vnější rozměry</dt><dd>Vyžádat včetně madel</dd></div><div><dt>Otvor</dt><dd>Vyžádat</dd></div></dl>
-          <p>Šnekový šroub a zajišťovací deska; EAN 6975196415218.</p>
+          <p>Šnekový šroub a zajišťovací deska; EAN 6975196415218. Katalogová hmotnost 3,26 kg (není upřesněno, zda zahrnuje balení).</p>
           <p><a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/besco-nastavec-na-wc-s-odnimatelnymi-madly/" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P2868</h3>
           <p><strong>15 cm · s poklopem</strong></p>
+          <p><strong>785 Kč</strong> · katalogová cena 29. 11. 2026</p>
           <dl><div><dt>Zvýšení</dt><dd>15 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Vnější rozměry</dt><dd>36 × 40 cm</dd></div><div><dt>Otvor</dt><dd>21 × 26 cm</dd></div></dl>
-          <p>Boční fixační šrouby, bez madel.</p>
+          <p>Boční fixační šrouby, bez madel; hmotnost podle technické tabulky 1,5 kg.</p>
           <p><a class="zp-text-link" href="https://unizdrav.cz/zbozi/2868/zvysovac-wc-s-priklopem-unizdrav-15-cm" target="_blank" rel="noopener noreferrer">Zdroj technických údajů</a></p>
         </article>
       </div>
-      <p class="zp-muted-copy">Katalogové podklady načtené 28. 11. 2026. U chybějících rozměrů záměrně uvádíme „Vyžádat“. Cena, sklad a individuální úhrada nejsou tímto potvrzené. Ashby a A&amp;E jsou srovnávací příklady, nikoli noví kandidáti poradce. Odkazy vedou na zdroje údajů bez affiliate provize.</p>
+      <p class="zp-muted-copy">Katalogové podklady a ceny načtené 29. 11. 2026. U chybějících rozměrů záměrně uvádíme „Vyžádat“. Ceny jsou časově označené snímky včetně DPH, nikoli nabídka v reálném čase; aktuální cenu, sklad, dopravu a individuální úhradu ověřte před objednáním. Ashby a A&amp;E jsou srovnávací příklady, nikoli noví kandidáti poradce. Odkazy vedou na zdroje údajů bez affiliate provize.</p>
+      <div class="zp-panel" id="cena-a-uhrada-nastavce">
+        <h3>Kolik zaplatíte za nástavec a kdy nejdřív řešit poukaz?</h3>
+        <p>V uvedených cenových snímcích stojí P2868 785 Kč, obě konstrukce bez madel od DMA 925 Kč a BS15 s odnímatelnými madly 1 990 Kč. Rozdíl mezi P2868 a BS15 je 1 205 Kč, ale jde o odlišnou výšku i způsob opory, nikoli o dvě zaměnitelné nabídky. Vyšší nosnost nebo nižší cena také sama nezaručuje vhodné uchycení na mísu.</p>
+        <div class="zp-decision-grid">
+          <article class="zp-decision-card"><h4>Přímá platba</h4><p>U BESCO BS15 obchod RehabilitačníPomůcky.cz výslovně uvádí, že nespolupracuje se zdravotními pojišťovnami. Před platbou porovnejte úplnou cenu, kompatibilitu a podmínky vrácení. U P2868 si rovněž nezaměňujte katalogovou cenu s přiznanou úhradou.</p></article>
+          <article class="zp-decision-card"><h4>Dotaz na poukaz</h4><p>Dodavatel DMA u Ashby 63122 uvádí kód <strong>5018018</strong>, u 575 B/DELUXE kód <strong>5017967</strong>. Kódy slouží k ověření konkrétního výrobku s lékařem a výdejcem. Aktuální účinný záznam SÚKL pro tyto dvě položky zde nemáme potvrzený; neuvádíme proto aktuální doplatek ani příslib úhrady.</p></article>
+        </div>
+        <p>Modelový rozpočet: nástavec za 925 Kč a hypotetická doprava 150 Kč znamenají 1 075 Kč před případnými dalšími službami. Pokud má člověk potřebovat také samostatnou oporu, vyžádejte si cenu vhodné sestavy včetně odborně ověřeného uchycení. Neobjednávejte předem s očekáváním automatického zpětného proplacení.</p>
+        <p><a class="zp-btn" href="#poradce-nastavec-wc">Ověřit vhodnost v poradci</a> <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Jak prověřit úhradu před nákupem</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/madlo-k-wc-pro-seniory/#srovnani-madel-a-opor' ) ); ?>">Porovnat samostatné opory k WC</a></p>
+      </div>
       <h3>Proč se nástavec nemusí vejít na závěsné nebo hranaté WC?</h3>
       <p>Označení „univerzální“ není záruka shody. U konkrétní mísy záleží na tvaru horního okraje, skutečné šířce, místě pro fixační části a přístupu ke šroubům. U nástavce s madly navíc zkontrolujte volný prostor mezi WC, stěnou, skříňkou nebo topením. Vnější rozměry samotného nástavce nemusí popisovat šířku včetně opor. Neodhadujte je z fotografie.</p>
       <h3>Jak porovnat výslednou výšku bez dvojího započítání prkénka?</h3>

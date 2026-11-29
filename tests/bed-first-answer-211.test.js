@@ -39,7 +39,7 @@ test("0.8.211: material date applies only to published exact-site bed guide",()=
     "$post=(object)['post_type'=>'page','post_status'=>'publish','post_name'=>'senior-nemuze-vstat-z-postele'];",
     "$entry=['loc'=>'https://zaprazi.cz/senior-nemuze-vstat-z-postele/','mod'=>'2026-10-25'];",
     "$same=zaprazi_2_https_sitemap_entry($entry,'post',$post);",
-    "$newer=zaprazi_2_https_sitemap_entry(['loc'=>'https://zaprazi.cz/senior-nemuze-vstat-z-postele/','mod'=>'2026-11-10'],'post',$post);",
+    "$newer=zaprazi_2_https_sitemap_entry(['loc'=>'https://zaprazi.cz/senior-nemuze-vstat-z-postele/','mod'=>'2026-11-30'],'post',$post);",
     "$foreign=zaprazi_2_https_sitemap_entry(['loc'=>'https://example.org/senior-nemuze-vstat-z-postele/','mod'=>'2026-10-25'],'post',$post);",
     "$draft=zaprazi_2_https_sitemap_entry($entry,'post',(object)['post_type'=>'page','post_status'=>'draft','post_name'=>'senior-nemuze-vstat-z-postele']);",
     "echo json_encode(compact('same','newer','foreign','draft'));"
@@ -47,8 +47,8 @@ test("0.8.211: material date applies only to published exact-site bed guide",()=
   const data=JSON.parse(execFileSync("php",["-r",code],{
     cwd:new URL("../",import.meta.url).pathname,encoding:"utf8"
   }));
-  assert.equal(data.same.mod,"2026-11-09T00:00:00+00:00");
-  assert.equal(data.newer.mod,"2026-11-10","Never overwrite newer material WordPress edits");
+  assert.equal(data.same.mod,"2026-11-29T00:00:00+00:00");
+  assert.equal(data.newer.mod,"2026-11-30","Never overwrite newer material WordPress edits");
   assert.equal(data.foreign.mod,"2026-10-25");
   assert.equal(data.draft.mod,"2026-10-25");
 });

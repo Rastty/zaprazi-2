@@ -1402,7 +1402,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Sedátko do vany nebo transferová lavice? Srovnání 2 modelů, šířka vany, nosnost, prostor vedle vany a praktická kontrola před výběrem.';
   }
   if ( zaprazi_2_is_indoor_walker_page() ) {
-    return 'Jak vybrat chodítko do bytu pro seniora: čtyřbodové nebo dvoukolové podle potřebné opory, schopnosti chodítko nadzvednout, šířky průchodů a hmotnosti.';
+    return 'Jak vybrat chodítko do bytu pro seniora: čtyřbodové nebo dvoukolové? Srovnání BESCO WA17 a WA21, rozměry, orientační ceny a bezpečný výběr.';
   }
   if ( zaprazi_2_is_rollator_page() ) {
     return 'Rollátor se sedátkem pro seniory: kdy lze bezpečně odpočívat, jak vybrat brzdy a rozměry a kdy půjčit, koupit nebo prověřit úhradu.';

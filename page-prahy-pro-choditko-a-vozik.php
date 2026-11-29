@@ -116,28 +116,28 @@ get_header();
         <article class="zp-decision-card">
           <h4>DMA RTN 2521 · 2,5 cm</h4>
           <p><strong>720 Kč</strong> · cena z katalogu</p>
-          <dl><dt>Výška výrobku</dt><dd>2,5 cm</dd><dt>Celková šířka</dt><dd>110 cm</dd><dt>Celková délka</dt><dd>21 cm</dd><dt>Hmotnost</dt><dd>3,7 kg</dd><dt>Katalogová nosnost</dt><dd>400 kg</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Výška výrobku</dt><dd>2,5 cm</dd></div><div><dt>Celková šířka</dt><dd>110 cm</dd></div><div><dt>Celková délka</dt><dd>21 cm</dd></div><div><dt>Hmotnost</dt><dd>3,7 kg</dd></div><div><dt>Katalogová nosnost</dt><dd>400 kg</dd></div></dl>
           <p><strong>Co prověřit:</strong> Široké provedení se zkosenými konci. Předem zkontrolujte prostor kolem zárubní a směr otevírání dveří.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/rtn_z35354/" target="_blank" rel="noopener noreferrer">Zdroj parametrů RTN 2521</a></p>
         </article>
         <article class="zp-decision-card">
           <h4>DMA 2030 · 3 cm</h4>
           <p><strong>950 Kč</strong> · cena z katalogu</p>
-          <dl><dt>Výška výrobku</dt><dd>3 cm</dd><dt>Celková šířka</dt><dd>90 cm</dd><dt>Celková délka</dt><dd>20 cm</dd><dt>Hmotnost</dt><dd>4 kg</dd><dt>Katalogová nosnost</dt><dd>270 kg</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Výška výrobku</dt><dd>3 cm</dd></div><div><dt>Celková šířka</dt><dd>90 cm</dd></div><div><dt>Celková délka</dt><dd>20 cm</dd></div><div><dt>Hmotnost</dt><dd>4 kg</dd></div><div><dt>Katalogová nosnost</dt><dd>270 kg</dd></div></dl>
           <p><strong>Co prověřit:</strong> Dodavatel připouští úpravu šířky seříznutím; postup a zachování bezpečné funkce potvrďte s ním.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/2030_z26388/" target="_blank" rel="noopener noreferrer">Zdroj parametrů 2030</a></p>
         </article>
         <article class="zp-decision-card">
           <h4>DMA RTN 3838 · 3,8 cm</h4>
           <p><strong>1 120 Kč</strong> · cena z katalogu</p>
-          <dl><dt>Výška výrobku</dt><dd>3,8 cm</dd><dt>Celková šířka</dt><dd>110 cm</dd><dt>Celková délka</dt><dd>32 cm</dd><dt>Hmotnost</dt><dd>9 kg</dd><dt>Katalogová nosnost</dt><dd>400 kg</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Výška výrobku</dt><dd>3,8 cm</dd></div><div><dt>Celková šířka</dt><dd>110 cm</dd></div><div><dt>Celková délka</dt><dd>32 cm</dd></div><div><dt>Hmotnost</dt><dd>9 kg</dd></div><div><dt>Katalogová nosnost</dt><dd>400 kg</dd></div></dl>
           <p><strong>Co prověřit:</strong> Oproti 2521 potřebuje více místa a je výrazně těžší. Ověřte manipulaci a stabilní dosednutí.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/rtn_z35354/" target="_blank" rel="noopener noreferrer">Zdroj parametrů RTN 3838</a></p>
         </article>
         <article class="zp-decision-card">
           <h4>DMA 2040 · 4 cm</h4>
           <p><strong>1 300 Kč</strong> · cena z katalogu</p>
-          <dl><dt>Výška výrobku</dt><dd>4 cm</dd><dt>Celková šířka</dt><dd>90 cm</dd><dt>Celková délka</dt><dd>20 cm</dd><dt>Hmotnost</dt><dd>6,5 kg</dd><dt>Katalogová nosnost</dt><dd>270 kg</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Výška výrobku</dt><dd>4 cm</dd></div><div><dt>Celková šířka</dt><dd>90 cm</dd></div><div><dt>Celková délka</dt><dd>20 cm</dd></div><div><dt>Hmotnost</dt><dd>6,5 kg</dd></div><div><dt>Katalogová nosnost</dt><dd>270 kg</dd></div></dl>
           <p><strong>Co prověřit:</strong> Má stejnou katalogovou délku jako 2030, ale větší výšku. Není automaticky zaměnitelný s klínem 3 cm.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/2040_z37455/" target="_blank" rel="noopener noreferrer">Zdroj parametrů 2040</a></p>
         </article>
@@ -147,14 +147,14 @@ get_header();
         <article class="zp-decision-card">
           <h4>DMA TRP-DB6 · 6 cm</h4>
           <p><strong>2 800 Kč</strong> · cena z katalogu</p>
-          <dl><dt>Výška výrobku</dt><dd>6 cm</dd><dt>Celková šířka</dt><dd>70 cm</dd><dt>Celková délka</dt><dd>60 cm</dd><dt>Hmotnost</dt><dd>3,2 kg</dd><dt>Katalogová nosnost</dt><dd>250 kg</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Výška výrobku</dt><dd>6 cm</dd></div><div><dt>Celková šířka</dt><dd>70 cm</dd></div><div><dt>Celková délka</dt><dd>60 cm</dd></div><div><dt>Hmotnost</dt><dd>3,2 kg</dd></div><div><dt>Katalogová nosnost</dt><dd>250 kg</dd></div></dl>
           <p><strong>Co prověřit:</strong> Oboustranný můstek s uvedenými díly 25 + 10 + 25 cm. Zkontrolujte profil prahu, opření a volný prostor na obou stranách.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-db_z811/" target="_blank" rel="noopener noreferrer">Zdroj parametrů TRP-DB6</a></p>
         </article>
         <article class="zp-decision-card">
           <h4>DMA TRP-DB10 · 10 cm</h4>
           <p><strong>3 680 Kč</strong> · cena z katalogu</p>
-          <dl><dt>Výška výrobku</dt><dd>10 cm</dd><dt>Celková šířka</dt><dd>70 cm</dd><dt>Celková délka</dt><dd>98 / 100 (rozpor) cm</dd><dt>Hmotnost</dt><dd>6,2 kg</dd><dt>Katalogová nosnost</dt><dd>250 kg</dd></dl>
+          <dl class="zp-catalog-facts"><div><dt>Výška výrobku</dt><dd>10 cm</dd></div><div><dt>Celková šířka</dt><dd>70 cm</dd></div><div><dt>Celková délka</dt><dd>98 / 100 (rozpor) cm</dd></div><div><dt>Hmotnost</dt><dd>6,2 kg</dd></div><div><dt>Katalogová nosnost</dt><dd>250 kg</dd></div></dl>
           <p><strong>Co prověřit:</strong> Výpis uvádí 98 cm v parametrech, 100 cm ve variantě. Přesnou délku a použitelný profil musí potvrdit dodavatel; pro zaměření nelze vybrat jedno číslo odhadem.</p>
           <p><a class="zp-text-link" href="https://www.dmapraha.cz/trp-db_z811/" target="_blank" rel="noopener noreferrer">Zdroj parametrů TRP-DB10</a></p>
         </article>

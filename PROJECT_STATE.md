@@ -1,6 +1,6 @@
 # Zápraží 2.0 — PROJECT_STATE
 
-**29. 11. 2026: 0.8.259 poslední plně akceptované LIVE (Chrome 9/9); 0.8.260 MERGED, main=dev `392f594`, čeká na WordPress Pull + Deploy.**
+**30. 11. 2026: 0.8.260 LIVE, plně akceptováno (Chrome 9/9); main=dev `173597e`.**
 
 ## CÍL
 Bezpečně a samostatně doma: problém → poradce → řešení → koupit / půjčit / prověřit úhradu → bezpečný další krok. Obchodní milník = připsaná **schválená affiliate provize** (UNKNOWN).
@@ -11,7 +11,7 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 
 - **Integrovaný obsah [#973](https://github.com/Rastty/zaprazi-2/pull/973)**: převoz k lékaři, 9 místo 6 regionálních tarifů, výběr města, Pardubice/Kroměříž/Opava, podklady 29. 11.; [CI PASS](https://github.com/Rastty/zaprazi-2/actions/runs/46245634840). Převzato beze změny do #975.
 - 0.8.258 [#975](https://github.com/Rastty/zaprazi-2/pull/975): [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46263700638), 11 produktových příkladů a 9 lokalit převozu k lékaři.
-- Poslední přijaté produkční vydání **0.8.259** — [#981](https://github.com/Rastty/zaprazi-2/pull/981): 9 průvodců, 21 seznamů/92 parametrů v mobilních kartách, 14 datovaných nabídek v 10 poradenských rozhraních, 100 markerů, 2 nové blob piny, 24 materiálních SEO dat. Bez nových slotů či změn fit gate. [CI 1393/1393](https://github.com/Rastty/zaprazi-2/actions/runs/46276381816), [predeploy Chrome PASS](https://github.com/Rastty/zaprazi-2/actions/runs/46276381830), [SEO PASS](https://github.com/Rastty/zaprazi-2/actions/runs/46276381845), všech 7 workflows PASS na `b34b492`. Merge `f5d9fae` 29. 11., dev fast-forward ověřen. [Live monitor](https://github.com/Rastty/zaprazi-2/actions/runs/46285028083) potvrdil 0.8.259, 25 affiliate pozic a readiness 2/2. [Chrome](https://github.com/Rastty/zaprazi-2/actions/runs/46285064137) 8/9 jobs, průchod tří přesných Mobility fit gates; stop při lookupu merchant note specialisty (nový datovaný odstavec před skutečnou poznámkou). [#984](https://github.com/Rastty/zaprazi-2/pull/984) opravuje pouze read-only QA, nikoli runtime; [Nová plná akceptace Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46286851772) na `b45d9e0` PASS, včetně obou specialistů a nulových merchant/non-GET requestů; #984 a #985 MERGED.
+- 0.8.259 [#981](https://github.com/Rastty/zaprazi-2/pull/981): 9 průvodců, 92 parametrů, 14 nabídek; [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46286851772).
 
 ## OVĚŘENO
 - **GSC final 28d 28. 10.–24. 11.: 22 kliků / 1 896 impresí** ([Core snapshot](https://github.com/Rastty/prometheus-growth-os/actions/runs/45954642166), 29/53 URL, 0 nových bezpečných query skupin). Starší překrývající se okno 16/1 529, ne kauzální uplift. Index Inspection 12/15; homepage crawled-not-indexed (crawl 20. 11.), bytové chodítko a sprchovací židle discovered-not-indexed, 3/3 sitemap reported; obě URL již mají 9 dalších interních zdrojů a self-canonical. Dopravní návod 149/4, ePoukaz 58/1, schody 55/1.
@@ -24,10 +24,10 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 - **Git merge / synchronizace není WordPress deploy**; pouze ověřený majitelův Deployer for Git. WPVibe nepoužívat.
 - Nedoložené hromadné 301/noindex/mazání 4 359 historických URL HOLD [#461](https://github.com/Rastty/zaprazi-2/issues/461).
 
-- **0.8.260 MERGED [#988](https://github.com/Rastty/zaprazi-2/pull/988):** 11 místo 8 příkladů sazeb, 3 nové datované karty NOANO, 3 kontextové odkazy, aktualizovaný SEO popis. Osm původních kalkulačních sazeb, fit-gates a affiliate pozice beze změny. [CI](https://github.com/Rastty/zaprazi-2/actions/runs/46293110333) a [predeploy Chrome/SEO](https://github.com/Rastty/zaprazi-2/actions/runs/46293110325) PASS; main CI [PASS](https://github.com/Rastty/zaprazi-2/actions/runs/46294460313). Merge `392f594` 29. 11., dev fast-forward ověřen; duplicitní #987 uzavřen. Veřejná stránka při kontrole stále obsahovala původních osm sazeb; produkční akceptace PENDING.
+- Poslední přijaté produkční vydání **0.8.260** — [#988](https://github.com/Rastty/zaprazi-2/pull/988): 11 místo 8 příkladů sazeb, 3 NOANO karty, 3 kontextové odkazy, SEO popis. [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46392681255), [nezávislá akceptace](https://github.com/Rastty/zaprazi-2/actions/runs/46438522123), [25/25 shoda destinací](https://github.com/Rastty/zaprazi-2/actions/runs/46427263525), 30. 11. přesný release/integrity ok. CJ property, atribuce, konverze a provize UNKNOWN.
 
 ## DALŠÍ PRIORITA
-1. Owner WordPress Pull + Deploy 0.8.260 z dev, poté automatický exact release monitor a plná Chrome akceptace. Další překrývající se runtime release HOLD. GSC mergedDate 29. 11. pro 9 skutečně změněných průvodců; není to datum nasazení ani důkaz indexace. Nový deploy transport [#948](https://github.com/Rastty/zaprazi-2/issues/948) neautorizován; prosincová úhrada nesmí začít před 1. 12.
+1. Integrovat [#991](https://github.com/Rastty/zaprazi-2/pull/991): servis, prostor, nácvik a změna potřeby u nevyužívaného chodítka; přesná akceptace 0.8.260 umožňuje další release. #948 stále neautorizován; prosincová úhrada nesmí začít před 1. 12.
 2. Aktivovat/ověřit CJ property/PID a eHUB doménu, získat autorizovanou provizní evidenci; readiness není provize.
 3. Paralelní kandidát [NOANO #946](https://github.com/Rastty/zaprazi-2/issues/946): veřejná odměňovaná spolupráce pro poskytovatele sociálních služeb; způsobilost Zápraží a podmínky UNKNOWN. Poptávka připravena, neodeslána. Pilot jen stávající `/pujceni-choditka/` po schválení a release acceptance, bez zdravotních dat a bez nových slotů. Přednost CJ/eHUB.
 4. Po obnovení analytiky měřit kvalifikované organické vstupy → consented guide_advisor_click → builder_start → merchant klik → skutečné schválené provize.

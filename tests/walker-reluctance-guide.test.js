@@ -15,7 +15,7 @@ test("walker reluctance guide is empathetic, structured, evidence-led and non-co
   assert.equal((page.match(/<h1\b/g) || []).length, 1);
   assert.equal((section("proc-senior-odmita").match(/class="zp-decision-card"/g) || []).length, 4);
   assert.equal((section("sedm-kroku-bez-natlaku").match(/<li>/g) || []).length, 7);
-  assert.equal((section("faq-odmitani-choditka").match(/<details>/g) || []).length, 6);
+  assert.equal((section("faq-odmitani-choditka").match(/<details>/g) || []).length, 7);
   for (const s of ["bez nátlaku", "důstojnost", "fyzioterapeutem", "ergoterapeutem", "volejte 155",
     "špatně nastavená", "Nepředpokládejte", "bezpečně ovládat brzdy", "Externí"]) {
       if (s === "Externí") continue;
@@ -55,4 +55,14 @@ test("page SEO is registered in WordPress safely with correct release marker and
   assert.ok(required.includes('"/senior-odmita-choditko/"'));
   const version = read("style.css").match(/^Version:\s*(\d+\.\d+\.\d+)/m)?.[1];
   assert.ok(page.includes("ZP_RELEASE_" + version.replaceAll(".","_")));
+});
+
+test("unused walker path is bounded, actionable and linked from the three mobility guides",()=>{
+ const content=section("choditko-uz-mame");
+ assert.equal((content.match(/class="zp-decision-card"/g)||[]).length,4);
+ assert.match(content,/Rozbitou nebo nestabilní pomůcku nepoužívejte/);
+ assert.match(content,/neprovádějte improvizované opravy/);
+ for(const path of ["/pujceni-choditka/","/choditko-na-pojistovnu/","/co-zmerit-pred-vyberem-choditka/"])assert.ok(content.includes(path));
+ assert.doesNotMatch(content,/<form|data-zp-affiliate-target|data-zp-merchant-link/);
+ for(const path of ["page-choditka-pro-seniory.php","page-choditko-do-bytu-pro-seniory.php","page-rollator-pro-seniory.php"])assert.ok(read(path).includes("/senior-odmita-choditko/#choditko-uz-mame"));
 });

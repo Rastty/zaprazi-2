@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_260 */
+/* ZP_RELEASE_0_8_261 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -102,6 +102,7 @@ add_filter( 'wpseo_sitemap_index_links', 'zaprazi_2_https_sitemap_index_links', 
  */
 function zaprazi_2_material_sitemap_page_dates() {
   return array(
+    'senior-odmita-choditko' => '2026-11-30T00:00:00+00:00',
     'najezdova-rampa-na-jeden-schod' => '2026-11-29T00:00:00+00:00',
     'prahy-pro-choditko-a-vozik' => '2026-11-29T00:00:00+00:00',
     'schody-pro-seniora-doma' => '2026-11-29T00:00:00+00:00',

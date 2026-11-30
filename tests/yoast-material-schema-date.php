@@ -46,8 +46,8 @@ function zp_schema( $slug, $modified ) {
   );
 }
 $dates = zaprazi_2_material_sitemap_page_dates();
-zp_assert( 24 === count( $dates ), 'The schema source must be exactly the canonical twenty-four-page date map' );
-foreach ( array( 'najezdova-rampa-na-jeden-schod', 'prahy-pro-choditko-a-vozik', 'schody-pro-seniora-doma', 'choditko-do-bytu-pro-seniory', 'toaletni-zidle-pro-seniory', 'sprchovaci-zidle-pro-seniory', 'nastavec-na-wc-pro-seniory', 'prevoz-seniora-k-lekari', 'oblekani-ponozek-a-kalhot-bez-ohybani', 'vstavani-z-kresla-pro-seniora', 'pujceni-choditka', 'madlo-k-wc-pro-seniory', 'sedatko-do-vany-pro-seniory', 'choditko-na-pojistovnu', 'co-zmerit-pred-vyberem-choditka', 'choditka-pro-seniory', 'rollator-pro-seniory', 'senior-nemuze-vstat-z-postele', 'otazky-pred-propustenim-z-nemocnice', 'senior-malo-pije' ) as $slug ) {
+zp_assert( 25 === count( $dates ), 'The schema source must be exactly the canonical twenty-five-page date map' );
+foreach ( array( 'senior-odmita-choditko', 'najezdova-rampa-na-jeden-schod', 'prahy-pro-choditko-a-vozik', 'schody-pro-seniora-doma', 'choditko-do-bytu-pro-seniory', 'toaletni-zidle-pro-seniory', 'sprchovaci-zidle-pro-seniory', 'nastavec-na-wc-pro-seniory', 'prevoz-seniora-k-lekari', 'oblekani-ponozek-a-kalhot-bez-ohybani', 'vstavani-z-kresla-pro-seniora', 'pujceni-choditka', 'madlo-k-wc-pro-seniory', 'sedatko-do-vany-pro-seniory', 'choditko-na-pojistovnu', 'co-zmerit-pred-vyberem-choditka', 'choditka-pro-seniory', 'rollator-pro-seniory', 'senior-nemuze-vstat-z-postele', 'otazky-pred-propustenim-z-nemocnice', 'senior-malo-pije' ) as $slug ) {
   zp_set_page( $slug );
   $input = zp_schema( $slug, '2026-10-06T20:35:01+00:00' );
   $output = zaprazi_2_yoast_material_webpage_date( $input );
@@ -82,4 +82,4 @@ $GLOBALS['zp_test_is_page'] = true;
 $latePublished = zp_schema( 'rollator-pro-seniory', '2026-10-06T20:35:01+00:00' );
 $latePublished['datePublished'] = '2026-12-01T00:00:00+00:00';
 zp_assert( $latePublished === zaprazi_2_yoast_material_webpage_date( $latePublished ), 'Schema predates publication' );
-echo "PASS Yoast material dateModified 24 source slugs, positive/negative scope and chronology\n";
+echo "PASS Yoast material dateModified 25 source slugs, positive/negative scope and chronology\n";

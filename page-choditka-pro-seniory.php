@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_260 */
+/* ZP_RELEASE_0_8_261 */
 /*
 Template Name: Zápraží — Chodítka pro seniory
 */
@@ -19,7 +19,7 @@ get_header();
         <a class="zp-text-link" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">Venku: poradce pro rollátor a brzdy</a>
         <a class="zp-text-link" href="#vyber-typu">Porovnat typy chodítek</a>
       </div>
-      <p class="zp-muted-copy zp-walker-hub-related">Člověk nechce chodítko používat? Nejdřív se pokuste pochopit proč. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#proc-senior-odmita' ) ); ?>">Citlivý postup pro rodinu bez nátlaku</a>.</p>
+      <p class="zp-muted-copy zp-walker-hub-related">Člověk nechce chodítko používat? Nejdřív se pokuste pochopit proč. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#proc-senior-odmita' ) ); ?>">Citlivý postup pro rodinu bez nátlaku</a>. Pokud už pomůcku máte, <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">ověřte servis, rozměry a možnost výměny</a>.</p>
       <p class="zp-muted-copy">Nejste si jistí rozdílem mezi <a class="zp-text-link" href="#hul-nebo-choditko">holí, berlí a chodítkem</a>? Před výběrem si připravte <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Sedm měření a tiskový seznam před výběrem</a> a prověřte, zda pomůcku <a class="zp-text-link" href="#jak-ziskat-choditko">koupit, půjčit, nebo řešit pojišťovnu</a>.</p>
       </div>
       <figure class="zp-hero-art">

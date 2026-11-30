@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_260 */
+/* ZP_RELEASE_0_8_261 */
 /*
 Template Name: Zápraží — Senior odmítá chodítko
 */
@@ -15,8 +15,9 @@ get_header();
         <div class="zp-hero-actions">
           <a class="zp-btn" href="#proc-senior-odmita">Zjistit, co mu vadí</a>
           <a class="zp-text-link" href="#sedm-kroku-bez-natlaku">7 kroků pro rodinu</a>
+          <a class="zp-text-link" href="#choditko-uz-mame">Chodítko už máme</a>
         </div>
-        <p class="zp-muted-copy">Praktický návod · 27. 10. 2026 · bez dotazníku a sběru zdravotních údajů · nenahrazuje posouzení fyzioterapeutem.</p>
+        <p class="zp-muted-copy">Praktický návod · 30. 11. 2026 · bez dotazníku a sběru zdravotních údajů · nenahrazuje posouzení fyzioterapeutem.</p>
       </div>
       <figure class="zp-hero-art">
         <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/illustrations/doma-v-bezpeci.svg' ); ?>" width="720" height="510" alt="Klidný domácí prostor, kde senior tráví čas s blízkým člověkem." decoding="async" loading="eager">
@@ -96,6 +97,47 @@ get_header();
     </div>
   </section>
 
+  <section id="choditko-uz-mame" class="zp-section" aria-labelledby="choditko-uz-mame-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Pomůcka už stojí doma</p>
+      <h2 id="choditko-uz-mame-title" class="zp-section-title">Koupili jste chodítko, ale senior ho nepoužívá? Co řešit místo dalšího nákupu.</h2>
+      <p>Než začnete hledat druhé chodítko, zjistěte, zda je problém v technickém stavu, prostoru, nastavení nebo v tom, že se potřeby člověka změnily. <strong>Rozbitou nebo nestabilní pomůcku nepoužívejte; samotná oprava nepotvrzuje, že je pro člověka vhodná.</strong></p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <p class="zp-kicker">01 · Technický problém</p>
+          <h3>Chodítko se viklá nebo brzdy nedrží</h3>
+          <p>Bez zatížení člověkem prohlédněte viditelné poškození rámu, koncovek, kol a uvolněných součástí. Pokud máte pochybnosti o funkci brzd nebo zámku skládání, nepokračujte v používání. Vyžádejte si kontrolu u prodejce nebo servisu pro daný model; neprovádějte improvizované opravy.</p>
+          <p><strong>Připravte:</strong> označení modelu, fotografii závady bez osoby a návod výrobce.</p>
+        </article>
+        <article class="zp-decision-card">
+          <p class="zp-kicker">02 · Prostor</p>
+          <h3>Pomůcka překáží u dveří nebo při otočení</h3>
+          <p>Nezkoušejte protlačovat člověka s pomůckou úzkým průchodem. Změřte čistý průchod, celkovou šířku chodítka a volné místo na otočení; ověřte také prahy a cestu mezi nábytkem. Změna dispozice může pomoci, ale neřeší nevhodný typ opory.</p>
+          <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Sedm kontrol před výběrem</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <p class="zp-kicker">03 · Nastavení a nácvik</p>
+          <h3>Člověk se s chodítkem předklání nebo bojí brzdit</h3>
+          <p>Domluvte kontrolu fyzioterapeutem nebo ergoterapeutem. Přineste chodítko i jeho návod a popište, ve kterém místě nebo při jaké činnosti vzniká problém. Nezvyšujte obtížnost chůze a neupravujte způsob opory pokusem a omylem. Pokud chůze není bezpečná, nejdřív zajistěte odbornou pomoc.</p>
+          <p><strong>Výsledek:</strong> ověřené nastavení, nácvik, nebo doporučení jiné opory.</p>
+        </article>
+        <article class="zp-decision-card">
+          <p class="zp-kicker">04 · Jiné potřeby</p>
+          <h3>Chodítko bylo vybrané dříve a situace se změnila</h3>
+          <p>Po novém pádu, hospitalizaci nebo výrazné změně chůze neberte původní doporučení jako automaticky platné. Nechte znovu posoudit bezpečný způsob pohybu. Teprve poté porovnejte opravu, výměnu, vhodnou zápůjčku nebo další postup.</p>
+          <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/navrat-z-nemocnice/' ) ); ?>">Příprava návratu z nemocnice</a></p>
+        </article>
+      </div>
+      <h3>Než chodítko vrátíte, vyměníte nebo pořídíte jiné</h3>
+      <p>Zjistěte, komu pomůcka patří a jak byla pořízena. U vlastní koupě se zeptejte prodejce na servis, výměnu a podmínky vrácení. U zápůjčky řešte závadu a vrácení s půjčovnou; u pomůcky vydané na poukaz ověřte podmínky u výdejny nebo pojišťovny. Neměňte ani neprodávejte pomůcku, dokud není jasné, že k tomu máte oprávnění.</p>
+      <p class="zp-section-note">Při odborně potvrzené změně typu nejprve porovnejte náklady i možnost zapůjčení. Není nutné kupovat druhou pomůcku jen proto, aby rodina mohla vyzkoušet jinou variantu.</p>
+      <div class="zp-hero-actions">
+        <a class="zp-btn" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Porovnat půjčení a koupi</a>
+        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Ověřit pořízení na ePoukaz</a>
+      </div>
+    </div>
+  </section>
+
   <section id="kdy-ma-choditko-smysl" class="zp-section">
     <div class="zp-wrap">
       <p class="zp-kicker">Až po zhodnocení chůze</p>
@@ -125,6 +167,7 @@ get_header();
     <div class="zp-wrap zp-faq">
       <p class="zp-kicker">Časté otázky rodin</p>
       <h2 class="zp-section-title">Co když chodítko odmítá i po rozhovoru?</h2>
+      <details><summary>Máme koupit nové chodítko, když staré nevyhovuje?</summary><p>Nejdřív rozlište závadu, nevhodné rozměry, nastavení nebo změnu potřeb. Servis řeší technický stav; bezpečnost chůze a vhodnost typu ověří odborník. Až poté porovnejte opravu, výměnu, půjčení a případnou úhradu.</p></details>
       <details><summary>Má smysl chodítko koupit jako překvapení?</summary><p>Obvykle ne. Člověk může pomůcku odmítnout nebo ji používat nesprávně. Vhodný typ, nastavení a nácvik je lepší řešit společně a s odborníkem.</p></details>
       <details><summary>Jak přesvědčit seniora, který se za chodítko stydí?</summary><p>Neslibujte zázračnou změnu. Ptejte se, co je pro něj důležité a jaký pohyb chce zachovat; respektujte jeho volbu. Pokud chce, může si pomůcku s odborníkem vyzkoušet bez závazku nákupu.</p></details>
       <details><summary>Je hůl lepší, když chodítko nechce?</summary><p>Ne automaticky. Hůl obvykle poskytuje jinou úroveň opory. O vhodnosti pro konkrétní chůzi rozhoduje posouzení, nikoli preference rodiny nebo samotný vzhled.</p></details>
@@ -143,9 +186,11 @@ get_header();
         <li><a class="zp-text-link" href="https://pubmed.ncbi.nlm.nih.gov/17646215/" target="_blank" rel="noopener noreferrer">Qualitative study: rozhodování seniorů o používání opěrných pomůcek (2007)</a></li>
         <li><a class="zp-text-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2768139/" target="_blank" rel="noopener noreferrer">Perspectives on Use of Mobility Aids: důstojnost a překážky používání (2009)</a></li>
         <li><a class="zp-text-link" href="https://www.nhsinform.scot/healthy-living/preventing-falls/keeping-well/moving-around-safely-to-help-prevent-falls/" target="_blank" rel="noopener noreferrer">NHS inform: výběr, nastavení a údržba bezpečných opor při chůzi</a></li>
+        <li><a class="zp-text-link" href="https://www.southtees.nhs.uk/resources/how-to-use-a-walking-frame-or-wheeled-walking-frame/" target="_blank" rel="noopener noreferrer">South Tees Hospitals NHS: kontrola rámu, koncovek a uvolněných součástí</a></li>
+        <li><a class="zp-text-link" href="https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/" target="_blank" rel="noopener noreferrer">NICE NG249: individuální posouzení rizika pádu a potřeby člověka (2025)</a></li>
         <li><a class="zp-text-link" href="https://www.healthnz.govt.nz/health-topics/tests-and-treatments/home-equipment/walking-frames" target="_blank" rel="noopener noreferrer">Health New Zealand: rozdíly typů chodítek a bezpečnost brzd</a></li>
       </ul>
-      <p class="zp-muted-copy">Redakční metodika Zápraží, nikoli doložená externí odborná revize. Článek neposkytuje diagnózu, individuální výběr pomůcky ani garanci zabránění pádu. Aktualizováno 27. 10. 2026.</p>
+      <p class="zp-muted-copy">Redakční metodika Zápraží, nikoli doložená externí odborná revize. Článek neposkytuje diagnózu, individuální výběr pomůcky ani garanci zabránění pádu. Aktualizováno 30. 11. 2026.</p>
       <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/jak-vznika-doporuceni/' ) ); ?>">Jak Zápraží ověřuje doporučení</a></p>
     </div>
   </section>

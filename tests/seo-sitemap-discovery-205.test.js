@@ -75,7 +75,7 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
   assert.equal(x.r8.mod,"2026-11-17T00:00:00+00:00");
   assert.equal(x.r9.mod,"2026-11-27T00:00:00+00:00");
   assert.deepEqual(Object.keys(x.dates).sort(),[
-    "pujceni-choditka","madlo-k-wc-pro-seniory","sedatko-do-vany-pro-seniory","choditko-na-pojistovnu","koupelna-a-wc",
+    "senior-odmita-choditko","pujceni-choditka","madlo-k-wc-pro-seniory","sedatko-do-vany-pro-seniory","choditko-na-pojistovnu","koupelna-a-wc",
     "kompenzacni-pomucky-pro-seniory","co-zmerit-pred-vyberem-choditka",
     "choditka-pro-seniory","rollator-pro-seniory","senior-nemuze-vstat-z-postele",
     "jak-vybrat-pecovatelskou-sluzbu","navrat-z-nemocnice",

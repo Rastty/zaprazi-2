@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_260 */
+/* ZP_RELEASE_0_8_261 */
 /*
 Template Name: Zápraží — Chodítko do bytu pro seniory
 */
@@ -199,6 +199,7 @@ get_header();
       <p>Při dočasné potřebě ověřte, zda půjčovna nabízí správnou konstrukci a potřebné rozměry. Pro dlouhodobé používání porovnejte cenu nákupu s podmínkami a možnostmi úhrady. Nejdřív ale dokončete kontrolu typu a bezpečného používání v poradci; půjčení nevhodného modelu problém nevyřeší.</p>
       <nav aria-label="Možnosti získání chodítko do bytu" class="zp-hero-actions">
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Kdy dává smysl půjčení a co stojí</a>
+        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Co řešit, když už doma chodítko máte a nevyhovuje</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Jak ověřit možnost úhrady od pojišťovny</a>
       </nav>
       <p class="zp-disclaimer">Informace o půjčení a úhradě nenahrazují ověření bezpečného typu, rozměrů a způsobu používání. Samotný odkaz není doporučením konkrétního výrobku ani potvrzením nároku na úhradu.</p>

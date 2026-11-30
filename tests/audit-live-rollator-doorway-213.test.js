@@ -57,7 +57,7 @@ test("0.8.213 Chrome acceptance is exact-release, production-only and read-only"
   // subsequent editorial revisions, including #981, warrant the 29 Nov date.
   assert.ok(sitemap.includes("'rollator-pro-seniory' => '2026-11-29T00:00:00+00:00'"));
   assert.ok(sitemap.includes("'choditko-na-pojistovnu' => '2026-11-27T00:00:00+00:00'"));
-  assert.ok(sitemap.includes("'choditka-pro-seniory' => '2026-11-17T00:00:00+00:00'"));
+  assert.ok(sitemap.includes("'choditka-pro-seniory' => '2026-11-30T00:00:00+00:00'"));
   const syntax=spawnSync(process.execPath,["--check","scripts/audit-live-rollator-doorway-213.mjs"],
     {encoding:"utf8"});
   assert.equal(syntax.status,0,syntax.stderr||"Invalid postdeploy rollator Chrome script");

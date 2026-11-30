@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_261 */
+/* ZP_RELEASE_0_8_262 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -120,7 +120,7 @@ function zaprazi_2_material_sitemap_page_dates() {
     'koupelna-a-wc' => '2026-11-09T00:00:00+00:00',
     'kompenzacni-pomucky-pro-seniory' => '2026-11-09T00:00:00+00:00',
     'co-zmerit-pred-vyberem-choditka' => '2026-11-16T00:00:00+00:00',
-    'choditka-pro-seniory' => '2026-11-17T00:00:00+00:00',
+    'choditka-pro-seniory' => '2026-11-30T00:00:00+00:00',
     'rollator-pro-seniory' => '2026-11-29T00:00:00+00:00',
     'senior-nemuze-vstat-z-postele' => '2026-11-29T00:00:00+00:00',
     'jak-vybrat-pecovatelskou-sluzbu' => '2026-11-10T00:00:00+00:00',

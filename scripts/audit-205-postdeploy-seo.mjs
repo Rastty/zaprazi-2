@@ -40,9 +40,11 @@ export function materialLastmodDates(source) {
 export const SOURCE_DATES=materialLastmodDates(
   readFileSync(new URL("../src/seo/https-sitemaps.php",import.meta.url),"utf8")
 );
+// Exact accepted 0.8.261 dates before the service/repair editorial revision.
+export const PREDEPLOY_261_MATERIAL_DATES=Object.freeze({...SOURCE_DATES,"/choditka-pro-seniory/":"2026-11-17"});
 // Exact 0.8.260 predecessor, before the unused-walker material revision.
 export const PREDEPLOY_260_MATERIAL_DATES=Object.freeze(Object.fromEntries(
-  Object.entries(SOURCE_DATES).filter(([path])=>path!=="/senior-odmita-choditko/")
+  Object.entries(PREDEPLOY_261_MATERIAL_DATES).filter(([path])=>path!=="/senior-odmita-choditko/")
 ));
 // Exact observed 0.8.258 material baseline; seven new URLs and two revised dates belong only to 0.8.259.
 export const PREDEPLOY_258_MATERIAL_DATES=Object.freeze(Object.fromEntries(
@@ -262,6 +264,8 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
     return {dates:PREDEPLOY_258_MATERIAL_DATES,mode:"predeploy_verified_258_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.261"&&liveRelease==="0.8.260")
     return {dates:PREDEPLOY_260_MATERIAL_DATES,mode:"predeploy_verified_260_dates_only"};
+  if(event==="pull_request"&&sourceRelease==="0.8.262"&&liveRelease==="0.8.261")
+    return {dates:PREDEPLOY_261_MATERIAL_DATES,mode:"predeploy_verified_261_dates_only"};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

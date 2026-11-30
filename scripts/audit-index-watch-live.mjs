@@ -152,6 +152,9 @@ export function selectIndexWatchScope(event,sourceRelease,readiness){
   // 0.8.261 retains canonical and robots rules for the watched pages.
   if(event==="pull_request"&&sourceRelease==="0.8.261"&&readiness.release==="0.8.260")
     return {release:"0.8.260",mode:"predeploy_verified_260_only"};
+  // Exact accepted predecessor; service links do not change canonical/robots policy.
+  if(event==="pull_request"&&sourceRelease==="0.8.262"&&readiness.release==="0.8.261")
+    return {release:"0.8.261",mode:"predeploy_verified_261_only"};
   throw Error("INDEX_LIVE_RELEASE_INTEGRITY_MISMATCH");
 }
 async function fetchReadiness(fetcher){

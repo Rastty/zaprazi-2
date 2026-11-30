@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_261 */
+/* ZP_RELEASE_0_8_262 */
 /*
 Template Name: Zápraží — Nástavec na WC pro seniory
 */

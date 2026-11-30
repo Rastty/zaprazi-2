@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_260 */
+/* ZP_RELEASE_0_8_261 */
 /*
 Template Name: Zápraží — Sedátko do vany pro seniory
 */

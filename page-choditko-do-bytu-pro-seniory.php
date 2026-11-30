@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_260 */
+/* ZP_RELEASE_0_8_261 */
 /*
 Template Name: Zápraží — Chodítko do bytu pro seniory
 */
@@ -208,6 +208,7 @@ get_header();
   <section class="zp-section">
     <div class="zp-wrap zp-faq">
       <h2 class="zp-section-title">Časté otázky</h2>
+      <p>Máte už pomůcku doma, ale nevyhovuje? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Jak řešit servis, nastavení nebo výměnu chodítka</a>.</p>
       <details><summary>Jaké chodítko je vhodnější do bytu?</summary><p>Záleží hlavně na tom, zda člověk potřebuje stabilní oporu a zvládne chodítko při kroku lehce nadzvednout. Pokud ne, může být praktičtější dvoukolové provedení.</p></details>
       <details><summary>Kolik místa chodítko potřebuje?</summary><p>WA17 má celkovou šířku 59 cm a WA21 60 cm, ale samotná stejná šířka dveří nestačí k potvrzení průchodu. Měřte volnou šířku při otevřených dveřích, prostor pro ruce, otočení i překážky. <a class="zp-text-link" href="#zp-pruchod-choditko-byt">Jak bezpečně zkontrolovat úzký průchod</a>.</p></details>
       <details><summary>Je lehčí chodítko automaticky lepší?</summary><p>Ne. Nižší hmotnost usnadňuje manipulaci, ale typ chodítka musí odpovídat způsobu chůze a potřebné opoře.</p></details>

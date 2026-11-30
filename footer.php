@@ -1,4 +1,4 @@
-<?php /* ZP_RELEASE_0_8_260 */ ?>
+<?php /* ZP_RELEASE_0_8_261 */ ?>
 <?php
 $zaprazi_editorial_advisor_pages = array(
   'koupelna-a-wc',

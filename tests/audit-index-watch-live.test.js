@@ -219,3 +219,10 @@ test("winter candidate permits only the independently accepted 0.8.250 predecess
  assert.deepEqual(selectIndexWatchScope("push","0.8.251",{...live,release:"0.8.251"}),{release:"0.8.251",mode:"exact_live_source"});
  for(const [event,row] of [["push",live],["schedule",live],["pull_request",{...live,release:"0.8.249"}],["pull_request",{...live,integrity:"partial"}]])assert.throws(()=>selectIndexWatchScope(event,"0.8.251",row),/INDEX_LIVE_/);
 });
+
+test("0.8.261 PR audits only independently accepted 0.8.260, never approves an undeployed source",()=>{
+ const live={release:"0.8.260",integrity:"ok",configured_total:25,slot_total:25};
+ assert.deepEqual(selectIndexWatchScope("pull_request","0.8.261",live),{release:"0.8.260",mode:"predeploy_verified_260_only"});
+ assert.deepEqual(selectIndexWatchScope("push","0.8.261",{...live,release:"0.8.261"}),{release:"0.8.261",mode:"exact_live_source"});
+ for(const [event,readiness] of [["push",live],["schedule",live],["pull_request",{...live,release:"0.8.259"}],["pull_request",{...live,integrity:"partial"}],["pull_request",{...live,slot_total:24}]])assert.throws(()=>selectIndexWatchScope(event,"0.8.261",readiness),/INDEX_LIVE_/);
+});

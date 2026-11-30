@@ -176,7 +176,7 @@ test("all 25 source material lastmods are captured; no hardcoded ten-page blind 
   assert.equal(SOURCE_DATES["/senior-malo-pije/"],"2026-11-18");
   assert.equal(SOURCE_DATES["/choditko-na-pojistovnu/"],"2026-11-27");
   assert.equal(SOURCE_DATES["/rollator-pro-seniory/"],"2026-11-29");
-  assert.equal(SOURCE_DATES["/choditka-pro-seniory/"],"2026-11-17");
+  assert.equal(SOURCE_DATES["/choditka-pro-seniory/"],"2026-11-30");
   assert.equal(SOURCE_DATES["/jak-vybrat-pecovatelskou-sluzbu/"],"2026-11-10");
   assert.equal(SOURCE_DATES["/navrat-z-nemocnice/"],"2026-11-10");
   assert.equal(SOURCE_DATES["/otazky-pred-propustenim-z-nemocnice/"],"2026-11-10");
@@ -241,4 +241,12 @@ test("0.8.261 predeploy excludes only the new material revision until exact depl
  assert.equal(pre.dates["/senior-odmita-choditko/"],undefined);
  assert.equal(SOURCE_DATES["/senior-odmita-choditko/"],"2026-11-30");
  assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.261",liveRelease:"0.8.260",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
+});
+
+test("0.8.262 PR audits exactly accepted 0.8.261 material dates",()=>{
+ const pre=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.262",liveRelease:"0.8.261",integrity:"ok"});
+ assert.equal(Object.keys(pre.dates).length,25);
+ assert.equal(pre.dates["/choditka-pro-seniory/"],"2026-11-17");
+ assert.equal(SOURCE_DATES["/choditka-pro-seniory/"],"2026-11-30");
+ assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.262",liveRelease:"0.8.261",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
 });

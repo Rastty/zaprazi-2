@@ -12,7 +12,7 @@ test("0.8.213 dates match three actual material mobility edits, not arbitrary pa
   // in #878; walker hub and insurance gained revisions in #814/#810.
   const expected={
     "rollator-pro-seniory":"2026-11-29",
-    "choditka-pro-seniory":"2026-11-17",
+    "choditka-pro-seniory":"2026-11-30",
     "choditko-na-pojistovnu":"2026-11-27"
   };
   for(const slug of pages)

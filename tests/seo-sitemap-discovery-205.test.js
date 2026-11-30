@@ -72,7 +72,7 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
   assert.equal(x.r5.mod,"2026-10-01");
   assert.equal(x.r6.mod,"2026-10-02T10:00:00+00:00");
   assert.equal(x.r7.mod,"2026-11-16T00:00:00+00:00");
-  assert.equal(x.r8.mod,"2026-11-17T00:00:00+00:00");
+  assert.equal(x.r8.mod,"2026-11-30T00:00:00+00:00");
   assert.equal(x.r9.mod,"2026-11-27T00:00:00+00:00");
   assert.deepEqual(Object.keys(x.dates).sort(),[
     "senior-odmita-choditko","pujceni-choditka","madlo-k-wc-pro-seniory","sedatko-do-vany-pro-seniory","choditko-na-pojistovnu","koupelna-a-wc",

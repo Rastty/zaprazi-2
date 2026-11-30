@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_261
+// ZP_RELEASE_0_8_262
 const PROPULSION = new Set([
   "companion",
   "self_manual",

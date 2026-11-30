@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.261' );
+  define( 'ZAPRAZI_RELEASE', '0.8.262' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => '75e1eec6d938ad19e0d24a88053e81ea977d5a03',
-    'src/mobility/offer-fit-gate.js' => '4dfa90118c0c3dcde10e23a837e8f7e099dd2444',
+    'src/mobility/engine.js' => '1a42a98d04b7d9818a83a5f8092e820563095fdf',
+    'src/mobility/offer-fit-gate.js' => '71610d5592ad3f2eef0c00d15fe6bcfb488b115d',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );

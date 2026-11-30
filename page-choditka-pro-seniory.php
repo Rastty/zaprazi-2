@@ -291,6 +291,15 @@ get_header();
           </article>
         </div>
         <p><strong>Pět otázek pro servis:</strong> přijímáte přesný model podle štítku? Kolik stojí diagnostika a doprava? Je náhradní díl určený pro tuto variantu? Kdy bude možné pomůcku převzít a jak doložíte kontrolu? Je možné na dobu opravy získat vhodnou zápůjčku?</p>
+        <details class="zp-faq">
+          <summary>Vzor poptávky do servisu – co napsat nebo říct po telefonu</summary>
+          <div class="zp-system-empty">
+            <p>Dobrý den, potřebuji odbornou kontrolu chodítka / rollátoru. Označení výrobce a modelu: ______. Závada nebo důvod kontroly: ______. Máte pro tento přesný model servis a odpovídající díly?</p>
+            <p>Prosím o předběžnou cenu kontroly, práce, dílů a dopravy včetně DPH, podmínky schválení případné dražší opravy, předpokládaný termín a informaci, zda je možné na dobu opravy získat vhodnou zápůjčku. Pokud oprava nebude možná, prosím o informaci o ceně samotné kontroly a vrácení pomůcky.</p>
+            <p class="zp-muted-copy">Text si můžete opsat do vlastní zprávy. Neposílejte diagnózu ani zdravotní dokumentaci; pro předběžnou technickou poptávku zpravidla stačí model a popis závady. Zápraží tuto zprávu neodesílá ani neukládá.</p>
+          </div>
+        </details>
+        <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#porovnani-koupe-a-pujceni' ) ); ?>">Porovnat náklady na dočasnou zápůjčku a náhradu</a></p>
         <p class="zp-muted-copy">Veřejné servisní informace ověřeny 30. 11. 2026. Nejde o partnerské odkazy ani o potvrzenou cenu, termín, úhradu opravy nebo individuální bezpečnost pomůcky. Případná zápůjčka musí odpovídat potřebám člověka. Při změně chůze nebo nejistém ovládání je nutné nové odborné posouzení.</p>
       </div>
       <h3>Jak spočítat, zda bazarové chodítko skutečně ušetří peníze?</h3>

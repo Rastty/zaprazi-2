@@ -67,6 +67,76 @@
         "verified_at": "2026-10-06"
       },
       "production_activation": "watchlist_only_pending_relevant_inventory_and_account_verification"
+    },
+    {
+      "id": "empolas-cz",
+      "name": "Empolas-zdravi.cz",
+      "checked_at": "2026-11-30",
+      "public_inventory_status": "exact_catalogue_listing_observed_variant_stock_unknown",
+      "mobility_examples": [
+        "DMA Shopper 100 (not 100 WHD)"
+      ],
+      "reimbursement_checkout_status": "unknown_do_not_infer_from_sukl_identifier",
+      "affiliate_status": "public_ehub_program_verified_account_join_status_unknown",
+      "production_activation": "watchlist_only_pending_exact_ref_ifu_variant_stock_publisher_and_fit",
+      "public_affiliate_program": {
+        "network": "eHUB",
+        "commission": "4%",
+        "cookie_days": 30,
+        "verified_at": "2026-11-30",
+        "source": "https://ehub.cz/26f38ca2-empolas-zdravi-cz",
+        "brand_ppc_allowed": false,
+        "direct_paid_traffic_allowed": false,
+        "feed_entitlement": "unknown"
+      },
+      "product_evidence": [
+        {
+          "id": "dma-shopper-100",
+          "observed_on": "2026-11-30",
+          "seller_url": "https://www.empolas-zdravi.cz/p/choditko-ctyrkolove-skladaci-shopper-100-dma",
+          "distributor_url": "https://www.dmapraha.cz/100_z36930/",
+          "catalogue_model": "100",
+          "manufacturer_reported_by_distributor": "A&J Medical Equipment",
+          "catalogue_facts_matched": {
+            "width_cm": 58,
+            "depth_cm": 62,
+            "handle_height_cm": [
+              76,
+              98
+            ],
+            "seat_height_cm": 62,
+            "seat_dimensions_cm": [
+              38,
+              16
+            ],
+            "wheel_diameter_cm": 20,
+            "weight_kg": 11.7,
+            "declared_max_load_kg": 120
+          },
+          "observed_catalogue_price_czk": {
+            "seller": 3408,
+            "distributor": 3408
+          },
+          "seller_variant_availability": "unknown_unselected_variant",
+          "distributor_stock_scope": "three_colour_variants_displayed_in_stock_not_physical_inventory",
+          "sukl_identifier": "5017954",
+          "sukl_reimbursement_verified": false,
+          "exact_delivered_ref_udi_verified": false,
+          "matching_ifu_verified": false,
+          "physical_stock_verified": false,
+          "publisher_deeplink_verified": false,
+          "commission_eligibility_verified": false,
+          "production_eligible": false,
+          "evidence_issue": "https://github.com/Rastty/zaprazi-2/issues/857#issuecomment-7288250633",
+          "next_required_evidence": [
+            "written exact delivered REF/UDI and matching IFU including brakes, seat and load",
+            "current selected variant availability",
+            "active eHUB domain and direct-pay product eligibility",
+            "exact authorized publisher destination",
+            "individual fit gate before offer activation"
+          ]
+        }
+      ]
     }
   ]
 }

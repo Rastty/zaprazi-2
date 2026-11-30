@@ -277,6 +277,7 @@ get_header();
   <section class="zp-section">
     <div class="zp-wrap zp-faq">
       <h2 class="zp-section-title">Časté otázky</h2>
+      <p>Objednaný rollátor rozměrově nebo funkčně nevyhovuje? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#vraceni-choditka' ) ); ?>">Jak řešit nevhodný nákup, vrácení a reklamaci chodítka</a>. Stejná obecná spotřebitelská pravidla platí i pro běžný nákup rollátoru přes internet; výjimky a podmínky ověřte u skutečného prodávajícího.</p>
       <p>Máte už pomůcku doma, ale nevyhovuje? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Jak řešit servis, nastavení nebo výměnu chodítka</a>.</p>
       <details><summary>Jak poznat, že je rollátor vhodnější než chodítko bez brzd?</summary><p>Rollátor je určený pro plynulejší pohyb po kolečkách a typicky pro použití venku nebo doma i venku. Podmínkou je bezpečné ovládání ručních brzd.</p></details>
       <details><summary>Musí mít rollátor sedátko?</summary><p>Nemusí, ale sedátko je praktické pro člověka, který při delší chůzi potřebuje odpočívat. Při usedání musí být brzdy podle návodu bezpečně zajištěné.</p></details>

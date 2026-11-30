@@ -148,6 +148,10 @@ export function selectIndexWatchScope(event,sourceRelease,readiness){
     return {release:"0.8.257",mode:"predeploy_verified_257_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.259"&&readiness.release==="0.8.258")
     return {release:"0.8.258",mode:"predeploy_verified_258_only"};
+  // 0.8.260 independently accepted in run 46392681255 and 46438522123.
+  // 0.8.261 retains canonical and robots rules for the watched pages.
+  if(event==="pull_request"&&sourceRelease==="0.8.261"&&readiness.release==="0.8.260")
+    return {release:"0.8.260",mode:"predeploy_verified_260_only"};
   throw Error("INDEX_LIVE_RELEASE_INTEGRITY_MISMATCH");
 }
 async function fetchReadiness(fetcher){

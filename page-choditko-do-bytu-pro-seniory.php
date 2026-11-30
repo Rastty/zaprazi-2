@@ -211,7 +211,7 @@ get_header();
         <article class="zp-decision-card">
           <h3>3. Chcete vrátit bezvadné zboží z e-shopu</h3>
           <p>Při spotřebitelském nákupu od podnikatele přes internet lze zpravidla odstoupit do 14 dnů od převzetí. Oznámení prokazatelně odešlete včas; samotné nepřevzetí balíku nestačí. Zboží poté odešlete nejpozději do 14 dnů od odstoupení.</p>
-          <p>Obvykle hradíte zpětnou dopravu. Používání nad rámec běžného seznámení s výrobkem může snížit vracenou částku. Zákonné výjimky existují mimo jiné u zboží skutečně upraveného na míru nebo u vhodně zapečetěného zboží, které po rozbalení nelze z hygienických či zdravotních důvodů vrátit. Neplatí automaticky pro všechna chodítka.</p>
+          <p>Zpětnou dopravu zpravidla hradíte vy, pokud ji nepřevzal prodávající nebo vás o této povinnosti neopomenul informovat. Při odstoupení se vrací také původní náklady na dodání do výše nejlevnější nabízené standardní dopravy. Používání nad rámec běžného seznámení s výrobkem může snížit vracenou částku. Zákonné výjimky existují mimo jiné u zboží skutečně upraveného na míru nebo u vhodně zapečetěného zboží, které po rozbalení nelze z hygienických či zdravotních důvodů vrátit. Neplatí automaticky pro všechna chodítka.</p>
         </article>
       </div>
       <div class="zp-panel">
@@ -219,6 +219,37 @@ get_header();
         <p>Pokud je nejistá pouze velikost, porovnejte náklady na případnou zpětnou přepravu s dostupným odborným vyzkoušením. Pokud je nejistý bezpečný způsob chůze, není řešením ani výhodná možnost vrácení — nejprve je potřeba odborné posouzení.</p>
         <p>Při nákupu v kamenné prodejně není obecný zákonný nárok na vrácení bezvadného zboží bez důvodu jako u běžného nákupu přes internet. Dobrovolné podmínky výměny mohou být jiné. Při nákupu od soukromé osoby, půjčení nebo výdeji na poukaz postupujte podle příslušných podmínek; běžné spotřebitelské odstoupení nelze automaticky použít.</p>
         <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Prověřit typ a potřebné kontroly</a></p>
+      </div>
+      <div class="zp-panel" id="vraceni-choditka-obchodnici" aria-labelledby="vraceni-choditka-obchodnici-nadpis">
+        <h3 id="vraceni-choditka-obchodnici-nadpis">Kde vyřídit vrácení nebo reklamaci u konkrétního prodejce?</h3>
+        <p>Vždy kontaktujte obchod, u kterého jste pomůcku skutečně koupili. Podle dokladu rozlište prodávajícího a výrobce; nemusí jít o stejnou firmu.</p>
+        <div class="zp-decision-grid">
+          <article class="zp-decision-card">
+            <h4>RehabilitačníPomůcky.cz</h4>
+            <p>Prodejce modelů BESCO WA17 a WA21 uvádí na samostatné stránce postup pro vrácení, výměnu i reklamaci přes službu Retino. Nabízí rovněž formuláře ke stažení.</p>
+            <p><a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/vraceni-zbozi-a-reklamace/" target="_blank" rel="noopener noreferrer">Postup vrácení a reklamace u RehabilitačníPomůcky.cz (nová karta)</a></p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>Lékárna.cz</h4>
+            <p>U nákupu například rollátoru MEYRA zde najdete oddělené možnosti vrácení a reklamace. Online formulář vyžaduje číslo objednávky a e-mail použitý při nákupu.</p>
+            <p><a class="zp-text-link" href="https://www.lekarna.cz/reklamace-a-vraceni/" target="_blank" rel="noopener noreferrer">Postup vrácení a reklamace u Lékárna.cz (nová karta)</a></p>
+          </article>
+        </div>
+        <p class="zp-muted-copy">Veřejné informační stránky prodejců zkontrolovány 30. 11. 2026. Nejde o affiliate odkazy, potvrzení dostupnosti konkrétní varianty ani posouzení vašeho nároku. Zápraží nevyřizuje reklamace a nepřebírá údaje o objednávce.</p>
+        <h3>Jak si připravit vrácení bez zbytečného zdržení?</h3>
+        <ol class="zp-checklist">
+          <li>Na dokladu vyhledejte prodávajícího, číslo objednávky a datum převzetí. U běžného odstoupení je prvním dnem lhůty den následující po převzetí; připadne-li konec lhůty na nepracovní den, posouvá se na nejbližší pracovní den.</li>
+          <li>Pokud jde o odstoupení, použijte formulář prodejce nebo mu včas zašlete jednoznačné oznámení. Uschovejte důkaz o odeslání.</li>
+          <li>Domluvte vhodnou zpětnou přepravu složené a chráněné pomůcky podle návodu. Neposílejte ji na adresu výrobce, pokud to prodávající neurčil.</li>
+          <li>Uchovejte podací doklad a sledujte vyřízení. Prodávající může při odstoupení s vrácením peněz počkat na zboží nebo doklad o jeho odeslání.</li>
+        </ol>
+        <details class="zp-faq">
+          <summary>Vzor krátkého oznámení o odstoupení od smlouvy</summary>
+          <div class="zp-system-empty">
+            <p>Dobrý den, odstupuji od kupní smlouvy uzavřené přes internet. Objednávka č. ______, výrobek ______, převzetí dne ______. Prosím o potvrzení přijetí oznámení a instrukce pro vrácení zboží. Datum ______, jméno a podpis ______.</p>
+            <p class="zp-muted-copy">Doplňte identifikaci smlouvy a prodávajícího. Pokud pouze reklamujete vadu, použijte reklamační postup. Tento vzor není formulář Zápraží a nic neodesílá. Nepřikládejte zdravotní dokumentaci, pokud ji pro daný postup nepotřebujete.</p>
+          </div>
+        </details>
       </div>
       <p class="zp-muted-copy">Obecná pravidla spotřebitelského nákupu v ČR, zdroj ověřen 30. 11. 2026: <a class="zp-text-link" href="https://coi.gov.cz/faq/7-odstoupeni-od-smlouvy-do-14-dnu-u-zbozi/" target="_blank" rel="noopener noreferrer">ČOI – lhůty, výjimky, způsob odstoupení a vrácení zboží (nová karta)</a>. Nejde o potvrzení konkrétního nároku, pravidel určitého obchodu nebo bezpečnosti konkrétního modelu.</p>
     </div>

@@ -1,6 +1,6 @@
 # Zápraží 2.0 — PROJECT_STATE
 
-**30. 11. 2026: 0.8.260 LIVE, plně akceptováno (Chrome 9/9); main=dev `173597e`.**
+**30. 11. 2026: 0.8.260 poslední plně akceptované LIVE (Chrome 9/9); 0.8.261 MERGED, main=dev `d41ce7f`, produkční akceptace PENDING.**
 
 ## CÍL
 Bezpečně a samostatně doma: problém → poradce → řešení → koupit / půjčit / prověřit úhradu → bezpečný další krok. Obchodní milník = připsaná **schválená affiliate provize** (UNKNOWN).
@@ -18,7 +18,7 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 - **GA4 27d 25. 10.–20. 11.:** 18 Organic sessions / 7 engaged; **GA4 28d 24. 10.–20. 11.:** 19 Organic sessions / 8 engaged; 5 startů, 5 dokončení a 1 merchant click bez Organic atribuce. [Měřicí baseline](docs/MEASUREMENT_BASELINE_2026-11-20.md). Uplift i příjem neověřeny.
 
 ## BLOKACE
-- CJ: nepotvrzená ACTIVE property `zaprazi.cz` a PID/21 deeplinků; provize UNKNOWN. [#857](https://github.com/Rastty/zaprazi-2/issues/857). Dr.Max WA17 shodné EAN, Mediskont 100 WHD variantní rozpor; [kandidáti HOLD](https://github.com/Rastty/zaprazi-2/issues/857#issuecomment-7225291402).
+- CJ: nepotvrzená ACTIVE property `zaprazi.cz` a PID/21 deeplinků; provize UNKNOWN. [#857](https://github.com/Rastty/zaprazi-2/issues/857). Dr.Max WA17 shodné EAN, Mediskont 100 WHD variantní rozpor; WA78 nový BESCO návod, ale nosnost 110/136 kg konflikt a publisher neověřen [evidence](https://github.com/Rastty/zaprazi-2/issues/857#issuecomment-7287941376); [kandidáti HOLD](https://github.com/Rastty/zaprazi-2/issues/857#issuecomment-7225291402).
 - eHUB: [27. 11. runner](https://github.com/Rastty/zaprazi-2/actions/runs/46027220415) 4/4 seller karty se skladovým štítkem; 4/4 shodné MVS kódy (Open-It dvě REF; seller 15-050105 Ice Blue), [#943](https://github.com/Rastty/zaprazi-2/pull/943). Skutečná dodávka/sklad, registrovaná doména, publisher deeplinky a provize UNKNOWN. [#914](https://github.com/Rastty/zaprazi-2/issues/914), [export + Core Commercial Data Spine](https://github.com/Rastty/zaprazi-2/issues/914#issuecomment-7224926028). Bez odemykání CTA.
 - Windsor 27. 11. GA4/CJ čtení odmítnuto (Free 1 účet, 5 připojeno). Neodpojovat jiné weby naslepo; tarif nebo autorizovaný read-only export. GA4 property 364504169, stream G-WM86QVXVST; GSC token pouze webmasters.readonly, BQ dataset Zápraží není v allowlistu.
 - **Git merge / synchronizace není WordPress deploy**; pouze ověřený majitelův Deployer for Git. WPVibe nepoužívat.
@@ -26,8 +26,10 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 
 - Poslední přijaté produkční vydání **0.8.260** — [#988](https://github.com/Rastty/zaprazi-2/pull/988): 11 místo 8 příkladů sazeb, 3 NOANO karty, 3 kontextové odkazy, SEO popis. [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46392681255), [nezávislá akceptace](https://github.com/Rastty/zaprazi-2/actions/runs/46438522123), [25/25 shoda destinací](https://github.com/Rastty/zaprazi-2/actions/runs/46427263525), 30. 11. přesný release/integrity ok. CJ property, atribuce, konverze a provize UNKNOWN.
 
+- **0.8.261 MERGED [#993](https://github.com/Rastty/zaprazi-2/pull/993):** čtyři karty pro již pořízené nevyužívané chodítko, FAQ 6→7, tři kontextové odkazy, SEO popis a 25. materiální datum. [CI](https://github.com/Rastty/zaprazi-2/actions/runs/46484846163), [predeploy Chrome/SEO](https://github.com/Rastty/zaprazi-2/actions/runs/46483665708), [XML](https://github.com/Rastty/zaprazi-2/actions/runs/46483665675) PASS; #991 uzavřen jako duplicita. Merge 30. 11., dev synchronizován. GSC mergedDate není datum nasazení ani indexace.
+
 ## DALŠÍ PRIORITA
-1. Kandidát 0.8.261 (čeká na merge a deploy): integrovat [#991](https://github.com/Rastty/zaprazi-2/pull/991): servis, prostor, nácvik a změna potřeby u nevyužívaného chodítka; přesná akceptace 0.8.260 umožňuje další release. #948 stále neautorizován; prosincová úhrada nesmí začít před 1. 12.
+1. Owner WordPress Pull + Deploy 0.8.261 z dev, poté exact release monitor a plná Chrome akceptace. Další runtime release HOLD. #948 stále neautorizován; prosincová úhrada nesmí začít před 1. 12.
 2. Aktivovat/ověřit CJ property/PID a eHUB doménu, získat autorizovanou provizní evidenci; readiness není provize.
-3. Paralelní kandidát [NOANO #946](https://github.com/Rastty/zaprazi-2/issues/946): veřejná odměňovaná spolupráce pro poskytovatele sociálních služeb; způsobilost Zápraží a podmínky UNKNOWN. Poptávka připravena, neodeslána. Pilot jen stávající `/pujceni-choditka/` po schválení a release acceptance, bez zdravotních dat a bez nových slotů. Přednost CJ/eHUB.
+3. Paralelní kandidát [NOANO #946](https://github.com/Rastty/zaprazi-2/issues/946): veřejná odměňovaná spolupráce pro poskytovatele sociálních služeb; způsobilost Zápraží a podmínky UNKNOWN. Poptávka připravena, neodeslána. Pilot jen stávající `/pujceni-choditka/` po schválení a release acceptance, bez zdravotních dat a bez nových slotů. Přednost CJ/eHUB. [Jistý krok #990](https://github.com/Rastty/zaprazi-2/issues/990): 1 000 Kč za zaplacenou montáž, registrace neschválena, mimo P0.
 4. Po obnovení analytiky měřit kvalifikované organické vstupy → consented guide_advisor_click → builder_start → merchant klik → skutečné schválené provize.

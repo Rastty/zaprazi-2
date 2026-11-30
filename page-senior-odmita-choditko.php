@@ -108,6 +108,7 @@ get_header();
           <h3>Chodítko se viklá nebo brzdy nedrží</h3>
           <p>Bez zatížení člověkem prohlédněte viditelné poškození rámu, koncovek, kol a uvolněných součástí. Pokud máte pochybnosti o funkci brzd nebo zámku skládání, nepokračujte v používání. Vyžádejte si kontrolu u prodejce nebo servisu pro daný model; neprovádějte improvizované opravy.</p>
           <p><strong>Připravte:</strong> označení modelu, fotografii závady bez osoby a návod výrobce.</p>
+          <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#servis-choditek' ) ); ?>">Najít servis a připravit cenovou poptávku</a></p>
         </article>
         <article class="zp-decision-card">
           <p class="zp-kicker">02 · Prostor</p>

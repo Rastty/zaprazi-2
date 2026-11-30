@@ -270,6 +270,47 @@ get_header();
         <li><strong>Hygiena a předání:</strong> způsob vyčištění podle výrobce, dokumentace oprav, dostupnost náhradních dílů a možnost odborného nastavení. Pouhé umytí neřeší mechanické závady.</li>
       </ol>
       <p><strong>Příklad konkrétního výrobce:</strong> návod pro MEYRA Ideal 3061982 doporučuje odbornou prohlídku po šesti měsících používání a opravy svěřit prodejci. U bazarového kusu s neznámou historií proto nejdřív řešte kontrolu a potřebné opravy, nikoli datum další běžné prohlídky. Pro jiné modely se řiďte jejich vlastním návodem.</p>
+      <div id="servis-choditek" aria-labelledby="servis-choditek-nadpis">
+        <h3 id="servis-choditek-nadpis">Kde nechat opravit chodítko nebo rollátor a jak zjistit cenu před koupí?</h3>
+        <p>U použité pomůcky nejprve ověřte, kdo přijme právě tento model do servisu. Požádejte o předběžnou cenu kontroly, potřebných dílů, práce a dopravy. <strong>Pokud je chodítko nestabilní, má nefunkční brzdy nebo neznámou závadu, do odborné kontroly ho nepoužívejte.</strong> Náhradní díl nelze bezpečně vybrat jen podle podobného vzhledu.</p>
+        <div class="zp-system-empty">
+          <h4>Nejdřív rozhodněte, kdo má opravu řešit</h4>
+          <ul class="zp-guide-steps">
+            <li><strong>Reklamace u obchodníka:</strong> pokud se projevila vada zakoupené pomůcky, obraťte se na prodávajícího nebo na jím určený záruční servis. Neobjednávejte rovnou placenou opravu. Při spotřebitelské reklamaci platí zpravidla lhůta nejvýše 30 dnů, pokud se nedohodnete na delší; pro posouzení vady je potřeba poskytnout potřebnou součinnost.</li>
+            <li><strong>Placená oprava vlastní pomůcky:</strong> běžné opotřebení není samo o sobě vadou k reklamaci. Vyžádejte si cenu diagnostiky, práce, dílů a dopravy včetně případné zápůjčky. Nechte si předem potvrdit hranici, nad kterou servis nebude bez vašeho souhlasu pokračovat.</li>
+            <li><strong>Půjčená pomůcka nebo pořízení přes pojišťovnu:</strong> nejdřív zjistěte vlastnictví a příslušný postup. U konkrétního chodítka nemáme doloženou úhradu opravy; nelze ji odvodit z hrazené pořizovací ceny. Vlastníka, výdejnu nebo pojišťovnu kontaktujte před závaznou objednávkou.</li>
+          </ul>
+          <p class="zp-muted-copy">Spotřebitelská pravidla v ČR, ověřeno 30. 11. 2026: <a class="zp-text-link" href="https://coi.gov.cz/faq/1-jaka-je-lhuta-k-vyrizeni-reklamace-a-od-kdy-se-pocita-2/" target="_blank" rel="noopener noreferrer">ČOI – lhůta reklamace</a> · <a class="zp-text-link" href="https://coi.gov.cz/faq/4-na-jake-vady-se-zakonna-odpovednost-prodavajiciho-v-trvani-24-mesicu-nevztahuje-2/" target="_blank" rel="noopener noreferrer">ČOI – opotřebení a vady</a>. Pravidla spotřebitelského nákupu u podnikatele nelze automaticky přenést na koupi od soukromé osoby.</p>
+        </div>
+        <div class="zp-decision-grid">
+          <article class="zp-decision-card">
+            <h4>MEYRA ČR – servis vlastního sortimentu</h4>
+            <p>Výrobce a distributor uvádí opravy produktů ze své nabídky, originální díly a možnost domluvit servis na pobočce. U modelu Ideal si připravte přesné katalogové číslo, protože Ideal 3061982 a Rollator 2 3061982-R nejsou zaměnitelné.</p>
+            <p><a class="zp-text-link" href="https://www.meyra.cz/servis.html" rel="noopener noreferrer" target="_blank">Oficiální servisní informace MEYRA (nová karta)</a></p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>DMA Praha – servis a náhradní díly</h4>
+            <p>Na oficiální kontaktní stránce jsou samostatná oddělení oprav a náhradních dílů. Potvrďte předem, zda přijmou vaši konkrétní značku a model; uvedení servisního kontaktu není potvrzením kompatibility ani dostupnosti dílu.</p>
+            <p><a class="zp-text-link" href="https://www.dmapraha.cz/kontakt" rel="noopener noreferrer" target="_blank">Oficiální kontakty DMA Praha (nová karta)</a></p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>Jiná značka, půjčená nebo hrazená pomůcka</h4>
+            <p>Začněte u původního prodejce, půjčovny či výdejny, případně u autorizovaného servisu uvedeného v návodu. U půjčené pomůcky nebo pomůcky ve vlastnictví pojišťovny si vyžádejte pokyny vlastníka. Neobjednávejte zásah na vlastní účet, pokud k němu nemáte oprávnění.</p>
+            <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Co řešit, když chodítko už doma máte</a></p>
+          </article>
+        </div>
+        <p><strong>Pět otázek pro servis:</strong> přijímáte přesný model podle štítku? Kolik stojí diagnostika a doprava? Je náhradní díl určený pro tuto variantu? Kdy bude možné pomůcku převzít a jak doložíte kontrolu? Je možné na dobu opravy získat vhodnou zápůjčku?</p>
+        <details class="zp-faq">
+          <summary>Vzor poptávky placené opravy – co napsat nebo říct po telefonu</summary>
+          <div class="zp-system-empty">
+            <p>Dobrý den, potřebuji odbornou kontrolu chodítka / rollátoru. Označení výrobce a modelu: ______. Závada nebo důvod kontroly: ______. Máte pro tento přesný model servis a odpovídající díly?</p>
+            <p>Prosím o předběžnou cenu kontroly, práce, dílů a dopravy včetně DPH, podmínky schválení případné dražší opravy, předpokládaný termín a informaci, zda je možné na dobu opravy získat vhodnou zápůjčku. Pokud oprava nebude možná, prosím o informaci o ceně samotné kontroly a vrácení pomůcky.</p>
+            <p class="zp-muted-copy">Text si můžete opsat do vlastní zprávy. Neposílejte diagnózu ani zdravotní dokumentaci; pro předběžnou technickou poptávku zpravidla stačí model a popis závady. Zápraží tuto zprávu neodesílá ani neukládá.</p>
+          </div>
+        </details>
+        <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#porovnani-koupe-a-pujceni' ) ); ?>">Porovnat náklady na dočasnou zápůjčku a náhradu</a></p>
+        <p class="zp-muted-copy">Veřejné servisní informace ověřeny 30. 11. 2026. Nejde o partnerské odkazy ani o potvrzenou cenu, termín, úhradu opravy nebo individuální bezpečnost pomůcky. Případná zápůjčka musí odpovídat potřebám člověka. Při změně chůze nebo nejistém ovládání je nutné nové odborné posouzení.</p>
+      </div>
       <h3>Jak spočítat, zda bazarové chodítko skutečně ušetří peníze?</h3>
       <div class="zp-system-empty">
         <p><strong>Celková cena použitého kusu</strong> = kupní cena + doprava + odborná prohlídka a nastavení + potvrzené náklady na potřebné díly a opravy.</p>

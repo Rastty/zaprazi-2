@@ -268,7 +268,6 @@ get_header();
       <p>Při krátkodobém používání lze nejdřív prověřit půjčení brzděného rollátoru v odpovídající velikosti. Pro dlouhodobé použití má smysl porovnat vlastní nákup a postup u zdravotní pojišťovny. Všechny tři cesty předpokládají, že člověk bezpečně zvládne brzdy, přesuny a skutečnou trasu.</p>
       <nav aria-label="Možnosti získání rollátor" class="zp-hero-actions">
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Kdy dává smysl půjčení a co stojí</a>
-        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Co řešit, když už doma chodítko máte a nevyhovuje</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Jak ověřit možnost úhrady od pojišťovny</a>
       </nav>
       <p class="zp-disclaimer">Informace o půjčení a úhradě nenahrazují ověření bezpečného typu, rozměrů a způsobu používání. Samotný odkaz není doporučením konkrétního výrobku ani potvrzením nároku na úhradu.</p>
@@ -278,6 +277,7 @@ get_header();
   <section class="zp-section">
     <div class="zp-wrap zp-faq">
       <h2 class="zp-section-title">Časté otázky</h2>
+      <p>Máte už pomůcku doma, ale nevyhovuje? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Jak řešit servis, nastavení nebo výměnu chodítka</a>.</p>
       <details><summary>Jak poznat, že je rollátor vhodnější než chodítko bez brzd?</summary><p>Rollátor je určený pro plynulejší pohyb po kolečkách a typicky pro použití venku nebo doma i venku. Podmínkou je bezpečné ovládání ručních brzd.</p></details>
       <details><summary>Musí mít rollátor sedátko?</summary><p>Nemusí, ale sedátko je praktické pro člověka, který při delší chůzi potřebuje odpočívat. Při usedání musí být brzdy podle návodu bezpečně zajištěné.</p></details>
       <details><summary>Hradí rollátor zdravotní pojišťovna?</summary><p>U některých konkrétních modelů může existovat úhrada podle podmínek pojištění a platného seznamu SÚKL. U modelu MEYRA Ideal Rollator výrobce uvádí kód ZP 07-5005963, ale údaj výrobce sám o sobě nedokládá aktuální úhradu ani výsledný doplatek. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Projděte správný postup před nákupem.</a></p></details>

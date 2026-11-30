@@ -199,7 +199,6 @@ get_header();
       <p>Při dočasné potřebě ověřte, zda půjčovna nabízí správnou konstrukci a potřebné rozměry. Pro dlouhodobé používání porovnejte cenu nákupu s podmínkami a možnostmi úhrady. Nejdřív ale dokončete kontrolu typu a bezpečného používání v poradci; půjčení nevhodného modelu problém nevyřeší.</p>
       <nav aria-label="Možnosti získání chodítko do bytu" class="zp-hero-actions">
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Kdy dává smysl půjčení a co stojí</a>
-        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Co řešit, když už doma chodítko máte a nevyhovuje</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Jak ověřit možnost úhrady od pojišťovny</a>
       </nav>
       <p class="zp-disclaimer">Informace o půjčení a úhradě nenahrazují ověření bezpečného typu, rozměrů a způsobu používání. Samotný odkaz není doporučením konkrétního výrobku ani potvrzením nároku na úhradu.</p>
@@ -209,6 +208,7 @@ get_header();
   <section class="zp-section">
     <div class="zp-wrap zp-faq">
       <h2 class="zp-section-title">Časté otázky</h2>
+      <p>Máte už pomůcku doma, ale nevyhovuje? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Jak řešit servis, nastavení nebo výměnu chodítka</a>.</p>
       <details><summary>Jaké chodítko je vhodnější do bytu?</summary><p>Záleží hlavně na tom, zda člověk potřebuje stabilní oporu a zvládne chodítko při kroku lehce nadzvednout. Pokud ne, může být praktičtější dvoukolové provedení.</p></details>
       <details><summary>Kolik místa chodítko potřebuje?</summary><p>WA17 má celkovou šířku 59 cm a WA21 60 cm, ale samotná stejná šířka dveří nestačí k potvrzení průchodu. Měřte volnou šířku při otevřených dveřích, prostor pro ruce, otočení i překážky. <a class="zp-text-link" href="#zp-pruchod-choditko-byt">Jak bezpečně zkontrolovat úzký průchod</a>.</p></details>
       <details><summary>Je lehčí chodítko automaticky lepší?</summary><p>Ne. Nižší hmotnost usnadňuje manipulaci, ale typ chodítka musí odpovídat způsobu chůze a potřebné opoře.</p></details>

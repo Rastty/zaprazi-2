@@ -12,7 +12,7 @@ get_header();
       <h1>Chodítko do bytu pro seniory: čtyřbodové, nebo dvoukolové?</h1>
       <p class="zp-lead">Nejdůležitější rozdíl není značka, ale způsob používání. Čtyřbodové chodítko se při kroku lehce nadzvedává. Dvoukolové se posouvá po předních kolečkách a zadní nohy zůstávají opěrné.</p>
       <a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit vhodný typ v poradci</a>
-      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#srovnani-wa17-wa21">WA17 vs. WA21: rozměry a ceny</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
+      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#srovnani-wa17-wa21">WA17 vs. WA21: rozměry a ceny</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a> · <a class="zp-text-link" href="#vraceni-choditka">Co když chodítko nevyhovuje?</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
     </div>
   </section>
 
@@ -189,6 +189,38 @@ get_header();
         <li>Očekávaná délka potřeby a možnost půjčení / prověření úhrady: ______.</li>
       </ul>
       <p class="zp-disclaimer">Tento pracovní list nepotvrzuje vhodnost žádné pomůcky. Pokud odpovědi o bezpečné chůzi nebo potřebné asistenci chybí, nevybírejte konkrétní produkt bez odborného posouzení.</p>
+    </div>
+  </section>
+
+  <section id="vraceni-choditka" class="zp-section" aria-labelledby="vraceni-choditka-nadpis">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Bezpečný nákup · před objednáním</p>
+      <h2 id="vraceni-choditka-nadpis" class="zp-section-title">Co když objednané chodítko do bytu nevyhovuje?</h2>
+      <p><strong>Nejlepší je ověřit vhodný typ a skutečné rozměry ještě před zaplacením.</strong> Pokud si nejste jistí bezpečným ovládáním, neobjednávejte chodítko jen s tím, že ho později vrátíte. Domluvte odborné posouzení a možnost vyzkoušení vhodného typu v prodejně nebo zápůjčku.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>1. Před nákupem: potvrdit podmínky</h3>
+          <p>U prodejce si písemně ověřte přesné označení modelu, rozměry rozloženého rámu, možnost odborného nastavení, adresu pro vrácení a odhad nákladů na zpětnou dopravu. Zeptejte se, zda má konkrétní zboží zvláštní podmínky kvůli úpravě na míru nebo hygienicky zapečetěnému obalu.</p>
+          <p><a class="zp-text-link" href="#zp-pruchod-choditko-byt">Nejdřív změřit skutečný průchod</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Porovnat s půjčením</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>2. Po doručení: neodpovídají rozměry nebo typ</h3>
+          <p>Zkontrolujte štítek, úplnost, stav a rozměry bez zatěžování člověkem. Neprovádějte riskantní zkoušky chůze ani úpravy konstrukce. Pokud pomůcka nevyhovuje, přestaňte ji používat a kontaktujte prodejce; při vadě nebo dodání jiného modelu zvažte reklamaci, nikoli automaticky výměnu na vlastní náklady.</p>
+          <p>Uchovejte doklad o nákupu, příslušenství, návod a vhodný obal pro bezpečnou přepravu. Zaznamenejte případnou závadu nebo nesoulad modelu bez fotografování uživatele.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>3. Chcete vrátit bezvadné zboží z e-shopu</h3>
+          <p>Při spotřebitelském nákupu od podnikatele přes internet lze zpravidla odstoupit do 14 dnů od převzetí. Oznámení prokazatelně odešlete včas; samotné nepřevzetí balíku nestačí. Zboží poté odešlete nejpozději do 14 dnů od odstoupení.</p>
+          <p>Obvykle hradíte zpětnou dopravu. Používání nad rámec běžného seznámení s výrobkem může snížit vracenou částku. Zákonné výjimky existují mimo jiné u zboží skutečně upraveného na míru nebo u vhodně zapečetěného zboží, které po rozbalení nelze z hygienických či zdravotních důvodů vrátit. Neplatí automaticky pro všechna chodítka.</p>
+        </article>
+      </div>
+      <div class="zp-panel">
+        <h3>Krátká kontrola nákladů a způsobu nákupu</h3>
+        <p>Pokud je nejistá pouze velikost, porovnejte náklady na případnou zpětnou přepravu s dostupným odborným vyzkoušením. Pokud je nejistý bezpečný způsob chůze, není řešením ani výhodná možnost vrácení — nejprve je potřeba odborné posouzení.</p>
+        <p>Při nákupu v kamenné prodejně není obecný zákonný nárok na vrácení bezvadného zboží bez důvodu jako u běžného nákupu přes internet. Dobrovolné podmínky výměny mohou být jiné. Při nákupu od soukromé osoby, půjčení nebo výdeji na poukaz postupujte podle příslušných podmínek; běžné spotřebitelské odstoupení nelze automaticky použít.</p>
+        <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Prověřit typ a potřebné kontroly</a></p>
+      </div>
+      <p class="zp-muted-copy">Obecná pravidla spotřebitelského nákupu v ČR, zdroj ověřen 30. 11. 2026: <a class="zp-text-link" href="https://coi.gov.cz/faq/7-odstoupeni-od-smlouvy-do-14-dnu-u-zbozi/" target="_blank" rel="noopener noreferrer">ČOI – lhůty, výjimky, způsob odstoupení a vrácení zboží (nová karta)</a>. Nejde o potvrzení konkrétního nároku, pravidel určitého obchodu nebo bezpečnosti konkrétního modelu.</p>
     </div>
   </section>
 

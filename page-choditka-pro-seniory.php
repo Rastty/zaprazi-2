@@ -270,6 +270,29 @@ get_header();
         <li><strong>Hygiena a předání:</strong> způsob vyčištění podle výrobce, dokumentace oprav, dostupnost náhradních dílů a možnost odborného nastavení. Pouhé umytí neřeší mechanické závady.</li>
       </ol>
       <p><strong>Příklad konkrétního výrobce:</strong> návod pro MEYRA Ideal 3061982 doporučuje odbornou prohlídku po šesti měsících používání a opravy svěřit prodejci. U bazarového kusu s neznámou historií proto nejdřív řešte kontrolu a potřebné opravy, nikoli datum další běžné prohlídky. Pro jiné modely se řiďte jejich vlastním návodem.</p>
+      <div id="servis-choditek" aria-labelledby="servis-choditek-nadpis">
+        <h3 id="servis-choditek-nadpis">Kde nechat opravit chodítko nebo rollátor a jak zjistit cenu před koupí?</h3>
+        <p>U použité pomůcky nejprve ověřte, kdo přijme právě tento model do servisu. Požádejte o předběžnou cenu kontroly, potřebných dílů, práce a dopravy. <strong>Pokud je chodítko nestabilní, má nefunkční brzdy nebo neznámou závadu, do odborné kontroly ho nepoužívejte.</strong> Náhradní díl nelze bezpečně vybrat jen podle podobného vzhledu.</p>
+        <div class="zp-decision-grid">
+          <article class="zp-decision-card">
+            <h4>MEYRA ČR – servis vlastního sortimentu</h4>
+            <p>Výrobce a distributor uvádí opravy produktů ze své nabídky, originální díly a možnost domluvit servis na pobočce. U modelu Ideal si připravte přesné katalogové číslo, protože Ideal 3061982 a Rollator 2 3061982-R nejsou zaměnitelné.</p>
+            <p><a class="zp-text-link" href="https://www.meyra.cz/servis.html" rel="noopener noreferrer" target="_blank">Oficiální servisní informace MEYRA (nová karta)</a></p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>DMA Praha – servis a náhradní díly</h4>
+            <p>Na oficiální kontaktní stránce jsou samostatná oddělení oprav a náhradních dílů. Potvrďte předem, zda přijmou vaši konkrétní značku a model; uvedení servisního kontaktu není potvrzením kompatibility ani dostupnosti dílu.</p>
+            <p><a class="zp-text-link" href="https://www.dmapraha.cz/kontakt" rel="noopener noreferrer" target="_blank">Oficiální kontakty DMA Praha (nová karta)</a></p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>Jiná značka, půjčená nebo hrazená pomůcka</h4>
+            <p>Začněte u původního prodejce, půjčovny či výdejny, případně u autorizovaného servisu uvedeného v návodu. U půjčené pomůcky nebo pomůcky ve vlastnictví pojišťovny si vyžádejte pokyny vlastníka. Neobjednávejte zásah na vlastní účet, pokud k němu nemáte oprávnění.</p>
+            <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Co řešit, když chodítko už doma máte</a></p>
+          </article>
+        </div>
+        <p><strong>Pět otázek pro servis:</strong> přijímáte přesný model podle štítku? Kolik stojí diagnostika a doprava? Je náhradní díl určený pro tuto variantu? Kdy bude možné pomůcku převzít a jak doložíte kontrolu? Je možné na dobu opravy získat vhodnou zápůjčku?</p>
+        <p class="zp-muted-copy">Veřejné servisní informace ověřeny 30. 11. 2026. Nejde o partnerské odkazy ani o potvrzenou cenu, termín, úhradu opravy nebo individuální bezpečnost pomůcky. Případná zápůjčka musí odpovídat potřebám člověka. Při změně chůze nebo nejistém ovládání je nutné nové odborné posouzení.</p>
+      </div>
       <h3>Jak spočítat, zda bazarové chodítko skutečně ušetří peníze?</h3>
       <div class="zp-system-empty">
         <p><strong>Celková cena použitého kusu</strong> = kupní cena + doprava + odborná prohlídka a nastavení + potvrzené náklady na potřebné díly a opravy.</p>

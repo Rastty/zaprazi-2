@@ -211,7 +211,7 @@ get_header();
         <article class="zp-decision-card">
           <h3>3. Chcete vrátit bezvadné zboží z e-shopu</h3>
           <p>Při spotřebitelském nákupu od podnikatele přes internet lze zpravidla odstoupit do 14 dnů od převzetí. Oznámení prokazatelně odešlete včas; samotné nepřevzetí balíku nestačí. Zboží poté odešlete nejpozději do 14 dnů od odstoupení.</p>
-          <p>Zpětnou dopravu zpravidla hradíte vy, pokud ji nepřevzal prodávající nebo vás o této povinnosti neopomenul informovat. Při odstoupení se vrací také původní náklady na dodání do výše nejlevnější nabízené standardní dopravy. Používání nad rámec běžného seznámení s výrobkem může snížit vracenou částku. Zákonné výjimky existují mimo jiné u zboží skutečně upraveného na míru nebo u vhodně zapečetěného zboží, které po rozbalení nelze z hygienických či zdravotních důvodů vrátit. Neplatí automaticky pro všechna chodítka.</p>
+          <p>Zpětnou dopravu zpravidla hradíte vy, ledaže se prodávající zavázal tyto náklady nést nebo vás předem neinformoval, že je ponesete vy. Při odstoupení se vrací také původní náklady na dodání do výše nejlevnější nabízené standardní dopravy. Používání nad rámec běžného seznámení s výrobkem může snížit vracenou částku. Zákonné výjimky existují mimo jiné u zboží skutečně upraveného na míru nebo u vhodně zapečetěného zboží, které po rozbalení nelze z hygienických či zdravotních důvodů vrátit. Neplatí automaticky pro všechna chodítka.</p>
         </article>
       </div>
       <div class="zp-panel">
@@ -251,7 +251,7 @@ get_header();
           </div>
         </details>
       </div>
-      <p class="zp-muted-copy">Obecná pravidla spotřebitelského nákupu v ČR, zdroj ověřen 30. 11. 2026: <a class="zp-text-link" href="https://coi.gov.cz/faq/7-odstoupeni-od-smlouvy-do-14-dnu-u-zbozi/" target="_blank" rel="noopener noreferrer">ČOI – lhůty, výjimky, způsob odstoupení a vrácení zboží (nová karta)</a>. Nejde o potvrzení konkrétního nároku, pravidel určitého obchodu nebo bezpečnosti konkrétního modelu.</p>
+      <p class="zp-muted-copy">Obecná pravidla spotřebitelského nákupu v ČR, zdroj ověřen 30. 11. 2026: <a class="zp-text-link" href="https://coi.gov.cz/faq/7-odstoupeni-od-smlouvy-do-14-dnu-u-zbozi/" target="_blank" rel="noopener noreferrer">ČOI – lhůty, výjimky, způsob odstoupení a vrácení zboží (nová karta)</a>. Právní rámec: § 1820 a § 1831–1833 občanského zákoníku. Nejde o potvrzení konkrétního nároku, pravidel určitého obchodu nebo bezpečnosti konkrétního modelu.</p>
     </div>
   </section>
 

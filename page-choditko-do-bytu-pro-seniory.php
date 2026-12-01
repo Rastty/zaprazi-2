@@ -216,6 +216,18 @@ get_header();
       </div>
       <div class="zp-panel">
         <h3>Krátká kontrola nákladů a způsobu nákupu</h3>
+        <div id="modelovy-priklad-vraceni" class="zp-system-empty">
+          <h4>Modelový příklad: kolik stojí nevhodně zvolený nákup?</h4>
+          <p>Chodítko stojí hypoteticky 2 000 Kč, zvolená doprava 150 Kč, nejlevnější nabízené standardní doručení 100 Kč a zpětná přeprava 180 Kč. Při řádném odstoupení, pokud zboží neztratilo hodnotu a náklady zpětné dopravy nesete vy:</p>
+          <dl class="zp-catalog-facts">
+            <div><dt>Původní platba</dt><dd>2 150 Kč</dd></div>
+            <div><dt>Vrácená částka</dt><dd>2 100 Kč</dd></div>
+            <div><dt>Zpětná přeprava</dt><dd>180 Kč</dd></div>
+            <div><dt>Celkový nevrácený výdaj</dt><dd><strong>230 Kč</strong></dd></div>
+          </dl>
+          <p class="zp-muted-copy">Jde pouze o ilustrační výpočet, ne o ceník prodejce nebo dopravce. U reklamace vady se postup a náklady mohou lišit. Skutečné podmínky a případné zákonné výjimky si ověřte před objednáním.</p>
+        </div>
+
         <p>Pokud je nejistá pouze velikost, porovnejte náklady na případnou zpětnou přepravu s dostupným odborným vyzkoušením. Pokud je nejistý bezpečný způsob chůze, není řešením ani výhodná možnost vrácení — nejprve je potřeba odborné posouzení.</p>
         <p>Při nákupu v kamenné prodejně není obecný zákonný nárok na vrácení bezvadného zboží bez důvodu jako u běžného nákupu přes internet. Dobrovolné podmínky výměny mohou být jiné. Při nákupu od soukromé osoby, půjčení nebo výdeji na poukaz postupujte podle příslušných podmínek; běžné spotřebitelské odstoupení nelze automaticky použít.</p>
         <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Prověřit typ a potřebné kontroly</a></p>
@@ -275,6 +287,7 @@ get_header();
       <details><summary>Jaké chodítko je vhodnější do bytu?</summary><p>Záleží hlavně na tom, zda člověk potřebuje stabilní oporu a zvládne chodítko při kroku lehce nadzvednout. Pokud ne, může být praktičtější dvoukolové provedení.</p></details>
       <details><summary>Kolik místa chodítko potřebuje?</summary><p>WA17 má celkovou šířku 59 cm a WA21 60 cm, ale samotná stejná šířka dveří nestačí k potvrzení průchodu. Měřte volnou šířku při otevřených dveřích, prostor pro ruce, otočení i překážky. <a class="zp-text-link" href="#zp-pruchod-choditko-byt">Jak bezpečně zkontrolovat úzký průchod</a>.</p></details>
       <details><summary>Je lehčí chodítko automaticky lepší?</summary><p>Ne. Nižší hmotnost usnadňuje manipulaci, ale typ chodítka musí odpovídat způsobu chůze a potřebné opoře.</p></details>
+      <details><summary>Mohu vrátit chodítko zakoupené přes internet, když se nevejde do dveří?</summary><p>U běžného spotřebitelského nákupu od podnikatele zpravidla ano, pokud včas odstoupíte a nejde o zákonnou výjimku. Ověřte náklady na zpětnou přepravu a zboží nadbytečně nepoužívejte. <a class="zp-text-link" href="#vraceni-choditka">Postup vrácení a odkazy na prodejce</a>. Pokud je dodán jiný model nebo je zboží vadné, zvažte reklamaci.</p></details>
       <details><summary>Kdy online poradce konkrétní chodítko nedoporučí?</summary><p>Pokud člověk při chůzi běžně potřebuje fyzickou pomoc druhé osoby nebo není jasné, jak velkou oporu skutečně potřebuje.</p></details>
     </div>
   </section>

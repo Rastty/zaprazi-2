@@ -105,6 +105,15 @@ get_header();
         <h3>Rozdíl 100 Kč, ale jiný způsob používání</h3>
         <p>WA21 je v uvedeném cenovém příkladu o 100 Kč dražší, o 1 cm širší, o 3 cm hlubší a podle návodů o 0,5 kg těžší. Oba mají vnitřní šířku 43 cm. Tato čísla umožňují porovnat prostor a manipulaci, ne určit bezpečnější variantu bez posouzení člověka. Při nejisté chůzi nebo potřebě fyzické pomoci model neobjednávejte na základě srovnání.</p>
         <p>Jestli má být chodítko potřeba jen několik týdnů, porovnejte úplné náklady na vhodnou zápůjčku s koupí včetně dopravy a vratné kauce. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Přejít na příklady půjčoven a kalkulačku nákladů</a>. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#pujcovna-noano' ) ); ?>">Další tři příklady pronájmu u NOANO</a>.</p>
+        <div id="pred-objednanim-wa17-wa21" class="zp-system-empty" aria-labelledby="pred-objednanim-wa17-wa21-nadpis">
+          <h3 id="pred-objednanim-wa17-wa21-nadpis">Před objednáním: tři věci, které mohou ušetřit další nákup</h3>
+          <ol class="zp-checklist">
+            <li><strong>Ověřit typ opory:</strong> pokud není bezpečný způsob chůze jasný, pokračujte nejdřív v poradci a odborném posouzení. Rozdíl ceny nerozhoduje o vhodnosti.</li>
+            <li><strong>Potvrdit přesný kus:</strong> podle modelu a EAN vyžádejte od prodejce celkovou šířku, rozsah nastavení a dostupnost návodu. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#poptavka-choditka' ) ); ?>">Použít připravený dotaz na prodejce</a>.</li>
+            <li><strong>Znát úplné náklady:</strong> potvrďte cenu včetně dopravy, možnost seřízení a postup při nevhodných rozměrech. <a class="zp-text-link" href="#vraceni-choditka">Podmínky vrácení, reklamace a modelový výpočet</a>.</li>
+          </ol>
+          <p>Neznáte-li vhodný typ nebo skutečný průchod, není potřeba objednávat hned. <a class="zp-text-link" href="#poradce-choditko-byt">Pokračovat bezpečnostním poradcem</a> nebo <a class="zp-text-link" href="#zp-pruchod-choditko-byt">ověřit úzké dveře</a>.</p>
+        </div>
         <p><strong>Po srovnání:</strong> pokračujte v poradci. Konkrétní možnost pořízení se zpřístupní až po splnění potřebných kontrol. Pokud některý údaj neznáte, nechte jej ověřit; nabídku není nutné odemykat za každou cenu.</p>
       </div>
       <p class="zp-muted-copy" data-zp-besco-weight-sources="WA17,WA21"><strong>Odkud pochází hmotnost chodítek:</strong> U WA17 uvádí návod BESCO 2,3 kg, u WA21 2,8 kg. Obchod má současně v obecném poli „Hmotnost“ hodnoty 2,2 a 2,7 kg, ale v podrobnějším poli „Hmotnost chodítka“ uvádí stejně jako návody 2,3 a 2,8 kg. Pro naše srovnání používáme hodnoty z návodů; pokud je hmotnost rozhodující pro zvedání nebo převoz, ověřte si konkrétní provedení před pořízením. <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_ctyrbodove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA17 (PDF)</a> · <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_dvoukolove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA21 (PDF)</a>. <small>Podklady porovnány 3. 11. 2026.</small></p>
@@ -196,6 +205,11 @@ get_header();
     <div class="zp-wrap">
       <p class="zp-kicker">Bezpečný nákup · před objednáním</p>
       <h2 id="vraceni-choditka-nadpis" class="zp-section-title">Co když objednané chodítko do bytu nevyhovuje?</h2>
+      <nav class="zp-hero-actions" aria-label="Rychlá navigace k vrácení chodítka">
+        <a class="zp-text-link" href="#pred-objednanim-wa17-wa21">Ještě jsem nenakoupil</a>
+        <a class="zp-text-link" href="#modelovy-priklad-vraceni">Kolik může stát vrácení</a>
+        <a class="zp-text-link" href="#vraceni-choditka-obchodnici">Kam se obrátit po nákupu</a>
+      </nav>
       <p><strong>Nejlepší je ověřit vhodný typ a skutečné rozměry ještě před zaplacením.</strong> Pokud si nejste jistí bezpečným ovládáním, neobjednávejte chodítko jen s tím, že ho později vrátíte. Domluvte odborné posouzení a možnost vyzkoušení vhodného typu v prodejně nebo zápůjčku.</p>
       <div class="zp-decision-grid">
         <article class="zp-decision-card">

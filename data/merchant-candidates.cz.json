@@ -129,12 +129,40 @@
           "production_eligible": false,
           "evidence_issue": "https://github.com/Rastty/zaprazi-2/issues/857#issuecomment-7288250633",
           "next_required_evidence": [
-            "written exact delivered REF/UDI and matching IFU including brakes, seat and load",
+            "written seller confirmation of exact delivered REF/UDI, supplied IFU revision and applicable static/dynamic limits; compare against distributor family IFU and declaration already captured",
             "current selected variant availability",
             "active eHUB domain and direct-pay product eligibility",
             "exact authorized publisher destination",
             "individual fit gate before offer activation"
-          ]
+          ],
+          "distributor_document_evidence": {
+            "observed_on": "2026-12-02",
+            "scope": "Distributor-linked manufacturer family documents, not verification of the exact item delivered by Empolas",
+            "ifu": {
+              "source": "https://www.dmapraha.cz/data/files/manual/A%26J_IFU_100%2C100WHD_ChoditkoCtyrkolove_cs.pdf",
+              "revision": "UM.2023.06 | REV.2024.12",
+              "catalogue_refs_for_model_100": [
+                "100 M",
+                "100 S",
+                "100 Š"
+              ],
+              "page_printed": 1,
+              "static_max_load_kg": 120,
+              "recommended_max_dynamic_load_kg": 100,
+              "seated_person_transport_allowed": false,
+              "soft_terrain_allowed": false,
+              "professional_selection_and_adjustment_required": true
+            },
+            "declaration_of_conformity": {
+              "source": "https://www.dmapraha.cz/data/files/DoC/A%26J_DOC_100%2C102%2C103%2C249A_ChoditkaCtyrkolova_en.pdf",
+              "document_date": "2023-08-30",
+              "manufacturer": "Zhongshan A&J Medical Equipment Co., Ltd.",
+              "listed_model": "100",
+              "classification": "Class I",
+              "scope": "Family declaration includes model 100; not individual REF/UDI or delivered-unit verification"
+            },
+            "critical_fit_constraint": "Do not use the 120 kg catalogue figure as a walking-load limit. Preserve static and recommended dynamic load separately. Model WHD is distinct. Distributor manual prohibits soft terrain, despite catalogue garden use. Do not infer fit, availability or suitability from this documentation."
+          }
         }
       ]
     }

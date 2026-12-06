@@ -85,3 +85,5 @@ jobs:
         if: always()
         run: |
           echo "Read-only candidate preflight only. No deploy request, credential check, authorization, or production acceptance."
+
+# Read-only observation request 2026-12-06: candidate 0.8.264, no deploy authorization.

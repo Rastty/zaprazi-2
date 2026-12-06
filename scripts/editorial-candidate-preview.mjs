@@ -73,7 +73,7 @@ try{
     });
     data.editorial=editorial;
     console.log("ZP_BATHROOM_EDITORIAL_COUNT "+JSON.stringify({slug,...editorial}));
-    if(editorial.readerAccessibleCount<1800||editorial.h1!==1||editorial.duplicateIds.length||editorial.missingAnchors.length)data.problems.push("editorial count or structural gate");
+    if(editorial.initialCount<1800||editorial.readerAccessibleCount<1800||editorial.h1!==1||editorial.duplicateIds.length||editorial.missingAnchors.length)data.problems.push("editorial count or structural gate");
    }
    results.push({slug,width,...data});console.log("ZP_EDITORIAL_LAYOUT "+JSON.stringify(results.at(-1)));
    await page.screenshot({path:resolve(dir,slug+"-"+width+"-hero.png")});

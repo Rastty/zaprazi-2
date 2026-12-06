@@ -7,7 +7,7 @@ $zp_support_price_date = current_time( 'Y-m-d' );
 $zp_support_prices_fresh = $zp_support_price_date >= '2026-11-28' && $zp_support_price_date <= '2026-12-28';
 get_header();
 ?>
-<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero zp-bathroom-editorial" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · WC · Opora</p>
@@ -177,6 +177,9 @@ get_header();
       <h3>Co se může změnit, když koupelnu používá více lidí?</h3>
       <p>Neplánujte pouze místo vedle toalety v okamžiku montáže. Pokud koupelnu sdílí další členové rodiny, musí být i po instalaci dosažitelné splachování, hygienické potřeby a dveře. U rámové opory prověřte, zda její konstrukce nezasahuje do běžné cesty místností nebo do prostoru potřebného při úklidu. Když je toaleta blízko sprchy, zakreslete také dveře sprchového koutu v otevřené poloze. Přesunutí nábytku nebo volně položených předmětů může změnit dostupný prostor; neřešte nedostatek místa zásahem do nosných částí pomůcky.</p>
       <p>V pronajatém bytě si před plánováním vrtání ujasněte se správcem nebo majitelem rozsah povolené úpravy. Uvažujete-li o dočasném řešení, ptejte se na možnost pozdější demontáže a na to, co bude po odstranění potřeba opravit. Tyto podmínky mohou ovlivnit celkové náklady, ale nejsou důvodem použít neověřené upevnění. Jestliže žádná z konstrukcí nesplňuje potřebné podmínky, vraťte se k posouzení celé koupelny. Je lepší změnit plán než koupit oporu, kterou nebude možné bezpečně používat.</p>
+      <h3>Co dělat, když je v domácnosti už jiné madlo?</h3>
+      <p>Neobjednávejte novou konstrukci automaticky vedle stávající opory. Nejprve si ujasněte, proč původní řešení nevyhovuje: může být problém v umístění úchopu, v nízkém sedu nebo v nejistém upevnění. Jestliže je madlo poškozené, viklá se nebo není doložený způsob jeho kotvení, nepovažujte ho za ověřenou oporu. Požádejte kompetentního montážníka o kontrolu skutečné sestavy a případných omezení.</p>
+      <p>Při kombinaci nástavce, rámu a madla si nechte potvrdit kompatibilitu všech dílů dohromady. Rozměry vyhovující samostatnému výrobku nemusí vyhovět při současné instalaci více pomůcek. Zvlášť zkontrolujte přístup k upevnění, volný pohyb konstrukce a návod výrobce. Až po ověření technických i funkčních podmínek má smysl rozhodovat, zda ponechat původní pomůcku nebo ji nahradit.</p>
       <h3>Dva vzory dotazu před objednáním</h3>
       <details class="zp-panel"><summary><strong>Dotaz prodejci rámové opory P2015</strong></summary><p>Dobrý den, zvažuji toaletní oporu P2015. Volný prostor kolem mísy je ______ × ______ cm, rozteč otvorů měřená mezi středy je ______ cm, tvar mísy a případné překážky jsou ______. Prosím o aktuální návod, potvrzení kompatibility upevnění a rozsahu nastavení, potřebného prostoru pro montáž, nosnosti konkrétní varianty, ceny s dopravou a možnosti sjednaného sestavení. Jaké jsou podmínky vrácení při zjištění nekompatibility bez použití? Děkuji.</p></details>
       <details class="zp-panel"><summary><strong>Dotaz montážníkovi nástěnného madla P2131</strong></summary><p>Dobrý den, potřebuji posoudit možnost bezpečné instalace madla u WC. Zvažuji P2131, délku zatím nemám potvrzenou. Místo a překážky jsou ______, skutečný nosný podklad je známý / neznámý. Můžete ověřit vhodnost podkladu, přesné provedení upevnění, polohu úchopu a cenu kompletní instalace včetně materiálu? Pokud není kotvení vhodné, prosím o vysvětlení dalšího postupu místo instalace naslepo. Děkuji.</p></details>

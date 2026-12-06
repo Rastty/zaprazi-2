@@ -812,3 +812,7 @@ a{color:inherit}
 .zp-editorial-long-hero .zp-hero h1{max-width:22ch;font-size:clamp(2.35rem,4.6vw,4.5rem);line-height:1.04}
 #ceny-choditek .zp-section-title,#priklad-mereni-choditka .zp-section-title,#nabidka-upravy-prahu .zp-section-title,#nakup-rampy-rozhodnuti .zp-section-title{max-width:29ch;font-size:clamp(1.85rem,3.2vw,3rem);line-height:1.12}
 @media(max-width:600px){.zp-editorial-long-hero .zp-hero h1{font-size:clamp(2.15rem,8vw,2.7rem);max-width:100%}.zp-editorial-long-hero .zp-hero .zp-text-link{min-height:44px;display:inline-flex;align-items:center}}
+
+/* Bathroom editorial guides: give long decision headings room, not oversized display blocks. */
+.zp-bathroom-editorial .zp-section-title{max-width:29ch;font-size:clamp(1.85rem,3.2vw,3rem);line-height:1.12}
+@media(max-width:600px){.zp-bathroom-editorial .zp-section-title{max-width:100%;font-size:clamp(1.7rem,6.8vw,2.1rem);line-height:1.16}}

@@ -7,7 +7,7 @@ $zp_bath_seat_price_date = current_time( 'Y-m-d' );
 $zp_bath_seat_prices_fresh = $zp_bath_seat_price_date >= '2026-11-28' && $zp_bath_seat_price_date <= '2026-12-28';
 get_header();
 ?>
-<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero zp-bathroom-editorial" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Vana · Přesun</p>
@@ -200,6 +200,8 @@ get_header();
       <h3>Co připravit k předání a kontrole dodané pomůcky</h3>
       <p>Ještě před dodáním si ujasněte, kdo zkontroluje shodu objednaného a dodaného modelu a případně sestaví konstrukci podle jejího návodu. U půjčené pomůcky si vyžádejte informace o předchozí kontrole stavu, úplnosti a hygienické přípravě. U zakoupené pomůcky si ponechte návod, objednací kód a doklad pro případ reklamace. Pokud chybí upevňovací díl, koncovka či jiná součást, neimprovizujte náhradou z domácnosti.</p>
       <p>Při plánování koupelny myslete i na to, co se stane po skončení hygieny: bude přístup k ručníku a dveřím možný bez nebezpečného natahování a bude cesta z koupelny volná? Pokud je potřeba pomoc druhé osoby, domluvte ji předem a nečekejte, že samotná instalace sedátka odstraní potřebu asistence. Při změně schopností člověka nebo při výměně pomůcky znovu ověřte vhodnost celé sestavy. Dříve bezpečně ověřený model neznamená automaticky bezpečné používání v nové situaci.</p>
+      <h3>Pokud vanu zároveň používá zbytek rodiny</h3>
+      <p>Před výběrem si domluvte, zda má pomůcka zůstávat namontovaná, nebo se bude mezi použitími odkládat. Vyžádejte si pokyny výrobce pro demontáž, opakované upevnění a kontrolu po opětovném sestavení. Nepředpokládejte, že jednou ověřené uchycení zůstane správné po každém přemístění. Jestliže je manipulace pro rodinu obtížná, zohledněte ji v rozhodnutí o vhodném typu pomůcky. Místo pro odložení lavice naplánujte tak, aby nepřekážela na běžné cestě koupelnou ani u dveří.</p>
       <h3>Co napsat dodavateli před objednáním</h3>
       <div class="zp-panel">
         <p>Dobrý den, zvažuji sedátko BS008 / lavici P2203. Vnitřní šířka vany v uvažovaném místě je ______ cm, tvar okrajů ______, výška okraje nad podlahou ______ cm a volný prostor vedle vany ______. Prosím o návod a potvrzení kompatibility přesného modelu, potřebné místo pro uchycení či opěrné nohy, výšku sedu po instalaci, nosnost, aktuální úplnou cenu s dopravou a termín dodání. Jak lze výrobek vrátit při zjištění nekompatibility bez použití? Děkuji.</p>

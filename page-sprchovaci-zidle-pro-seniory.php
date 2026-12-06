@@ -5,7 +5,7 @@ Template Name: Zápraží — Sprchovací židle pro seniory
 */
 get_header();
 ?>
-<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero zp-bathroom-editorial" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Koupelna · Sprchovací židle</p>

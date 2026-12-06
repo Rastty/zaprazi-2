@@ -5,7 +5,7 @@ Template Name: Zápraží — Sprchová židle do malého koutu
 */
 get_header();
 ?>
-<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero zp-bathroom-editorial" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Malá koupelna · Praktický návod</p>
@@ -129,6 +129,9 @@ get_header();
       <h3>Jak se rozhodnout, když všechny tři obrysy matematicky vycházejí?</h3>
       <p>První otázka je, jak se židle dostane přes dveřní otvor v souladu s návodem. Druhá, zda bude mít člověk bezpečný vstup do koutu a potřebný prostor k usednutí. Třetí, zda konkrétní konstrukce poskytuje potřebné opory a vhodnou výšku. Samotné kladné rozdíly v tabulce neposkytují odpověď ani na jednu z těchto otázek. Nepoužívejte je jako pořadí nejlepších modelů.</p>
       <p>Jestliže je překážkou jen úzký vstup, požádejte prodejce o úplný rozměr výrobku při přepravě a o návod k sestavení. Jestliže je problémem bezpečný přesun člověka nebo stabilita podkladu, nepomůže mechanicky vybrat menší židli. Nákup pozastavte, řešte s odborníkem vhodný způsob hygieny a až potom potřebné rozměry pomůcky.</p>
+      <h3>Pokud se do koutu nevejde sestavená židle, co zjistit?</h3>
+      <p>Rozlišujte překážku při dopravení pomůcky do sprchy a překážku při každodenním používání. Pokud je otvor užší než celá židle, zeptejte se na přepravní rozměry a na to, zda návod dovoluje sestavení až na místě. U skládacího provedení potvrďte potřebný prostor k rozložení a zajištění konstrukce. Neodstraňujte opěrku nebo jinou součást jen proto, aby výrobek prošel dveřmi, pokud to návod výslovně neumožňuje.</p>
+      <p>Samostatně posuďte, zda po umístění židle zůstává bezpečný přístup ke sprše a volný odchod. Dveře mohou jít otevřít před montáží, ale po umístění pomůcky do nich může zasahovat konstrukce. Nákres s obrysem otevřených dveří proto ukažte dodavateli ještě před objednáním. Jestliže nelze zajistit přístup nebo bezpečný přesun, nestačí vyřešit pouze dopravení židle dovnitř.</p>
       <h3>Co před zaplacením potvrdit písemně</h3>
       <p>Vyžádejte si přesné označení modelu, aktuální technický list, půdorys v nastavené výšce, rozchod nohou, rozsah nastavení sedu a podmínky vrácení. U skládacího modelu chtějte také popis zajištění v pracovní poloze. Ověřte úplnou cenu včetně dopravy, požadované příslušenství a dostupnost. Teprve pokud bezpečný typ vyhovuje, má smysl srovnávat nákup s půjčením. Zápraží může u způsobilé nabídky získat affiliate provizi; výše provize nemění požadavky na vhodnost.</p>
       <div class="zp-hero-actions">

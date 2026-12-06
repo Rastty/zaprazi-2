@@ -5,7 +5,7 @@ Template Name: Zápraží — Sprchová židle do malého koutu
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Malá koupelna · Praktický návod</p>
@@ -13,6 +13,7 @@ get_header();
       <p class="zp-lead">Máte doma malý sprchový kout a člověk už nevydrží bezpečně stát? Nápis „sprchový kout 80 × 80“ neříká, jak velká židle se dovnitř vejde. Záleží na skutečném vstupu, tvaru vaničky, nohách židle, místě pro chodidla i schopnosti bezpečně usednout a vstát. Projděte sedm kontrol dřív, než cokoli objednáte.</p>
       <div class="zp-hero-actions">
         <a class="zp-btn" href="#sedm-mereni-sprchy">Sedm měření pro malý kout</a>
+        <a class="zp-text-link" href="#modely-v-malem-koutu">Schéma a tři konkrétní modely</a>
         <a class="zp-text-link" href="#rozhodovaci-tabulka-sprcha">Co udělat dál podle situace</a>
         <a class="zp-text-link" href="#list-maly-kout">Připravit rozměry pro prodejnu</a>
       </div>
@@ -96,6 +97,48 @@ get_header();
   </section>
 
 
+  <section id="modely-v-malem-koutu" class="zp-section" aria-labelledby="zp-small-shower-models-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Rozměrové srovnání · tři konkrétní modely</p>
+      <h2 id="zp-small-shower-models-title" class="zp-section-title">Kout 80 × 80 cm v praxi: proč dva centimetry mohou změnit výběr.</h2>
+      <p>Než začnete porovnávat ceny, udělejte jednoduchý nákres shora. Zaznamenejte vnitřní hranice rovné plochy, ne vnější rozměr vaničky. Doplňte dveřní profil, směr otevírání, odtok, výstupky a prostor potřebný pro přístup k židli. Rozlišujte velikost konstrukce a volnou plochu, kterou člověk skutečně potřebuje při přesunu.</p>
+      <figure class="zp-panel" style="margin:1.5rem 0" aria-labelledby="zp-small-shower-figure-caption">
+        <svg viewBox="0 0 640 360" width="640" height="360" style="display:block;width:100%;height:auto;max-width:640px;margin:auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="zp-small-shower-svg-title zp-small-shower-svg-desc">
+          <title id="zp-small-shower-svg-title">Půdorys malého sprchového koutu a obrys židle</title>
+          <desc id="zp-small-shower-svg-desc">Orientační nákres čtvercového koutu. A je užitná šířka, B užitná hloubka, C nejužší otevřený vstup a D obrys celé konstrukce židle. Šrafovaná plocha znázorňuje prostor, který je potřeba posoudit pro přístup a přesun. Neurčuje žádnou bezpečnou vzdálenost.</desc>
+          <rect x="8" y="8" width="624" height="344" rx="16" fill="#f3f5ef"/>
+          <defs><pattern id="zp-small-shower-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#90a69a" stroke-width="2"/></pattern></defs>
+          <path d="M66 51 H356 V302 H264 M139 302 H66 Z" stroke="#344b42" stroke-width="9" stroke-linejoin="round" fill="none"/>
+          <path d="M85 70 H337 V283 H85 Z" fill="none" stroke="#738e7f" stroke-width="2" stroke-dasharray="6 5"/>
+          <rect x="126" y="103" width="166" height="116" rx="8" fill="#c3d6c9" stroke="#31594c" stroke-width="3"/>
+          <rect x="126" y="219" width="166" height="64" fill="url(#zp-small-shower-hatch)" stroke="#738e7f" stroke-dasharray="5 4"/>
+          <path d="M85 82 H337 M91 76 L85 82 L91 88 M331 76 L337 82 L331 88 M98 70 V283 M92 76 L98 70 L104 76 M92 277 L98 283 L104 277 M139 320 H264 M145 314 L139 320 L145 326 M258 314 L264 320 L258 326" stroke="#31594c" stroke-width="2.5" fill="none"/>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="21" font-weight="700" text-anchor="middle"><text x="211" y="76">A</text><text x="110" y="175">B</text><text x="201" y="342">C</text><text x="209" y="165">D</text></g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="19"><text x="384" y="84">A – šířka</text><text x="384" y="116">B – hloubka</text><text x="384" y="148">C – vstup</text><text x="384" y="180">D – obrys židle</text><text x="384" y="235">Šrafování:</text><text x="384" y="261">posoudit prostor</text><text x="384" y="287">pro přesun</text></g>
+        </svg>
+        <figcaption id="zp-small-shower-figure-caption">Vlastní schéma, není v měřítku. Obdélník vyjadřuje celkový obrys, nikoli rozchod nohou. Šrafování není doporučenou rezervou. U oblého koutu zakreslete skutečný tvar a ověřte polohu všech koncovek zvlášť.</figcaption>
+      </figure>
+      <h3>Modelový příklad: naměřeno 68 × 65 cm rovné obdélníkové plochy</h3>
+      <p>Pro ilustraci předpokládejme, že po odečtení profilů a výstupků zbývá obdélníkový prostor o šířce 68 a hloubce 65 cm. Tato čísla nejsou typickým rozměrem všech koutů 80 × 80. U tří modelů ze stávajícího produktového průvodce odečteme jejich katalogový půdorys od obou rozměrů. Výsledek je pouze součet volného místa v dané ose, nikoli prostor na každé straně.</p>
+      <div class="zp-walker-compare-grid">
+        <article class="zp-walker-compare-card"><h4>UNIZDRAV P2062</h4><p>Celkový půdorys 55 × 48 cm. Rozdíl 13 × 17 cm. Konstrukce s opěradlem a područkami; potvrďte skutečný obrys v nastavené výšce i prostor potřebný pro chodidla a přesun.</p></article>
+        <article class="zp-walker-compare-card"><h4>UNIZDRAV P4947</h4><p>Katalogový půdorys 50,5 × 43 cm. Rozdíl 17,5 × 22 cm. V podkladech existuje odlišný starší údaj o hloubce; potvrďte přesnou dodanou variantu a funkci opor. Nižší sed může být překážkou při vstávání.</p></article>
+        <article class="zp-walker-compare-card"><h4>UNIZDRAV P4948</h4><p>Katalogový půdorys 48,5 × 38 cm. Rozdíl 19,5 × 27 cm. Skládací konstrukce má v podkladech pevnou výšku sedu 48 cm. Menší obrys sám o sobě neřeší nutnou oporu ani bezpečné zajištění konstrukce.</p></article>
+      </div>
+      <p class="zp-muted-copy">Rozměry vycházejí ze stávajícího <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#srovnani-sprchovacich-zidli' ) ); ?>">produktového srovnání s katalogovými podklady z 29. 11. 2026</a>. Nejde o nové měření ani ověření skladu. Zápraží neudává univerzální bezpečnou rezervu v centimetrech. Při jiném natočení židle se může změnit i prostor pro vstup a nohy.</p>
+      <h3>Jak se rozhodnout, když všechny tři obrysy matematicky vycházejí?</h3>
+      <p>První otázka je, jak se židle dostane přes dveřní otvor v souladu s návodem. Druhá, zda bude mít člověk bezpečný vstup do koutu a potřebný prostor k usednutí. Třetí, zda konkrétní konstrukce poskytuje potřebné opory a vhodnou výšku. Samotné kladné rozdíly v tabulce neposkytují odpověď ani na jednu z těchto otázek. Nepoužívejte je jako pořadí nejlepších modelů.</p>
+      <p>Jestliže je překážkou jen úzký vstup, požádejte prodejce o úplný rozměr výrobku při přepravě a o návod k sestavení. Jestliže je problémem bezpečný přesun člověka nebo stabilita podkladu, nepomůže mechanicky vybrat menší židli. Nákup pozastavte, řešte s odborníkem vhodný způsob hygieny a až potom potřebné rozměry pomůcky.</p>
+      <h3>Co před zaplacením potvrdit písemně</h3>
+      <p>Vyžádejte si přesné označení modelu, aktuální technický list, půdorys v nastavené výšce, rozchod nohou, rozsah nastavení sedu a podmínky vrácení. U skládacího modelu chtějte také popis zajištění v pracovní poloze. Ověřte úplnou cenu včetně dopravy, požadované příslušenství a dostupnost. Teprve pokud bezpečný typ vyhovuje, má smysl srovnávat nákup s půjčením. Zápraží může u způsobilé nabídky získat affiliate provizi; výše provize nemění požadavky na vhodnost.</p>
+      <div class="zp-hero-actions">
+        <a class="zp-btn" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#poradce-sprchovaci-zidle' ) ); ?>">Ověřit vhodnost v poradci</a>
+        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#poptavka-sprchovaci-zidle' ) ); ?>">Připravit dotaz prodejci</a>
+        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#pujceni-sprchovaci-zidle' ) ); ?>">Zvážit cenu půjčení</a>
+      </div>
+    </div>
+  </section>
+
   <section id="rozhodovaci-tabulka-sprcha" class="zp-section zp-section-soft" aria-labelledby="rozhodovaci-tabulka-nadpis">
     <div class="zp-wrap">
       <p class="zp-kicker">Pomůcka pro rozhodnutí · ještě před nákupem</p>
@@ -119,7 +162,7 @@ get_header();
         </article>
       </div>
       <h3>Jednoduché srovnání dvou modelů</h3>
-      <p>Neznáte konkrétní rozměry? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#srovnani-sprchovacich-zidli' ) ); ?>">Porovnat tři katalogové modely včetně skládací židle</a>. Katalogová šířka ani hloubka samy nepotvrzují bezpečný přesun.</p>
+      <p>Neznáte konkrétní rozměry? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#srovnani-sprchovacich-zidli' ) ); ?>">Porovnat modely včetně skládací židle</a>. Katalogová šířka ani hloubka samy nepotvrzují bezpečný přesun. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#poptavka-sprchovaci-zidle' ) ); ?>">Použít vzor dotazu na přesné rozměry a dodání</a>.</p>
       <p>Do poznámek si pro každý model zapište následující čtyři věci. Prázdné nebo nedoložené údaje nejsou „splněno“.</p>
       <ul class="zp-checklist">
         <li><strong>Model A / B:</strong> celkový půdorys včetně noh a požadovaný povrch: ______ / ______.</li>

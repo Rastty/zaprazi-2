@@ -7,7 +7,7 @@ $zp_support_price_date = current_time( 'Y-m-d' );
 $zp_support_prices_fresh = $zp_support_price_date >= '2026-11-28' && $zp_support_price_date <= '2026-12-28';
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · WC · Opora</p>
@@ -21,6 +21,7 @@ get_header();
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/madlo-na-sadrokarton-u-wc/#kontroly-madla-sadrokarton' ) ); ?>">Madlo do sádrokartonu: co před montáží ověřit</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-wc' ) ); ?>">Změřit místo a podklad pro oporu</a>
         <a class="zp-text-link" href="#srovnani-madel-a-opor">Srovnat 2 modely a ceny</a>
+        <a class="zp-text-link" href="#mereni-a-nabidka-opory">Schéma měření a úplná cena</a>
       </div>
       <p class="zp-muted-copy">Pokud se potíže objevují hlavně při noční cestě z postele na WC, samotná pomůcka nemusí stačit. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/nocni-cesta-z-postele-na-wc/' ) ); ?>">Projít celou noční trasu a kontrolní seznam</a>.</p>
     </div>
@@ -133,6 +134,55 @@ get_header();
       <h3>Co přesně říci prodejci nebo montážníkovi</h3>
       <ul class="zp-checklist"><li>Uveďte kód a délku madla nebo kód rámu, ne pouze obecný název výrobku.</li><li>U rámu si vyžádejte potvrzení způsobu připevnění k vaší míse a potřebného prostoru.</li><li>U madla nechte určit vhodný podklad a upevnění; fotografie obkladu sama nestačí.</li><li>Ověřte celkovou cenu, dodání, návod a podmínky výměny či vrácení.</li><li>Pokud je způsob přesunu nejistý, nejprve domluvte odborné posouzení.</li></ul>
       <p><a class="zp-btn" href="#poradce-opora-wc">Ověřit konkrétní řešení v poradci</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Prověřit možnosti úhrady</a></p>
+    </div>
+  </section>
+
+  <section id="mereni-a-nabidka-opory" class="zp-section" aria-labelledby="zp-support-measure-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Od měření ke konkrétní nabídce</p>
+      <h2 id="zp-support-measure-title" class="zp-section-title">Jak změřit místo kolem WC a porovnat úplné náklady?</h2>
+      <p>Než objednáte rámovou oporu nebo domluvíte montáž nástěnného madla, oddělte tři věci: prostor pro konstrukci, místo potřebné pro pohyb člověka a technickou možnost instalace. Každá může být překážkou, i když ostatní dvě vycházejí. U rámu zkontrolujte skutečné rozměry v pracovní poloze, u nástěnné varianty musí kompetentní montážník ověřit podklad i dosažitelnost zvoleného úchopu.</p>
+      <figure class="zp-panel" style="margin:1.5rem 0" aria-labelledby="zp-support-plan-caption">
+        <svg viewBox="0 0 640 340" width="640" height="340" style="display:block;width:100%;height:auto;max-width:640px;margin:auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="zp-support-plan-title zp-support-plan-desc">
+          <title id="zp-support-plan-title">Měření prostoru kolem toalety před výběrem rámové opory</title>
+          <desc id="zp-support-plan-desc">Pohled shora na toaletu mezi stěnou a skříňkou. A značí volnou šířku, B dostupnou hloubku, C rozteč montážních otvorů na míse a D plochu, kterou je nutné individuálně posoudit pro přístup a přesun. Nejde o montážní výkres konkrétního výrobku.</desc>
+          <rect x="8" y="8" width="624" height="324" rx="16" fill="#f3f5ef"/>
+          <defs><pattern id="zp-support-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#90a69a" stroke-width="2"/></pattern></defs>
+          <path d="M37 40 H352 M37 40 V282" stroke="#344b42" stroke-width="12" fill="none"/>
+          <rect x="318" y="61" width="45" height="197" rx="3" fill="#afc0b5" stroke="#344b42" stroke-width="2"/>
+          <rect x="128" y="54" width="102" height="45" rx="5" fill="#dbe5df" stroke="#344b42" stroke-width="2"/>
+          <path d="M128 99 H230 V149 Q230 212 179 212 Q128 212 128 149 Z" fill="#fff" stroke="#344b42" stroke-width="3"/>
+          <ellipse cx="179" cy="155" rx="33" ry="43" fill="#e2e8e4" stroke="#738e7f" stroke-width="2"/>
+          <rect x="90" y="216" width="178" height="67" fill="url(#zp-support-hatch)" stroke="#738e7f" stroke-dasharray="5 4"/>
+          <g fill="#31594c"><circle cx="153" cy="106" r="4"/><circle cx="205" cy="106" r="4"/></g>
+          <g fill="none" stroke="#31594c" stroke-width="2.5">
+            <path d="M48 298 H316 M56 292 L48 298 L56 304 M308 292 L316 298 L308 304"/>
+            <path d="M66 51 V282 M60 59 L66 51 L72 59 M60 274 L66 282 L72 274"/>
+            <path d="M153 115 H205 M159 110 L153 115 L159 120 M199 110 L205 115 L199 120"/>
+          </g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="21" font-weight="700" text-anchor="middle"><text x="182" y="322">A</text><text x="80" y="170">B</text><text x="179" y="137">C</text><text x="179" y="255">D</text></g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="20"><text x="386" y="77">A – volná šířka</text><text x="386" y="112">B – hloubka</text><text x="386" y="147">C – rozteč otvorů</text><text x="386" y="192">D – posoudit</text><text x="386" y="218">prostor pro přesun</text></g>
+        </svg>
+        <figcaption id="zp-support-plan-caption">Vlastní schematický půdorys, není v měřítku. Šrafovaná plocha neurčuje bezpečnou rezervu. Rozteč a skutečné montážní body musí odpovídat návodu přesného modelu; ilustrace neznázorňuje provedení upevnění P2015.</figcaption>
+      </figure>
+      <h3>Co měřit u rámové opory a co u nástěnného madla?</h3>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h4>Úzký prostor mezi WC a nábytkem</h4><p>Změřte nejmenší volnou šířku v několika výškách, protože skříňka, trubka či topení nemusí zasahovat až k podlaze. U P2015 je katalogový rozsah celkové šířky 53 až 63 cm. Jestliže je volný prostor pouze 51 cm, ani nejmenší uvedená šířka geometricky nevychází. Rozdíl dvou centimetrů se nesnažte napravit neodsouhlasenou úpravou rámu nebo montáží mimo návod.</p></article>
+        <article class="zp-decision-card"><h4>Mísa a upevnění rámu</h4><p>U P2015 je v existujících podkladech uvedena rozteč 14,4 cm. Změřte vzdálenost mezi středy skutečných otvorů, nikoli jejich vnější hrany. Rozdíl oproti údaji výrobce znamená, že je nutné vyžádat potvrzení kompatibility. Ani shodná rozteč není dostačující, pokud například tvar mísy brání správnému upevnění nebo rám překáží při použití WC.</p></article>
+        <article class="zp-decision-card"><h4>Nejasná stěna a místo úchopu</h4><p>U P2131 se rozhoduje mezi délkami 30, 40 a 45 cm, nikoli mezi třemi univerzálními instalačními polohami. Zaznamenejte místo, kde má být úchop, překážky a dostupný prostor. Nevybírejte šrouby podle vzhledu obkladu a nepředpokládejte, že dodaný montážní materiál vyhovuje každému podkladu. Pokud se montážníkovi nepodaří ověřit bezpečné kotvení, změňte plán řešení, nikoli jen délku madla.</p></article>
+      </div>
+      <h3>Dvě modelové nabídky: porovnání celkové částky</h3>
+      <p>Představme si hypotetickou nabídku na nástěnnou pomůcku za 400 Kč, dopravu 120 Kč a odbornou instalaci včetně vhodného materiálu za 1 200 Kč. Celková částka je 1 720 Kč. Druhá hypotetická nabídka obsahuje rám za 1 150 Kč, dopravu 150 Kč a sjednané sestavení a kontrolu uchycení za 500 Kč, tedy 1 800 Kč. Rozdíl 80 Kč sám o sobě nerozhoduje o vhodnosti. Částky jsou vymyšlené pro ukázku součtu, nikoli ceny prodejce nebo montážní firmy; nejde o zaměnitelné konstrukce. Skutečné nabídky si vyžádejte pro přesnou sestavu a stejný rozsah služeb.</p>
+      <p>Rozpočet může změnit nutnost stavební úpravy nebo odborného posouzení. Pokud některý náklad chybí, nepočítejte jej automaticky jako nulu. U již používané pomůcky si ověřte, zda lze bezpečně udržovat a kontrolovat její upevnění a kdo řeší závadu. Nevyměňujte typ opory jen proto, že nákup jiné pomůcky vychází levněji.</p>
+      <h3>Co se může změnit, když koupelnu používá více lidí?</h3>
+      <p>Neplánujte pouze místo vedle toalety v okamžiku montáže. Pokud koupelnu sdílí další členové rodiny, musí být i po instalaci dosažitelné splachování, hygienické potřeby a dveře. U rámové opory prověřte, zda její konstrukce nezasahuje do běžné cesty místností nebo do prostoru potřebného při úklidu. Když je toaleta blízko sprchy, zakreslete také dveře sprchového koutu v otevřené poloze. Přesunutí nábytku nebo volně položených předmětů může změnit dostupný prostor; neřešte nedostatek místa zásahem do nosných částí pomůcky.</p>
+      <p>V pronajatém bytě si před plánováním vrtání ujasněte se správcem nebo majitelem rozsah povolené úpravy. Uvažujete-li o dočasném řešení, ptejte se na možnost pozdější demontáže a na to, co bude po odstranění potřeba opravit. Tyto podmínky mohou ovlivnit celkové náklady, ale nejsou důvodem použít neověřené upevnění. Jestliže žádná z konstrukcí nesplňuje potřebné podmínky, vraťte se k posouzení celé koupelny. Je lepší změnit plán než koupit oporu, kterou nebude možné bezpečně používat.</p>
+      <h3>Dva vzory dotazu před objednáním</h3>
+      <details class="zp-panel"><summary><strong>Dotaz prodejci rámové opory P2015</strong></summary><p>Dobrý den, zvažuji toaletní oporu P2015. Volný prostor kolem mísy je ______ × ______ cm, rozteč otvorů měřená mezi středy je ______ cm, tvar mísy a případné překážky jsou ______. Prosím o aktuální návod, potvrzení kompatibility upevnění a rozsahu nastavení, potřebného prostoru pro montáž, nosnosti konkrétní varianty, ceny s dopravou a možnosti sjednaného sestavení. Jaké jsou podmínky vrácení při zjištění nekompatibility bez použití? Děkuji.</p></details>
+      <details class="zp-panel"><summary><strong>Dotaz montážníkovi nástěnného madla P2131</strong></summary><p>Dobrý den, potřebuji posoudit možnost bezpečné instalace madla u WC. Zvažuji P2131, délku zatím nemám potvrzenou. Místo a překážky jsou ______, skutečný nosný podklad je známý / neznámý. Můžete ověřit vhodnost podkladu, přesné provedení upevnění, polohu úchopu a cenu kompletní instalace včetně materiálu? Pokud není kotvení vhodné, prosím o vysvětlení dalšího postupu místo instalace naslepo. Děkuji.</p></details>
+      <p class="zp-muted-copy">Vzory jsou pouze text k opsání do vlastní komunikace. Zápraží je neodesílá, neukládá rozměry ani zdravotní údaje. Technické podklady obou modelů jsou uvedené v předchozím srovnání; tato sekce nepřidává nový katalogový údaj ani novou provizní nabídku.</p>
+      <p class="zp-disclaimer">Zápraží může získat provizi ze způsobilé nabídky, pokud se zobrazí po ověření vhodnosti v poradci. Cena a provize nemění bezpečnostní podmínky. Technické potvrzení instalace není individuální posouzení přesunu.</p>
+      <div class="zp-hero-actions"><a class="zp-btn" href="#poradce-opora-wc">Ověřit vhodnost opory v poradci</a><a class="zp-text-link" href="<?php echo esc_url( home_url( '/madlo-na-sadrokarton-u-wc/#kontroly-madla-sadrokarton' ) ); ?>">Prověřit nejasný podklad</a><a class="zp-text-link" href="<?php echo esc_url( home_url( '/nastavec-na-wc-pro-seniory/#poradce-nastavec-wc' ) ); ?>">Pokud řešíte nízké WC, porovnat nástavec</a></div>
     </div>
   </section>
 

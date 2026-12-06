@@ -5,7 +5,7 @@ Template Name: Zápraží — Sprchovací židle pro seniory
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Koupelna · Sprchovací židle</p>
@@ -16,6 +16,7 @@ get_header();
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Jak funguje pojišťovna</a>
         <a class="zp-text-link" href="#bezpecne-sprchovani-v-sede">Co ověřit před výběrem</a>
         <a class="zp-text-link" href="#srovnani-sprchovacich-zidli">Srovnat modely a ceny židlí</a>
+        <a class="zp-text-link" href="#poptavka-sprchovaci-zidle">Co potvrdit s prodejcem před objednáním</a>
         <a class="zp-text-link" href="#pujceni-sprchovaci-zidle">Ceny a půjčovny sprchovacích židlí</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-sprcha' ) ); ?>">Změřit sprchový kout pro židli</a>
       </div>
@@ -151,6 +152,21 @@ get_header();
       <p>Rozdíl mezi katalogovou cenou P2062 a P4947 je 452 Kč; P4003 je o 643 Kč dražší než P2062. Levnější výrobek ale nemusí nabídnout potřebné područky, rozsah nastavení nebo nosnost. U skládací P4948 navíc aktuálně není potvrzený termín dodávky. Nejde o pořadí podle kvality ani o slevu za srovnatelnou náhradu.</p>
       <p>Podle ceníku RehaKomp níže vychází pronájem sedačky s opěradlem při sazbě 360 Kč za měsíc na 360 Kč za jeden a 1 080 Kč za tři měsíce. Za šest měsíců jde o 2 160 Kč bez dalších poplatků, tedy více než historická pořizovací cena P2062. Nejde ale o potvrzení, že v půjčovně dostanete stejný model nebo stejně vybavenou židli. Připočtěte dopravu oběma směry a služby; vratnou kauci evidujte odděleně.</p>
       <p><a class="zp-text-link" href="#pujceni-sprchovaci-zidle">Porovnat ceníky půjčoven</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Prověřit úhradu před objednáním</a></p>
+      <div id="poptavka-sprchovaci-zidle" class="zp-panel" aria-labelledby="poptavka-sprchovaci-zidle-nadpis">
+        <h3 id="poptavka-sprchovaci-zidle-nadpis">Co si nechat potvrdit od prodejce před objednáním sprchovací židle?</h3>
+        <p>Máte vybraný model, ale chybí rozměr, termín dodání nebo informace o oporách? Nezaměňujte srovnávací katalogové údaje za potvrzení konkrétního dodaného kusu. Vyžádejte si odpověď na tyto otázky ještě před platbou.</p>
+        <ol class="zp-checklist">
+          <li><strong>Přesná varianta:</strong> katalogové číslo, odpovídající návod a všechny součásti dodávky. U P4003 zejména potvrzení povoleného sestavení.</li>
+          <li><strong>Prostor:</strong> celková šířka a hloubka včetně nohou, nejširšího místa područek a rozměrů v nastavené výšce. U P4003 údaj o celkovém půdorysu v načtené tabulce chybí.</li>
+          <li><strong>Opory a nastavení:</strong> skutečný rozsah výšky sedu, deklarovaná nosnost přesné varianty a podmínky používání područek podle návodu. U P4947 potvrďte rozdílné katalogové údaje; u P4948 způsob zajištění skládací konstrukce.</li>
+          <li><strong>Úplná cena a předání:</strong> dostupnost konkrétního kusu, dodání, případná montáž a náklady při vrácení. Pokud je židle potřeba bezodkladně, nejprve potvrďte bezpečnou dostupnou alternativu, nikoli odhad termínu.</li>
+        </ol>
+        <details class="zp-faq">
+          <summary>Vzor dotazu na prodejce (bez osobních a zdravotních údajů)</summary>
+          <div class="zp-system-empty"><p>Dobrý den, zvažuji sprchovací židli [katalogové číslo]. Prosím o potvrzení přesné varianty, celkové šířky a hloubky v nastavené výšce, rozsahu výšky sedu, nosnosti, návodu a součástí dodávky. Jaký je potvrzený termín dodání a celková cena včetně dopravy? Jaké jsou podmínky vrácení, pokud rozměr nevyhovuje? Děkuji.</p><p>Dotaz si můžete zkopírovat nebo použít při telefonátu. Zápraží jej nikam neodesílá ani neukládá.</p></div>
+        </details>
+        <p><strong>Co dál:</strong> až máte potřebné údaje, pokračujte <a class="zp-text-link" href="#poradce-sprchovaci-zidle">poradcem a kontrolou konkrétního výrobku</a>. Pokud je nejistý přesun nebo stabilita podkladu, nejprve odborné posouzení. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchova-zidle-maly-kout-80x80/#sedm-mereni-sprchy' ) ); ?>">Připravit rozměry malého koutu</a> · <a class="zp-text-link" href="#pujceni-sprchovaci-zidle">Ověřit vhodnou zápůjčku</a>.</p>
+      </div>
       <h3>Kdy pozastavit porovnávání ceny?</h3>
       <ul class="zp-checklist">
         <li><strong>Opory:</strong> pokud člověk potřebuje oporu rukama při přesunu, nepovažujte výrobek bez potvrzené funkce madel za rovnocenný.</li>

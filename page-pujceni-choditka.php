@@ -27,6 +27,7 @@ get_header();
         <a class="zp-text-link" href="#pujcovna-noano">NOANO: další tři možnosti pronájmu</a>
         <a class="zp-text-link" href="#rozpocet-pujceni-choditka"><?php echo $zp_rental_is_fresh ? 'Spočítat orientační půjčovné' : 'Proč nyní nelze přepočítat starší ceny'; ?></a>
         <a class="zp-text-link" href="#porovnani-koupe-a-pujceni">Porovnat koupi a půjčení</a>
+        <a class="zp-text-link" href="#modelovy-rozpocet-choditka">Příklad rozpočtu na 1, 3 a 6 měsíců</a>
         <a class="zp-text-link" href="#pujcovne-a-epoukaz">Kdy se vrací půjčovné</a>
         <a class="zp-text-link" href="#zp-otazky-pujcovna">Připravit telefonát do půjčovny</a>
         <button type="button" class="zp-link-btn zp-paper-print-button" data-zp-paper-print hidden>Vytisknout otázky pro půjčovnu</button>
@@ -268,6 +269,29 @@ get_header();
         <div id="zp-walker-cost-result" class="zp-rental-budget-result" role="status" aria-live="polite" aria-atomic="true"></div>
       </form>
       <noscript><p class="zp-disclaimer">Bez JavaScriptu vynásobte měsíční sazbu počtem měsíců a přičtěte všechny nevratné poplatky. Vratnou kauci držte odděleně: zvyšuje potřebnou hotovost, ale při plném vrácení není nákladem.</p></noscript>
+      <div class="zp-panel" id="modelovy-rozpocet-choditka" aria-labelledby="modelovy-rozpocet-choditka-nadpis">
+        <h3 id="modelovy-rozpocet-choditka-nadpis">Modelový příklad: proč nejlevnější půjčovné nemusí znamenat nejlevnější řešení</h3>
+        <p>Uvažujme rodinu, která má bezpečně vybraný konkrétní typ chodítka a dostala dvě srovnatelné nabídky. Pro snadné přepočítání použijeme ilustrační cenu koupě 2 400 Kč včetně dopravy, měsíční půjčovné 400 Kč, celkem 300 Kč nevratných poplatků a vratnou kauci 500 Kč. Částky jsou vymyšlené pro výuku výpočtu, nejsou nabídkou konkrétní půjčovny ani doporučením modelu.</p>
+        <div class="zp-decision-grid">
+          <article class="zp-decision-card">
+            <h4>1 měsíc – krátkodobá potřeba</h4>
+            <p><strong>Půjčení 700 Kč</strong> po vrácení celé kauce; celkem 1 200 Kč včetně kauce za celé období. Koupě 2 400 Kč. Rozdíl nákladů 1 700 Kč ve prospěch půjčení.</p>
+            <p>Ověřte minimální dobu zápůjčky a zda do termínu potřeby stihnete převzetí i bezpečné nastavení. Kratší skutečné používání nemusí snížit smluvní cenu.</p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>3 měsíce – nejistá délka potřeby</h4>
+            <p><strong>Půjčení 1 500 Kč</strong> po vrácení kauce; celkem 2 000 Kč včetně kauce za celé období. Koupě 2 400 Kč. Rozdíl nákladů 900 Kč.</p>
+            <p>Zeptejte se na podmínky prodloužení, změnu sazby a poplatek za odvoz. Pokud se potřeby člověka změní, nepočítejte automaticky s tím, že stále vyhovuje původní pomůcka.</p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>6 měsíců – delší používání</h4>
+            <p><strong>Půjčení 2 700 Kč</strong> po vrácení kauce; celkem 3 200 Kč včetně kauce za celé období. Koupě 2 400 Kč. V tomto příkladu je koupě o 300 Kč levnější.</p>
+            <p>Ujasněte si odpovědnost za servis a případnou náhradu při závadě. Ani finanční výhoda koupě nezaručuje vhodnost konkrétního výrobku.</p>
+          </article>
+        </div>
+        <p><strong>Jak příklad použít:</strong> zadejte do kalkulačky výše vlastní nabídky. Oddělte peníze vázané v kauci od konečného nákladu; u průběžných plateb neznamená součet za celé období částku splatnou při převzetí. Při proměnlivých denních sazbách si vyžádejte celkovou cenu za skutečné období, místo abyste ji odhadovali z reklamního „od“.</p>
+        <p>Máte-li bezpečně vybranou konstrukci a dlouhodobá koupě dává smysl, porovnejte <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">chodítka do bytu</a> nebo <a class="zp-text-link" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">rollátory pro venkovní chůzi</a> ve stávajícím poradci. Pokud připadá v úvahu úhrada, <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">ověřte ePoukaz před přímým nákupem</a>.</p>
+      </div>
       <p class="zp-muted-copy"><strong>Co výpočet předpokládá:</strong> stejnou měsíční sazbu po celou dobu, celou vratnou kauci zpět a všechny nevratné poplatky zahrnuté v zadání. Nezapočítává budoucí servis, prodej použité pomůcky, slevy ani případnou úhradu pojišťovnou. Pokud se podmínky liší, vyžádejte si celkovou nabídku. Levnější možnost nemusí být vhodnější ani bezpečnější.</p>
       <div class="zp-hero-actions">
         <a class="zp-btn" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/#poradce' ) ); ?>">Prověřit typ pomůcky před koupí</a>

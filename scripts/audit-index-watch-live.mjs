@@ -155,6 +155,8 @@ export function selectIndexWatchScope(event,sourceRelease,readiness){
   // Exact accepted predecessor; service links do not change canonical/robots policy.
   if(event==="pull_request"&&sourceRelease==="0.8.262"&&readiness.release==="0.8.261")
     return {release:"0.8.261",mode:"predeploy_verified_261_only"};
+  if(event==="pull_request"&&sourceRelease==="0.8.263"&&readiness.release==="0.8.262")
+    return {release:"0.8.262",mode:"predeploy_verified_262_only"};
   throw Error("INDEX_LIVE_RELEASE_INTEGRITY_MISMATCH");
 }
 async function fetchReadiness(fetcher){

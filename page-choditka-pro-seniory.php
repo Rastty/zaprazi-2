@@ -206,21 +206,21 @@ get_header();
           <h3>BESCO WA17</h3>
           <p><strong>1 890 Kč</strong> · historický katalogový příklad</p>
           <p>RehabilitačníPomůcky.cz, výpis čtený 29. 11. 2026. Celková šířka příkladu 59 cm. Rozhoduje schopnost bezpečně nadzvedávat rám; pokud není potvrzena, nepřejděte přímo k nákupu.</p>
-          <a class="zp-link-btn" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Ověřit typ a nabídku WA17</a>
+          <a class="zp-link-btn" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Ověřit typ a nabídku WA17</a>
         </article>
         <article class="zp-walker-compare-card">
           <p class="zp-kicker">Dvě přední kola</p>
           <h3>BESCO WA21</h3>
           <p><strong>1 990 Kč</strong> · historický katalogový příklad</p>
           <p>RehabilitačníPomůcky.cz, starší výpis čtený 29. 11. 2026. Celková šířka příkladu 60 cm. Vyžaduje bezpečné vedení rámu a vhodný povrch; rozdíl ceny 100 Kč vůči WA17 není rozhodovací kritérium o vhodnosti.</p>
-          <a class="zp-link-btn" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Ověřit typ a nabídku WA21</a>
+          <a class="zp-link-btn" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Ověřit typ a nabídku WA21</a>
         </article>
         <article class="zp-walker-compare-card">
           <p class="zp-kicker">Čtyři kola s brzdami</p>
           <h3>MEYRA Ideal 3061982</h3>
           <p><strong>3 408 / 3 899 Kč</strong> · dva historické katalogové údaje</p>
           <p>Výrobní katalog a Lékárna.cz, starší výpisy čtené 29. 11. 2026. U lékárny je třeba potvrdit přesně dodávanou variantu a rozporné rozměry. Bez potvrzeného bezpečného ovládání brzd model nevybírejte.</p>
-          <a class="zp-link-btn" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">Prověřit rollátor a nabídku</a>
+          <a class="zp-link-btn" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">Prověřit rollátor a nabídku</a>
         </article>
       </div>
       <p class="zp-muted-copy">Ceny včetně DPH jsou historické katalogové údaje převzaté z podrobného srovnání <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#zp-besco-comparison-title' ) ); ?>">WA17 a WA21</a> a <a class="zp-text-link" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#cena-rollatoru-meyra' ) ); ?>">MEYRA Ideal a Rollator 2</a>. Zásadní jsou původní data a omezení zdrojů; dnešní cenu, sklad a dopravu potvrzuje prodejce. Nejde o výši doplatku na ePoukaz.</p>

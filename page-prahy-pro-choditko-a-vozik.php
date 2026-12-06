@@ -5,7 +5,7 @@ Template Name: Zápraží — Práh pro chodítko a vozík
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Bariéry v bytě · Praktický návod</p>

@@ -10,7 +10,7 @@ $zp_rental_is_fresh = $zp_rental_today <= $zp_rental_fresh_through;
 
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Půjčení pomůcky</p>

@@ -5,7 +5,7 @@ Template Name: Zápraží — Rampa na jeden schod
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero" tabindex="-1">
   <section class="zp-hero"><div class="zp-wrap">
     <p class="zp-kicker">Zápraží · Vstup do domu · Rampa</p>
     <h1>Nájezdová rampa na jeden schod: jak zjistit délku, sklon a vhodné řešení?</h1>

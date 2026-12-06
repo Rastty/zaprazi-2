@@ -806,3 +806,9 @@ a{color:inherit}
 #zp-mobility-result .zp-acquisition-summary>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 #zp-mobility-result .zp-acquisition-summary>div>article{min-width:0;padding:16px;border:1px solid var(--zp-line);border-radius:12px;background:var(--zp-paper)}
 @media(max-width:540px){.zp-mobility-result-jump{display:grid;grid-template-columns:minmax(0,1fr)}#zp-mobility-result .zp-acquisition-summary>div{grid-template-columns:minmax(0,1fr)}}
+
+/* 0.8.264 editorial: readable headings in long-form decision guides.
+ * Scope to the revised single-column heroes and new editorial sections. */
+.zp-editorial-long-hero .zp-hero h1{max-width:22ch;font-size:clamp(2.35rem,4.6vw,4.5rem);line-height:1.04}
+#ceny-choditek .zp-section-title,#priklad-mereni-choditka .zp-section-title,#nabidka-upravy-prahu .zp-section-title,#nakup-rampy-rozhodnuti .zp-section-title{max-width:29ch;font-size:clamp(1.85rem,3.2vw,3rem);line-height:1.12}
+@media(max-width:600px){.zp-editorial-long-hero .zp-hero h1{font-size:clamp(2.15rem,8vw,2.7rem);max-width:100%}.zp-editorial-long-hero .zp-hero .zp-text-link{min-height:44px;display:inline-flex;align-items:center}}

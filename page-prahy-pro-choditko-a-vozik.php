@@ -16,6 +16,8 @@ get_header();
         <a class="zp-text-link" href="#reseni-prahu">Které řešení dává smysl?</a>
         <a class="zp-text-link" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Chodítko doma: ověřit vhodný typ v poradci</a>
         <a class="zp-text-link" href="#srovnani-klinu-na-prah">Šest variant a ceny</a>
+        <a class="zp-text-link" href="#schema-mereni-prahu">Názorné schéma měření</a>
+        <a class="zp-text-link" href="#nabidka-upravy-prahu">Připravit cenovou nabídku</a>
         <a class="zp-text-link" href="#pracovni-list-prahy">Seznam pro rodinu</a>
       </div>
       <p class="zp-muted-copy">Praktická reference · zpracováno 26. 10. 2026 · katalogové srovnání doplněno 29. 11. 2026 · bez zadávání zdravotních údajů. Nejde o stavební posudek, individuální rehabilitační doporučení ani projekt rampy.</p>
@@ -52,6 +54,20 @@ get_header();
       <p class="zp-kicker">Pracovní postup · bez nákupu</p>
       <h2 class="zp-section-title">Sedm měření a kontrol, které mají přednost před cenou rampy.</h2>
       <p>Potřebujete metr, papír a ideálně fotografii otevřených dveří <strong>bez člověka na fotografii</strong>. Neprovádějte rizikové zkoušky chůze ani jízdy na prahu. Zaznamenejte si skutečné rozměry při otevřeném křídle, nikoli jen rozměr dveří z katalogu.</p>
+      <figure id="schema-mereni-prahu" class="zp-panel" style="margin:1.5rem 0" aria-labelledby="zp-threshold-caption">
+        <svg viewBox="0 0 640 260" width="640" height="260" style="display:block;width:100%;height:auto;max-width:640px;margin:auto" role="img" aria-labelledby="zp-threshold-svg-title zp-threshold-svg-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="zp-threshold-svg-title">Jak zaznamenat rozměry prahu z obou stran</title>
+          <desc id="zp-threshold-svg-desc">Boční schéma: levá podlaha je níže než pravá, mezi nimi je práh. A a B označují rozdílné výšky prahu vůči podlahám, C a D volnou délku před a za ním. Schéma není v měřítku.</desc>
+          <rect x="8" y="8" width="624" height="244" rx="16" fill="#f3f5ef"/>
+          <path d="M25 168 H264 V78 H376 V130 H615 V200 H25 Z" fill="#cbd5cc" stroke="#344b42" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M264 78 H376" stroke="#344b42" stroke-width="6" stroke-linecap="round"/>
+          <g fill="none" stroke="#31594c" stroke-width="2.5" stroke-dasharray="5 5"><path d="M206 78 H264 M206 168 H264 M376 78 H435 M376 130 H435"/></g>
+          <g stroke="#31594c" stroke-width="3" fill="none"><path d="M212 80 V166 M205 89 L212 80 L219 89 M205 157 L212 166 L219 157 M428 80 V128 M421 89 L428 80 L435 89 M421 119 L428 128 L435 119"/><path d="M35 221 H259 M44 214 L35 221 L44 228 M250 214 L259 221 L250 228 M381 221 H605 M390 214 L381 221 L390 228 M596 214 L605 221 L596 228"/></g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-weight="700" font-size="25"><text x="185" y="132">A</text><text x="445" y="113">B</text><text x="137" y="246">C</text><text x="485" y="246">D</text></g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="21"><text x="38" y="158">Podlaha 1</text><text x="475" y="120">Podlaha 2</text><text x="285" y="61">Práh</text></g>
+        </svg>
+        <figcaption id="zp-threshold-caption"><strong>Boční pohled na práh:</strong> A a B = výška horní hrany vůči každé podlaze, C a D = volná vodorovná délka na každé straně. Dále samostatně změřte nejužší průchod při otevřených dveřích. Vlastní schematická ilustrace, není v měřítku a neurčuje rozměry ani bezpečný sklon rampy.</figcaption>
+      </figure>
       <div class="zp-check-grid">
         <div><span>01</span><strong>Výška z obou stran</strong><p>Změřte rozdíl horní hrany prahu vůči podlaze před ním a za ním. Venku mohou být úrovně a povrchy odlišné; jeden údaj „práh 3 cm“ neříká vše.</p></div>
         <div><span>02</span><strong>Skutečná volná šířka</strong><p>Změřte otvor s otevřenými dveřmi mezi překážkami. Křídlo, panty, zárubeň a klika mohou ubrat místo; pro vozík posuzujte i zatáčení.</p></div>
@@ -169,6 +185,41 @@ get_header();
       <p>Příklad: výška prahu je 3 cm z jedné strany a 2,5 cm z druhé. U dveří je navíc místo jen 18 cm před překážkou. Katalogová délka 20 nebo 21 cm již v tomto modelovém prostoru vyvolá otázku, zda se výrobek vůbec vejde; délka sama nezaručuje ani nevyvrací bezpečné použití. Pokud by klín zasahoval do otevřených dveří nebo do potřebného místa pro zastavení, proberte jiné řešení s odborníkem.</p>
       <p>Nechte potvrdit, zda lze klín stabilně umístit na danou podlahu, zda neomezí zavírání a zda konkrétní pomůcka zvládne nájezd a sjezd. U chodítka zůstává rozhodující bezpečné vedení rámu a opora při chůzi. Při neověřeném způsobu přesunu nezkoušejte přejezd s člověkem.</p>
       <p><a class="zp-btn" href="#pracovni-list-prahy">Připravit rozměry pro dodavatele</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#vypocet-sklonu-rampy' ) ); ?>">Když jde o jeden schod, porovnat geometrii rampy</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#srovnani-ramp-na-schod' ) ); ?>">Pět příkladů delších nájezdových ramp</a></p>
+    </div>
+  </section>
+
+  <section id="nabidka-upravy-prahu" class="zp-section zp-section-soft" aria-labelledby="zp-threshold-quote-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Rozměry → technické posouzení → skutečná cena</p>
+      <h2 id="zp-threshold-quote-title" class="zp-section-title">Jak získat srovnatelné cenové nabídky na nájezd přes práh?</h2>
+      <p class="zp-guide-quick-answer"><strong>Nejdřív rozhodněte, co má být součástí dodávky.</strong> Samotný gumový klín, oboustranný můstek a úprava dveřního vstupu nejsou totožné služby. Katalogová cena pomůcky neříká, zda vyřeší celý průchod ani kolik bude stát její bezpečná instalace. Následující příklady pomohou rodině připravit stejné zadání pro více dodavatelů, nikoli vybrat výrobek pouze podle ceny.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>Situace A: koupelnový práh a rozdílná výška podlah</h3>
+          <p>Rodina naměřila například 3 cm z chodby a 1 cm z koupelny. Do poptávky patří oba údaje, skutečná šířka otevřeného průchodu, materiál podlah a fotografie prázdného vstupu. Je potřeba zjistit, zda by navržené řešení neomezilo otevírání dveří a zda je použitelné v mokrém prostředí.</p>
+          <p>Vyžádejte si potvrzení přesné varianty a způsobu zajištění. Jeden klín vybraný podle vyšší strany sám o sobě neřeší nižší stranu ani bezpečný přesun. Pokud odborník zjistí, že je vhodnější stavební srovnání přechodu, má mít tato možnost přednost před nákupem pomůcky.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>Situace B: vchod, kde se dveře otevírají přes překážku</h3>
+          <p>V modelovém příkladu je před prahem místo 25 cm, ale část zabere dveřní křídlo. Změřte půdorys při skutečném otevření i zavření a popište, jak se řeší zámek, těsnění a déšť. Výrobek, jehož celková délka je 20 cm, se matematicky vejde do 25 cm, přesto nemusí zůstat prostor pro bezpečný pohyb nebo dovření.</p>
+          <p>Dodavatel by měl vysvětlit, zda zamýšlený výrobek může zůstat na místě trvale, nebo se musí ukládat stranou. Zvažte, kdo jej dokáže bezpečně obsluhovat a zda se tím nevytváří překážka pro ostatní obyvatele.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>Situace C: pravidelná cesta s vozíkem nebo rollátorem</h3>
+          <p>Neomezujte poptávku na šířku samotného rámu. Připojte přesný model a technický návod pomůcky, skutečný průchod, místo pro zastavení a způsob používání. Při nejasném ovládání, nosnosti, stabilitě nebo nutnosti fyzické pomoci je nejprve potřeba odborné posouzení. Nepotvrzujte výběr jen proto, že má rampa vysokou katalogovou nosnost.</p>
+          <p>Pokud je nejistá samotná pomůcka, využijte <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">porovnání typů chodítek</a> nebo <a class="zp-text-link" href="<?php echo esc_url( home_url( '/projede-invalidni-vozik-dvermi/' ) ); ?>">měření průjezdnosti vozíku</a>. Změna prostředí a výběr pomůcky jsou dvě rozdílná rozhodnutí.</p>
+        </article>
+      </div>
+      <h3>Porovnejte úplnou cenu, ne pouze částku v e-shopu</h3>
+      <p><strong>Ilustrační výpočet, nikoli skutečné cenové nabídky:</strong> nabídka A má cenu výrobku 950 Kč, dopravu 150 Kč a odbornou montáž za 600 Kč; celkem 1 700 Kč. Nabídka B má cenu výrobku 1 300 Kč, dopravu 100 Kč a již zahrnutou montáž; celkem 1 400 Kč. Rozdíl činí 300 Kč, přestože druhý výrobek je sám o sobě dražší. Příklad neříká, že uvedené výrobky mají shodnou funkci nebo že montáž za tuto cenu existuje. Srovnávejte pouze dvě technicky potvrzená, bezpečná a rovnocenná řešení.</p>
+      <p>Vyjasněte si také náklady na zaměření, demontáž, případnou úpravu podlahy, servis a vrácení. Pokud montáž není potřebná, nezapočítejte ji automaticky; pokud je nutná, nevynechávejte ji. Cena nedokládá bezpečnou použitelnost. U stavební úpravy chtějte zvlášť popsaný rozsah prací a výsledný stav vstupu.</p>
+      <div class="zp-panel">
+        <h3>Vzor poptávky pro dodavatele</h3>
+        <p>Dobrý den, řešíme průchod přes dveřní práh. Výška z obou stran je A: … cm a B: … cm, volná délka C: … cm a D: … cm a nejmenší průchozí šířka … cm. Podlaha je …, dveře se otevírají …, pomůcka má označení …. Prosím o potvrzení, zda je možné navrhnout řešení pro tuto kombinaci, jaké údaje nebo odborné posouzení ještě potřebujete, jaký je přesný typ výrobku, návod, způsob upevnění, úplná cena a podmínky vrácení. Pokud nejde bezpečně posoudit na dálku, prosím o možnost zaměření.</p>
+        <p>Text si zkopírujte do vlastního e-mailu nebo vezměte na osobní konzultaci. Nevkládejte zdravotní údaje ani osobní fotografie do cenové poptávky, pokud nejsou pro konkrétní odbornou službu nezbytné. Zápraží tuto poptávku nikam neposílá.</p>
+      </div>
+      <p><a class="zp-btn" href="#pracovni-list-prahy">Připravit měřicí seznam</a> · <a class="zp-text-link" href="#srovnani-klinu-na-prah">Zpět ke srovnání katalogových variant</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/najezdova-rampa-na-jeden-schod/#mereni-rampy-schod' ) ); ?>">Jde-li o schod, přejít na průvodce rampou</a></p>
+      <p class="zp-muted-copy">Příklady rozvíjejí výše uvedený postup měření a doložené zdroje, nepřidávají nová tvrzení o parametrech, dostupnosti ani úhradě. Katalogové nabídky v tomto článku nejsou ověřené affiliate nabídky; případné obchodní doporučení vyžaduje samostatné potvrzení vhodnosti a partnerství.</p>
     </div>
   </section>
 

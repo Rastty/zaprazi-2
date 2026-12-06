@@ -15,7 +15,7 @@ const xmlFor=dates=>"<urlset>"+Object.entries(dates).map(([slug,date])=>
 test("Rollator predecessor dates and latest merged editorial evidence are distinct",()=>{
   assert.equal(PREDEPLOY_250_MATERIAL_DATES[path],"2026-11-20");
   assert.equal(PREDEPLOY_258_MATERIAL_DATES[path],"2026-11-27");
-  assert.equal(SOURCE_DATES[path],"2026-11-29");
+  assert.equal(SOURCE_DATES[path],"2026-12-06");
   assert.equal(PREDEPLOY_242_MATERIAL_DATES[path],"2026-11-10");
   assert.deepEqual(Object.keys(PREDEPLOY_258_MATERIAL_DATES).filter(p=>!["/madlo-k-wc-pro-seniory/","/sedatko-do-vany-pro-seniory/","/prevoz-seniora-k-lekari/","/oblekani-ponozek-a-kalhot-bez-ohybani/","/vstavani-z-kresla-pro-seniora/"].includes(p)),Object.keys(PREDEPLOY_242_MATERIAL_DATES));
   assert.deepEqual(edits.changes.filter(change=>change.path===path),[{
@@ -30,7 +30,7 @@ test("old live sitemap is valid only as a predeploy predecessor",()=>{
   assert.equal(assertMaterialLastmod(old,"2026-11-20",PREDEPLOY_242_MATERIAL_DATES).lastmodsVerified,12);
   assert.throws(()=>assertMaterialLastmod(old,"2026-11-20",SOURCE_DATES),
     /SITEMAP_MISSING_OR_DUPLICATE_PAGE|SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
-  assert.equal(assertMaterialLastmod(updated,"2026-11-30",SOURCE_DATES).lastmodsVerified,25);
+  assert.equal(assertMaterialLastmod(updated,"2026-12-06",SOURCE_DATES).lastmodsVerified,25);
   assert.throws(()=>assertMaterialLastmod(updated,"2026-11-19",SOURCE_DATES),
     /SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
 });

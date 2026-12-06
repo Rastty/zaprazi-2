@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 const page=readFileSync(new URL("../page-choditko-do-bytu-pro-seniory.php",import.meta.url),"utf8");
 test("indoor walker has four safe next-step branches and a useful measurement worksheet",()=>{
- const start=page.indexOf('id="rozhodnuti-choditko-byt"'),end=page.indexOf('data-zp-context-links="indoor-walker-acquisition"',start);
+ const start=page.indexOf('id="rozhodnuti-choditko-byt"'),end=page.indexOf('id="vraceni-choditka"',start);
  assert.ok(start>=0 && end>start);
  const block=page.slice(start,end);
  assert.equal((block.match(/<article class="zp-decision-card">/g)||[]).length,4);

@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_262 */
+/* ZP_RELEASE_0_8_263 */
 /*
 Template Name: Zápraží — Chodítka pro seniory
 */
@@ -206,6 +206,7 @@ get_header();
           <p><a class="zp-text-link zp-text-link-light" href="<?php echo esc_url( home_url( '/#poradce' ) ); ?>">Nejdřív ověřit vhodný typ v poradci</a></p>
           <p><a class="zp-text-link zp-text-link-light" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#co-zmerit' ) ); ?>">Připravit měření před výběrem modelu</a></p>
           <p><a class="zp-text-link zp-text-link-light" href="#choditko-z-bazaru">Zvažujete chodítko z bazaru? Co prověřit</a></p>
+          <p><a class="zp-text-link zp-text-link-light" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#vraceni-choditka' ) ); ?>">Nákup přes internet: co když chodítko nevyhovuje?</a></p>
         </article>
         <article>
           <h3>Půjčit</h3>

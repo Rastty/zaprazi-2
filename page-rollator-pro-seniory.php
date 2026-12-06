@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_262 */
+/* ZP_RELEASE_0_8_263 */
 /*
 Template Name: Zápraží — Rollátor pro seniory
 */
@@ -226,6 +226,15 @@ get_header();
         <h3>Rozdíl 491 Kč: jak srovnat úplné náklady?</h3>
         <p>Mezi historickou cenou výrobce 3 408 Kč a uvedenou cenou lékárny 3 899 Kč je rozdíl 491 Kč. Ten ještě není dosažitelnou úsporou: nejprve potvrďte stejnou dodanou variantu, úplnou cenu včetně dopravy, možnost seřízení a podmínky vrácení. Nárok na úhradu a případný doplatek prověřte samostatně před platbou.</p>
         <p>Při krátkodobé potřebě může dávat smysl půjčení: modelový pronájem za 600 Kč měsíčně znamená za tři měsíce 1 800 Kč bez dopravy a dalších poplatků. Vratná kauce zvyšuje počáteční výdaj, ale při plném vrácení není nákladem. Nejde o potvrzení, že půjčovna nabízí stejný model.</p>
+        <div id="pred-objednanim-rollatoru" class="zp-system-empty">
+          <h3>Před zaplacením rollátoru si potvrďte tři údaje</h3>
+          <ol class="zp-checklist">
+            <li><strong>Přesná varianta a návod:</strong> vyžádejte katalogové číslo a potvrzení rozměrů skutečně dodávaného kusu. <a class="zp-text-link" href="#zp-meyra-varianty-nadpis">Porovnat varianty MEYRA</a>.</li>
+            <li><strong>Bezpečné ovládání:</strong> ověřte, že člověk zvládá provozní i parkovací brzdu; při nejistotě nejprve odborné posouzení. <a class="zp-text-link" href="#poradce-rollator">Pokračovat v poradci</a>.</li>
+            <li><strong>Úplná cena a podmínky vrácení:</strong> předem zjistěte cenu doručení, případného seřízení a zpětné přepravy. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#vraceni-choditka' ) ); ?>">Postup při nevhodném nákupu</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#vraceni-choditka-obchodnici' ) ); ?>">Vrácení nebo reklamace u prodejce</a>.</li>
+          </ol>
+          <p>Neobjednávejte na základě ceny, pokud bezpečné používání či dodávaná varianta nejsou potvrzené.</p>
+        </div>
         <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Porovnat půjčení a koupi v kalkulačce</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Prověřit úhradu před objednáním</a></p>
       </div>
       <p class="zp-disclaimer">Při nejistém ovládání brzd, potřebě fyzické pomoci nebo nepotvrzených rozměrech neobjednávejte na základě ceny. Konkrétní nabídky zůstávají podmíněné bezpečnostními kontrolami stávajícího poradce.</p>
@@ -277,6 +286,7 @@ get_header();
   <section class="zp-section">
     <div class="zp-wrap zp-faq">
       <h2 class="zp-section-title">Časté otázky</h2>
+      <p>Objednaný rollátor rozměrově nebo funkčně nevyhovuje? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#vraceni-choditka' ) ); ?>">Jak řešit nevhodný nákup, vrácení a reklamaci chodítka</a>. Stejná obecná spotřebitelská pravidla platí i pro běžný nákup rollátoru přes internet; výjimky a podmínky ověřte u skutečného prodávajícího.</p>
       <p>Máte už pomůcku doma, ale nevyhovuje? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">Jak řešit servis, nastavení nebo výměnu chodítka</a>.</p>
       <details><summary>Jak poznat, že je rollátor vhodnější než chodítko bez brzd?</summary><p>Rollátor je určený pro plynulejší pohyb po kolečkách a typicky pro použití venku nebo doma i venku. Podmínkou je bezpečné ovládání ručních brzd.</p></details>
       <details><summary>Musí mít rollátor sedátko?</summary><p>Nemusí, ale sedátko je praktické pro člověka, který při delší chůzi potřebuje odpočívat. Při usedání musí být brzdy podle návodu bezpečně zajištěné.</p></details>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-06",
   "metrics": {
     "organic_clicks_28d": 22,
     "organic_impressions_28d": 1896,
@@ -37,12 +37,12 @@
   "nodes": {
     "safety_qa": {
       "status": "verified",
-      "verifiedRelease": "0.8.261",
-      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/46486702731"
+      "verifiedRelease": "0.8.262",
+      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/47650324438"
     },
     "affiliate_audit": {
       "status": "in_progress",
-      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/41831911404"
+      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/47629835869"
     },
     "measurement": {
       "status": "in_progress",

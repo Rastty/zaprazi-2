@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_262 */
+/* ZP_RELEASE_0_8_263 */
 /*
 Template Name: Zápraží — Práh pro chodítko a vozík
 */

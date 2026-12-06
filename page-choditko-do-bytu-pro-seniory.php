@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_262 */
+/* ZP_RELEASE_0_8_263 */
 /*
 Template Name: Zápraží — Chodítko do bytu pro seniory
 */
@@ -12,7 +12,11 @@ get_header();
       <h1>Chodítko do bytu pro seniory: čtyřbodové, nebo dvoukolové?</h1>
       <p class="zp-lead">Nejdůležitější rozdíl není značka, ale způsob používání. Čtyřbodové chodítko se při kroku lehce nadzvedává. Dvoukolové se posouvá po předních kolečkách a zadní nohy zůstávají opěrné.</p>
       <a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit vhodný typ v poradci</a>
-      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#srovnani-wa17-wa21">WA17 vs. WA21: rozměry a ceny</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
+      <nav aria-label="Další kroky při výběru chodítka">
+        <p class="zp-muted-copy"><strong>Vybírám nové chodítko:</strong> <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#srovnani-wa17-wa21">WA17 vs. WA21: rozměry a ceny</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a></p>
+        <p class="zp-muted-copy"><strong>Chodítko už mám:</strong> <a class="zp-text-link" href="#vraceni-choditka">Co když chodítko nevyhovuje?</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#servis-choditek' ) ); ?>">Kde řešit závadu nebo opravu</a>.</p>
+        <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
+      </nav>
     </div>
   </section>
 
@@ -105,6 +109,15 @@ get_header();
         <h3>Rozdíl 100 Kč, ale jiný způsob používání</h3>
         <p>WA21 je v uvedeném cenovém příkladu o 100 Kč dražší, o 1 cm širší, o 3 cm hlubší a podle návodů o 0,5 kg těžší. Oba mají vnitřní šířku 43 cm. Tato čísla umožňují porovnat prostor a manipulaci, ne určit bezpečnější variantu bez posouzení člověka. Při nejisté chůzi nebo potřebě fyzické pomoci model neobjednávejte na základě srovnání.</p>
         <p>Jestli má být chodítko potřeba jen několik týdnů, porovnejte úplné náklady na vhodnou zápůjčku s koupí včetně dopravy a vratné kauce. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Přejít na příklady půjčoven a kalkulačku nákladů</a>. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#pujcovna-noano' ) ); ?>">Další tři příklady pronájmu u NOANO</a>.</p>
+        <div id="pred-objednanim-wa17-wa21" class="zp-system-empty" aria-labelledby="pred-objednanim-wa17-wa21-nadpis">
+          <h3 id="pred-objednanim-wa17-wa21-nadpis">Před objednáním: tři věci, které mohou ušetřit další nákup</h3>
+          <ol class="zp-checklist">
+            <li><strong>Ověřit typ opory:</strong> pokud není bezpečný způsob chůze jasný, pokračujte nejdřív v poradci a odborném posouzení. Rozdíl ceny nerozhoduje o vhodnosti.</li>
+            <li><strong>Potvrdit přesný kus:</strong> podle modelu a EAN vyžádejte od prodejce celkovou šířku, rozsah nastavení a dostupnost návodu. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#poptavka-choditka' ) ); ?>">Použít připravený dotaz na prodejce</a>.</li>
+            <li><strong>Znát úplné náklady:</strong> potvrďte cenu včetně dopravy, možnost seřízení a postup při nevhodných rozměrech. <a class="zp-text-link" href="#vraceni-choditka">Podmínky vrácení, reklamace a modelový výpočet</a>.</li>
+          </ol>
+          <p>Neznáte-li vhodný typ nebo skutečný průchod, není potřeba objednávat hned. <a class="zp-text-link" href="#poradce-choditko-byt">Pokračovat bezpečnostním poradcem</a> nebo <a class="zp-text-link" href="#zp-pruchod-choditko-byt">ověřit úzké dveře</a>.</p>
+        </div>
         <p><strong>Po srovnání:</strong> pokračujte v poradci. Konkrétní možnost pořízení se zpřístupní až po splnění potřebných kontrol. Pokud některý údaj neznáte, nechte jej ověřit; nabídku není nutné odemykat za každou cenu.</p>
       </div>
       <p class="zp-muted-copy" data-zp-besco-weight-sources="WA17,WA21"><strong>Odkud pochází hmotnost chodítek:</strong> U WA17 uvádí návod BESCO 2,3 kg, u WA21 2,8 kg. Obchod má současně v obecném poli „Hmotnost“ hodnoty 2,2 a 2,7 kg, ale v podrobnějším poli „Hmotnost chodítka“ uvádí stejně jako návody 2,3 a 2,8 kg. Pro naše srovnání používáme hodnoty z návodů; pokud je hmotnost rozhodující pro zvedání nebo převoz, ověřte si konkrétní provedení před pořízením. <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_ctyrbodove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA17 (PDF)</a> · <a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/user/related_files/besco_skladaci_choditko_dvoukolove.pdf" target="_blank" rel="noopener noreferrer">Návod BESCO WA21 (PDF)</a>. <small>Podklady porovnány 3. 11. 2026.</small></p>
@@ -192,6 +205,86 @@ get_header();
     </div>
   </section>
 
+  <section id="vraceni-choditka" class="zp-section" aria-labelledby="vraceni-choditka-nadpis">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Bezpečný nákup · před objednáním</p>
+      <h2 id="vraceni-choditka-nadpis" class="zp-section-title">Co když objednané chodítko do bytu nevyhovuje?</h2>
+      <nav class="zp-hero-actions" aria-label="Rychlá navigace k vrácení chodítka">
+        <a class="zp-text-link" href="#pred-objednanim-wa17-wa21">Ještě jsem nenakoupil</a>
+        <a class="zp-text-link" href="#modelovy-priklad-vraceni">Kolik může stát vrácení</a>
+        <a class="zp-text-link" href="#vraceni-choditka-obchodnici">Kam se obrátit po nákupu</a>
+      </nav>
+      <p><strong>Nejlepší je ověřit vhodný typ a skutečné rozměry ještě před zaplacením.</strong> Pokud si nejste jistí bezpečným ovládáním, neobjednávejte chodítko jen s tím, že ho později vrátíte. Domluvte odborné posouzení a možnost vyzkoušení vhodného typu v prodejně nebo zápůjčku.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>1. Před nákupem: potvrdit podmínky</h3>
+          <p>U prodejce si písemně ověřte přesné označení modelu, rozměry rozloženého rámu, možnost odborného nastavení, adresu pro vrácení a odhad nákladů na zpětnou dopravu. Zeptejte se, zda má konkrétní zboží zvláštní podmínky kvůli úpravě na míru nebo hygienicky zapečetěnému obalu.</p>
+          <p><a class="zp-text-link" href="#zp-pruchod-choditko-byt">Nejdřív změřit skutečný průchod</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/' ) ); ?>">Porovnat s půjčením</a></p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>2. Po doručení: neodpovídají rozměry nebo typ</h3>
+          <p>Zkontrolujte štítek, úplnost, stav a rozměry bez zatěžování člověkem. Neprovádějte riskantní zkoušky chůze ani úpravy konstrukce. Pokud pomůcka nevyhovuje, přestaňte ji používat a kontaktujte prodejce; při vadě nebo dodání jiného modelu zvažte reklamaci, nikoli automaticky výměnu na vlastní náklady.</p>
+          <p>Uchovejte doklad o nákupu, příslušenství, návod a vhodný obal pro bezpečnou přepravu. Zaznamenejte případnou závadu nebo nesoulad modelu bez fotografování uživatele.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>3. Chcete vrátit bezvadné zboží z e-shopu</h3>
+          <p>Při spotřebitelském nákupu od podnikatele přes internet lze zpravidla odstoupit do 14 dnů od převzetí. Oznámení prokazatelně odešlete včas; samotné nepřevzetí balíku nestačí. Zboží poté odešlete nejpozději do 14 dnů od odstoupení.</p>
+          <p>Zpětnou dopravu zpravidla hradíte vy, ledaže se prodávající zavázal tyto náklady nést nebo vás předem neinformoval, že je ponesete vy. Při odstoupení se vrací také původní náklady na dodání do výše nejlevnější nabízené standardní dopravy. Používání nad rámec běžného seznámení s výrobkem může snížit vracenou částku. Zákonné výjimky existují mimo jiné u zboží skutečně upraveného na míru nebo u vhodně zapečetěného zboží, které po rozbalení nelze z hygienických či zdravotních důvodů vrátit. Neplatí automaticky pro všechna chodítka.</p>
+        </article>
+      </div>
+      <div class="zp-panel">
+        <h3>Krátká kontrola nákladů a způsobu nákupu</h3>
+        <div id="modelovy-priklad-vraceni" class="zp-system-empty">
+          <h4>Modelový příklad: kolik stojí nevhodně zvolený nákup?</h4>
+          <p>Chodítko stojí hypoteticky 2 000 Kč, zvolená doprava 150 Kč, nejlevnější nabízené standardní doručení 100 Kč a zpětná přeprava 180 Kč. Při řádném odstoupení, pokud zboží neztratilo hodnotu a náklady zpětné dopravy nesete vy:</p>
+          <dl class="zp-catalog-facts">
+            <div><dt>Původní platba</dt><dd>2 150 Kč</dd></div>
+            <div><dt>Vrácená částka</dt><dd>2 100 Kč</dd></div>
+            <div><dt>Zpětná přeprava</dt><dd>180 Kč</dd></div>
+            <div><dt>Celkový nevrácený výdaj</dt><dd><strong>230 Kč</strong></dd></div>
+          </dl>
+          <p class="zp-muted-copy">Jde pouze o ilustrační výpočet, ne o ceník prodejce nebo dopravce. U reklamace vady se postup a náklady mohou lišit. Skutečné podmínky a případné zákonné výjimky si ověřte před objednáním.</p>
+        </div>
+
+        <p>Pokud je nejistá pouze velikost, porovnejte náklady na případnou zpětnou přepravu s dostupným odborným vyzkoušením. Pokud je nejistý bezpečný způsob chůze, není řešením ani výhodná možnost vrácení — nejprve je potřeba odborné posouzení.</p>
+        <p>Při nákupu v kamenné prodejně není obecný zákonný nárok na vrácení bezvadného zboží bez důvodu jako u běžného nákupu přes internet. Dobrovolné podmínky výměny mohou být jiné. Při nákupu od soukromé osoby, půjčení nebo výdeji na poukaz postupujte podle příslušných podmínek; běžné spotřebitelské odstoupení nelze automaticky použít.</p>
+        <p><a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Prověřit typ a potřebné kontroly</a></p>
+      </div>
+      <div class="zp-panel" id="vraceni-choditka-obchodnici" aria-labelledby="vraceni-choditka-obchodnici-nadpis">
+        <h3 id="vraceni-choditka-obchodnici-nadpis">Kde vyřídit vrácení nebo reklamaci u konkrétního prodejce?</h3>
+        <p>Vždy kontaktujte obchod, u kterého jste pomůcku skutečně koupili. Podle dokladu rozlište prodávajícího a výrobce; nemusí jít o stejnou firmu.</p>
+        <div class="zp-decision-grid">
+          <article class="zp-decision-card">
+            <h4>RehabilitačníPomůcky.cz</h4>
+            <p>Prodejce modelů BESCO WA17 a WA21 uvádí na samostatné stránce postup pro vrácení, výměnu i reklamaci přes službu Retino. Nabízí rovněž formuláře ke stažení.</p>
+            <p><a class="zp-text-link" href="https://www.rehabilitacnipomucky.cz/vraceni-zbozi-a-reklamace/" target="_blank" rel="noopener noreferrer">Postup vrácení a reklamace u RehabilitačníPomůcky.cz (nová karta)</a></p>
+          </article>
+          <article class="zp-decision-card">
+            <h4>Lékárna.cz</h4>
+            <p>U nákupu například rollátoru MEYRA zde najdete oddělené možnosti vrácení a reklamace. Online formulář vyžaduje číslo objednávky a e-mail použitý při nákupu.</p>
+            <p><a class="zp-text-link" href="https://www.lekarna.cz/reklamace-a-vraceni/" target="_blank" rel="noopener noreferrer">Postup vrácení a reklamace u Lékárna.cz (nová karta)</a></p>
+          </article>
+        </div>
+        <p class="zp-muted-copy">Veřejné informační stránky prodejců zkontrolovány 30. 11. 2026. Nejde o affiliate odkazy, potvrzení dostupnosti konkrétní varianty ani posouzení vašeho nároku. Zápraží nevyřizuje reklamace a nepřebírá údaje o objednávce.</p>
+        <h3>Jak si připravit vrácení bez zbytečného zdržení?</h3>
+        <ol class="zp-checklist">
+          <li>Na dokladu vyhledejte prodávajícího, číslo objednávky a datum převzetí. U běžného odstoupení je prvním dnem lhůty den následující po převzetí; připadne-li konec lhůty na nepracovní den, posouvá se na nejbližší pracovní den.</li>
+          <li>Pokud jde o odstoupení, použijte formulář prodejce nebo mu včas zašlete jednoznačné oznámení. Uschovejte důkaz o odeslání.</li>
+          <li>Domluvte vhodnou zpětnou přepravu složené a chráněné pomůcky podle návodu. Neposílejte ji na adresu výrobce, pokud to prodávající neurčil.</li>
+          <li>Uchovejte podací doklad a sledujte vyřízení. Prodávající může při odstoupení s vrácením peněz počkat na zboží nebo doklad o jeho odeslání.</li>
+        </ol>
+        <details class="zp-faq">
+          <summary>Vzor krátkého oznámení o odstoupení od smlouvy</summary>
+          <div class="zp-system-empty">
+            <p>Dobrý den, odstupuji od kupní smlouvy uzavřené přes internet. Objednávka č. ______, výrobek ______, převzetí dne ______. Prosím o potvrzení přijetí oznámení a instrukce pro vrácení zboží. Datum ______, jméno a podpis ______.</p>
+            <p class="zp-muted-copy">Doplňte identifikaci smlouvy a prodávajícího. Pokud pouze reklamujete vadu, použijte reklamační postup. Tento vzor není formulář Zápraží a nic neodesílá. Nepřikládejte zdravotní dokumentaci, pokud ji pro daný postup nepotřebujete.</p>
+          </div>
+        </details>
+      </div>
+      <p class="zp-muted-copy">Obecná pravidla spotřebitelského nákupu v ČR, zdroj ověřen 30. 11. 2026: <a class="zp-text-link" href="https://coi.gov.cz/faq/7-odstoupeni-od-smlouvy-do-14-dnu-u-zbozi/" target="_blank" rel="noopener noreferrer">ČOI – lhůty, výjimky, způsob odstoupení a vrácení zboží (nová karta)</a>. Právní rámec: § 1820 a § 1831–1833 občanského zákoníku. Nejde o potvrzení konkrétního nároku, pravidel určitého obchodu nebo bezpečnosti konkrétního modelu.</p>
+    </div>
+  </section>
+
   <section class="zp-section zp-section-soft" data-zp-context-links="indoor-walker-acquisition">
     <div class="zp-wrap">
       <p class="zp-kicker">Jak pomůcku získat</p>
@@ -212,6 +305,7 @@ get_header();
       <details><summary>Jaké chodítko je vhodnější do bytu?</summary><p>Záleží hlavně na tom, zda člověk potřebuje stabilní oporu a zvládne chodítko při kroku lehce nadzvednout. Pokud ne, může být praktičtější dvoukolové provedení.</p></details>
       <details><summary>Kolik místa chodítko potřebuje?</summary><p>WA17 má celkovou šířku 59 cm a WA21 60 cm, ale samotná stejná šířka dveří nestačí k potvrzení průchodu. Měřte volnou šířku při otevřených dveřích, prostor pro ruce, otočení i překážky. <a class="zp-text-link" href="#zp-pruchod-choditko-byt">Jak bezpečně zkontrolovat úzký průchod</a>.</p></details>
       <details><summary>Je lehčí chodítko automaticky lepší?</summary><p>Ne. Nižší hmotnost usnadňuje manipulaci, ale typ chodítka musí odpovídat způsobu chůze a potřebné opoře.</p></details>
+      <details><summary>Mohu vrátit chodítko zakoupené přes internet, když se nevejde do dveří?</summary><p>U běžného spotřebitelského nákupu od podnikatele zpravidla ano, pokud včas odstoupíte a nejde o zákonnou výjimku. Ověřte náklady na zpětnou přepravu a zboží nadbytečně nepoužívejte. <a class="zp-text-link" href="#vraceni-choditka">Postup vrácení a odkazy na prodejce</a>. Pokud je dodán jiný model nebo je zboží vadné, zvažte reklamaci.</p></details>
       <details><summary>Kdy online poradce konkrétní chodítko nedoporučí?</summary><p>Pokud člověk při chůzi běžně potřebuje fyzickou pomoc druhé osoby nebo není jasné, jak velkou oporu skutečně potřebuje.</p></details>
     </div>
   </section>

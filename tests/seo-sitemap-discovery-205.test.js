@@ -58,15 +58,15 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
   }));
   assert.equal(x.registered.wpseo_sitemap_entry[2],3);
   assert.equal(x.r1.loc,"https://zaprazi.cz/pujceni-choditka/");
-  assert.equal(x.r1.mod,"2026-11-29T00:00:00+00:00");
+  assert.equal(x.r1.mod,"2026-12-06T00:00:00+00:00");
   assert.ok(!Object.hasOwn(x.r1,"lastmod"),"Yoast renderer consumes mod, not lastmod");
   // Yoast's sitemap_url() translates internal 'mod' to the public XML
   // <lastmod>; a plausible-looking 'lastmod' array field is ignored.
   const renderedDate=entry=>entry.mod?new Date(entry.mod).toISOString().slice(0,10):null;
-  assert.equal(renderedDate(x.r1),"2026-11-29");
-  assert.equal(renderedDate(x.r2),"2026-11-30");
+  assert.equal(renderedDate(x.r1),"2026-12-06");
+  assert.equal(renderedDate(x.r2),"2026-12-06");
   assert.equal(renderedDate(x.r3),"2026-11-18");
-  assert.equal(x.r2.mod,"2026-11-30T12:00:00+00:00");
+  assert.equal(x.r2.mod,"2026-12-06T00:00:00+00:00");
   assert.equal(x.r3.mod,"2026-11-18T00:00:00+00:00");
   assert.equal(x.r4.mod,"2026-10-02T10:00:00+00:00");
   assert.equal(x.r5.mod,"2026-10-01");

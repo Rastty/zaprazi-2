@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_263 */
+/* ZP_RELEASE_0_8_264 */
 /*
 Template Name: Zápraží — Co změřit před výběrem chodítka
 */
@@ -14,6 +14,7 @@ get_header();
         <p class="zp-lead">Vezměte metr a projděte sedm kontrol doma — od šířky dveří po brzdy a nosnost. <strong>Samotné rozměry ale nepotvrdí, že člověk s pomůckou bezpečně chodí.</strong></p>
         <div class="zp-hero-actions">
           <a class="zp-btn" href="#co-zmerit">Projít 7 kroků</a>
+          <a class="zp-text-link" href="#priklad-mereni-choditka">Názorné měření dveří a porovnání modelů</a>
           <a class="zp-text-link" href="#poptavka-choditka">Připravit poptávku přesného modelu</a>
           <a class="zp-text-link" href="#porovnani-nabidek-choditka">Porovnat úplné ceny nabídek</a>
           <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#choditko-z-bazaru' ) ); ?>">Kontrola použitého chodítka</a>
@@ -84,6 +85,47 @@ get_header();
           <p>Pokud pomůcku převážíte autem, porovnejte složené rozměry s otvorem kufru a možností bezpečně ji přenést. Zohledněte i celkovou hmotnost pomůcky a to, kdo ji bude skládat.</p>
           <p><strong>Ověřte:</strong> zda jde přesně vybraný model skutečně složit a rozložit podle návodu. Lehčí nebo menší výrobek není automaticky bezpečnější při chůzi.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="priklad-mereni-choditka" class="zp-section zp-section-soft" aria-labelledby="zp-walker-measure-example">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Od rozměrů bytu ke konkrétním modelům</p>
+      <h2 id="zp-walker-measure-example" class="zp-section-title">Jak poznat, že se chodítko do dveří nevejde, ještě před objednáním?</h2>
+      <p class="zp-guide-quick-answer"><strong>Změřte nejmenší skutečný průchod, ne jmenovitou šířku dveří.</strong> Porovnejte jej s nejširším místem rozloženého chodítka v potřebném nastavení. Záporný rozdíl znamená geometrický nesoulad. Kladný rozdíl znamená pouze volné centimetry v přímém průchodu, nikoliv potvrzení bezpečného vedení rámu či zatáčení.</p>
+      <figure class="zp-panel" style="margin:1.5rem 0" aria-labelledby="zp-walker-door-caption">
+        <svg viewBox="0 0 640 300" width="640" height="300" style="display:block;width:100%;height:auto;max-width:640px;margin:auto" role="img" aria-labelledby="zp-walker-door-svg-title zp-walker-door-svg-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="zp-walker-door-svg-title">Měření skutečné průchozí šířky dveří a celkové šířky chodítka</title>
+          <desc id="zp-walker-door-svg-desc">Pohled shora na otevřené dveře. A označuje nejužší průchod mezi otevřeným křídlem a zárubní, B celkovou šířku chodítka, C prostor pro změnu směru za dveřmi. Nejde o schéma bezpečného průjezdu.</desc>
+          <rect x="8" y="8" width="624" height="284" rx="16" fill="#f3f5ef"/>
+          <path d="M25 95 H172 V118 H25 Z M468 95 H615 V118 H468 Z" fill="#afc0b5" stroke="#344b42" stroke-width="2"/>
+          <path d="M172 95 V29 H192 V118 H172 Z" fill="#a2b3a8" stroke="#344b42" stroke-width="2"/>
+          <path d="M192 118 A86 86 0 0 0 278 32" stroke="#31594c" stroke-dasharray="5 5" fill="none" stroke-width="2"/>
+          <g fill="none" stroke="#31594c" stroke-width="3"><path d="M195 106 H465 M204 99 L195 106 L204 113 M456 99 L465 106 L456 113"/><path d="M222 179 H439 M231 172 L222 179 L231 186 M430 172 L439 179 L430 186"/></g>
+          <path d="M235 208 V145 H425 V208" fill="none" stroke="#344b42" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="227" y="205" width="17" height="22" rx="5" fill="#344b42"/><rect x="417" y="205" width="17" height="22" rx="5" fill="#344b42"/>
+          <path d="M305 46 H422 V79 H305 Z" fill="none" stroke="#31594c" stroke-width="2" stroke-dasharray="5 4"/><path d="M335 68 Q350 48 391 62 M391 62 L381 52 M391 62 L379 71" stroke="#31594c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-weight="700" font-size="24"><text x="330" y="97" text-anchor="middle">A</text><text x="330" y="171" text-anchor="middle">B</text><text x="360" y="38" text-anchor="middle">C</text></g>
+          <text x="330" y="263" text-anchor="middle" fill="#20362c" font-family="system-ui,sans-serif" font-size="20">Chodítko – schematický půdorys</text>
+        </svg>
+        <figcaption id="zp-walker-door-caption"><strong>A</strong> = skutečný průchod při otevřených dveřích; <strong>B</strong> = celková šířka rámu; <strong>C</strong> = místo potřebné pro změnu směru a bezpečné vedení pomůcky. Vlastní ilustrace, není v měřítku a nezobrazuje doporučenou rezervu.</figcaption>
+      </figure>
+      <h3>Modelová situace: skutečný průchod 60 cm</h3>
+      <p>Rodina naměřila v nejužším místě 60 cm. Následující příklady používají již doložené katalogové šířky tří modelů ze stávajících průvodců; nejde o nové měření výrobků ani potvrzení dodávky. Rozdíl je součet volného místa po obou stranách při ideálním přímém průchodu, nikoli rezerva na každé straně.</p>
+      <div class="zp-walker-compare-grid">
+        <article class="zp-walker-compare-card"><h4>BESCO WA17</h4><dl><div><dt>Katalogová šířka</dt><dd>59 cm</dd></div><div><dt>Geometrický rozdíl</dt><dd>1 cm celkem</dd></div></dl><p>Velmi těsný průchod; nelze z něj potvrdit bezpečné vedení rámu. Čtyřbodové provedení navíc vyžaduje jinou manipulaci než dvoukolové.</p></article>
+        <article class="zp-walker-compare-card"><h4>BESCO WA21</h4><dl><div><dt>Katalogová šířka</dt><dd>60 cm</dd></div><div><dt>Geometrický rozdíl</dt><dd>0 cm</dd></div></dl><p>Bez volné rezervy nelze považovat průchod za ověřený. Zkontrolujte skutečný dodaný kus a jinou možnost úpravy trasy.</p></article>
+        <article class="zp-walker-compare-card"><h4>MEYRA Ideal 3061982</h4><dl><div><dt>Šířka podle výrobce</dt><dd>61,5 cm</dd></div><div><dt>Geometrický rozdíl</dt><dd>−1,5 cm</dd></div></dl><p>Rám podle uvedených rozměrů neodpovídá přímému průchodu. Odlišný katalogový údaj prodejce nebo složení rámu není potvrzením bezpečné chůze.</p></article>
+      </div>
+      <p class="zp-muted-copy">Rozměrové podklady a jejich omezení: <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#zp-besco-comparison-title' ) ); ?>">WA17 a WA21</a> a <a class="zp-text-link" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#rollator-uzke-dvere' ) ); ?>">MEYRA 3061982 a 3061982-R</a>. Potvrďte nejširší místo a přesný model u dodavatele; výpočet nenahrazuje návod či odborné posouzení.</p>
+      <h3>Co udělat, když rozměry nesouhlasí?</h3>
+      <p>Nejprve zkontrolujte, jestli je problém skutečně ve dveřích, nebo v navazujícím nábytku, prahu či prostoru potřebném pro otočení. Pokud je bezpečně určený typ pomůcky jinak vhodný, proberte úpravu prostředí místo automatického přechodu na užší konstrukci. Nezkoušejte procházet se složeným rámem, sundávat díly nebo překonávat překážku silou. Když není potvrzený způsob chůze, má přednost odborné posouzení.</p>
+      <div class="zp-hero-actions">
+        <a class="zp-btn" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Porovnat chodítka do bytu v poradci</a>
+        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">Prověřit rollátor</a>
+        <a class="zp-text-link" href="<?php echo esc_url( home_url( '/prahy-pro-choditko-a-vozik/#schema-mereni-prahu' ) ); ?>">Změřit problematický práh</a>
+        <a class="zp-text-link" href="#poptavka-choditka">Připravit přesné dotazy prodejci</a>
       </div>
     </div>
   </section>

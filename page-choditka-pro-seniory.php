@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_263 */
+/* ZP_RELEASE_0_8_264 */
 /*
 Template Name: Zápraží — Chodítka pro seniory
 */
@@ -18,6 +18,7 @@ get_header();
         <a class="zp-text-link" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Hlavně doma: poradce pro chodítko</a>
         <a class="zp-text-link" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">Venku: poradce pro rollátor a brzdy</a>
         <a class="zp-text-link" href="#vyber-typu">Porovnat typy chodítek</a>
+        <a class="zp-text-link" href="#ceny-choditek">Kolik stojí chodítko a kde ověřit nabídku?</a>
       </div>
       <p class="zp-muted-copy zp-walker-hub-related">Člověk nechce chodítko používat? Nejdřív se pokuste pochopit proč. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#proc-senior-odmita' ) ); ?>">Citlivý postup pro rodinu bez nátlaku</a>. Pokud už pomůcku máte, <a class="zp-text-link" href="<?php echo esc_url( home_url( '/senior-odmita-choditko/#choditko-uz-mame' ) ); ?>">ověřte servis, rozměry a možnost výměny</a>. <a class="zp-text-link" href="#servis-choditek">Servis, reklamace a vzor poptávky</a>.</p>
       <p class="zp-muted-copy">Nejste si jistí rozdílem mezi <a class="zp-text-link" href="#hul-nebo-choditko">holí, berlí a chodítkem</a>? Před výběrem si připravte <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Sedm měření a tiskový seznam před výběrem</a> a prověřte, zda pomůcku <a class="zp-text-link" href="#jak-ziskat-choditko">koupit, půjčit, nebo řešit pojišťovnu</a>.</p>
@@ -191,6 +192,45 @@ get_header();
         <div><span>04</span><strong>Nosnost</strong><p>Kontrolujte technický údaj konkrétního výrobku, ne obecný údaj ke kategorii.</p></div>
         <div><span>05</span><strong>Ovládání</strong><p>U rollátoru jsou zásadní brzdy; u pevného chodítka zase schopnost rám opakovaně posouvat.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section id="ceny-choditek" class="zp-section zp-section-soft" aria-labelledby="zp-walker-price-heading">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Rozpočet před nákupem · tři konkrétní příklady</p>
+      <h2 id="zp-walker-price-heading" class="zp-section-title">Kolik stojí chodítko pro seniory? Srovnejte cenu a správný typ.</h2>
+      <p class="zp-guide-quick-answer">V našich třech historických katalogových příkladech se cena pohybuje od <strong>1 890 do 3 899 Kč</strong>. Nejde o aktuální cenové rozpětí celého trhu. Pevný rám, dvoukolové chodítko a rollátor mají jiný účel; dražší výrobek nemusí být vhodnější. Nejdříve ověřte typ opory, bezpečné ovládání a rozměry.</p>
+      <div class="zp-walker-compare-grid" aria-label="Historické ceny tří příkladů chodítek">
+        <article class="zp-walker-compare-card">
+          <p class="zp-kicker">Pevný rám</p>
+          <h3>BESCO WA17</h3>
+          <p><strong>1 890 Kč</strong> · historický katalogový příklad</p>
+          <p>RehabilitačníPomůcky.cz, výpis čtený 29. 11. 2026. Celková šířka příkladu 59 cm. Rozhoduje schopnost bezpečně nadzvedávat rám; pokud není potvrzena, nepřejděte přímo k nákupu.</p>
+          <a class="zp-link-btn" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Ověřit typ a nabídku WA17</a>
+        </article>
+        <article class="zp-walker-compare-card">
+          <p class="zp-kicker">Dvě přední kola</p>
+          <h3>BESCO WA21</h3>
+          <p><strong>1 990 Kč</strong> · historický katalogový příklad</p>
+          <p>RehabilitačníPomůcky.cz, starší výpis čtený 29. 11. 2026. Celková šířka příkladu 60 cm. Vyžaduje bezpečné vedení rámu a vhodný povrch; rozdíl ceny 100 Kč vůči WA17 není rozhodovací kritérium o vhodnosti.</p>
+          <a class="zp-link-btn" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Ověřit typ a nabídku WA21</a>
+        </article>
+        <article class="zp-walker-compare-card">
+          <p class="zp-kicker">Čtyři kola s brzdami</p>
+          <h3>MEYRA Ideal 3061982</h3>
+          <p><strong>3 408 / 3 899 Kč</strong> · dva historické katalogové údaje</p>
+          <p>Výrobní katalog a Lékárna.cz, starší výpisy čtené 29. 11. 2026. U lékárny je třeba potvrdit přesně dodávanou variantu a rozporné rozměry. Bez potvrzeného bezpečného ovládání brzd model nevybírejte.</p>
+          <a class="zp-link-btn" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#poradce-rollator' ) ); ?>">Prověřit rollátor a nabídku</a>
+        </article>
+      </div>
+      <p class="zp-muted-copy">Ceny včetně DPH jsou historické katalogové údaje převzaté z podrobného srovnání <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#zp-besco-comparison-title' ) ); ?>">WA17 a WA21</a> a <a class="zp-text-link" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#cena-rollatoru-meyra' ) ); ?>">MEYRA Ideal a Rollator 2</a>. Zásadní jsou původní data a omezení zdrojů; dnešní cenu, sklad a dopravu potvrzuje prodejce. Nejde o výši doplatku na ePoukaz.</p>
+      <h3>Co se skrývá za cenou v katalogu?</h3>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h4>Úplná pořizovací cena</h4><p>Sečtěte cenu přesné varianty, dopravu a skutečně potřebné sjednané služby. Nepředpokládejte, že je nastavení, zaškolení či další příslušenství automaticky v ceně. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#porovnani-nabidek-choditka' ) ); ?>">Jak porovnat dvě nabídky stejného modelu</a>.</p></article>
+        <article class="zp-decision-card"><h4>Dočasná potřeba a půjčení</h4><p>Pokud je bezpečný typ potvrzený a pomůcku potřebujete jen přechodně, porovnejte pronájem, celkové nevratné poplatky a vratnou kauci. Nevybírejte odlišnou konstrukci jen kvůli nižšímu půjčovnému. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#porovnani-koupe-a-pujceni' ) ); ?>">Vlastní kalkulačka koupě a půjčení</a>.</p></article>
+        <article class="zp-decision-card"><h4>Úhrada a správný výdej</h4><p>Pokud přichází v úvahu úhrada, neplaťte předem s očekáváním automatického proplacení. Ověřte předpis, správnou variantu, aktuální pravidla a podmínky výdejny. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Postup ověření ePoukazu</a>.</p></article>
+      </div>
+      <p class="zp-disclaimer">Zápraží může u způsobilých obchodních nabídek získat affiliate provizi. Cena ani provize nemění výběr bezpečného typu nebo vhodnost modelu. Odkazy v této sekci vedou na naše poradce a zdrojové srovnání; dostupná obchodní nabídka se může zobrazit až po potřebných kontrolách v poradci. Nejde o individuální zdravotnické doporučení.</p>
     </div>
   </section>
 

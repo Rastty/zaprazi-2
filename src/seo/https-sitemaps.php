@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_263 */
+/* ZP_RELEASE_0_8_264 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -103,8 +103,8 @@ add_filter( 'wpseo_sitemap_index_links', 'zaprazi_2_https_sitemap_index_links', 
 function zaprazi_2_material_sitemap_page_dates() {
   return array(
     'senior-odmita-choditko' => '2026-11-30T00:00:00+00:00',
-    'najezdova-rampa-na-jeden-schod' => '2026-11-29T00:00:00+00:00',
-    'prahy-pro-choditko-a-vozik' => '2026-11-29T00:00:00+00:00',
+    'najezdova-rampa-na-jeden-schod' => '2026-12-06T00:00:00+00:00',
+    'prahy-pro-choditko-a-vozik' => '2026-12-06T00:00:00+00:00',
     'schody-pro-seniora-doma' => '2026-11-29T00:00:00+00:00',
     'choditko-do-bytu-pro-seniory' => '2026-12-06T00:00:00+00:00',
     'toaletni-zidle-pro-seniory' => '2026-11-29T00:00:00+00:00',
@@ -113,7 +113,7 @@ function zaprazi_2_material_sitemap_page_dates() {
     'prevoz-seniora-k-lekari' => '2026-11-29T00:00:00+00:00',
     'oblekani-ponozek-a-kalhot-bez-ohybani' => '2026-11-29T00:00:00+00:00',
     'vstavani-z-kresla-pro-seniora' => '2026-11-29T00:00:00+00:00',
-    'pujceni-choditka' => '2026-11-29T00:00:00+00:00',
+    'pujceni-choditka' => '2026-12-06T00:00:00+00:00',
     'madlo-k-wc-pro-seniory' => '2026-11-29T00:00:00+00:00',
     'sedatko-do-vany-pro-seniory' => '2026-11-29T00:00:00+00:00',
     'choditko-na-pojistovnu' => '2026-11-27T00:00:00+00:00',

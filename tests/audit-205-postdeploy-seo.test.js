@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_262_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
+import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_262_MATERIAL_DATES,PREDEPLOY_263_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
 
 const html=String.raw`<html><main>
 <article class="zp-decision-card"><h3>Chůze a opora</h3>
@@ -190,9 +190,9 @@ test("all 25 source material lastmods are captured; no hardcoded ten-page blind 
     "\n); }";
   assert.deepEqual(materialLastmodDates(source),SOURCE_DATES);
   assert.throws(()=>materialLastmodDates(source.replace(
-    "'pujceni-choditka' => '2026-11-29T00:00:00+00:00',",
-    "'pujceni-choditka' => '2026-11-29T00:00:00+00:00',\n"+
-    "'pujceni-choditka' => '2026-11-29T00:00:00+00:00',"
+    "'pujceni-choditka' => '2026-12-06T00:00:00+00:00',",
+    "'pujceni-choditka' => '2026-12-06T00:00:00+00:00',\n"+
+    "'pujceni-choditka' => '2026-12-06T00:00:00+00:00',"
   )),/SITEMAP_MATERIAL_DATE_DUPLICATE/);
   assert.throws(()=>materialLastmodDates(source.replace(
     "'rollator-pro-seniory' => '2026-12-06T00:00:00+00:00',",
@@ -212,7 +212,7 @@ test("0.8.257 predeploy uses only exact 0.8.256 dates; three substantive revisio
  assert.deepEqual(pre.dates,PREDEPLOY_256_MATERIAL_DATES);
  assert.equal(Object.keys(pre.dates).length,12);
  for(const path of ["/pujceni-choditka/","/madlo-k-wc-pro-seniory/","/sedatko-do-vany-pro-seniory/"])
-   assert.equal(SOURCE_DATES[path],"2026-11-29");
+   assert.equal(PREDEPLOY_263_MATERIAL_DATES[path],"2026-11-29");
  assert.equal(pre.dates["/pujceni-choditka/"],"2026-11-09");
  assert.throws(()=>selectLiveSitemapScope({event:"schedule",sourceRelease:"0.8.257",liveRelease:"0.8.256",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
 });
@@ -256,4 +256,11 @@ test("0.8.263 predeploy retains exact 0.8.262 dates for four purchase decision p
  assert.deepEqual(pre.dates,PREDEPLOY_262_MATERIAL_DATES);
  for(const path of ["/choditka-pro-seniory/","/choditko-do-bytu-pro-seniory/","/rollator-pro-seniory/","/co-zmerit-pred-vyberem-choditka/"]){assert.equal(SOURCE_DATES[path],"2026-12-06");assert.ok(pre.dates[path]<SOURCE_DATES[path]);}
  assert.throws(()=>selectLiveSitemapScope({event:"schedule",sourceRelease:"0.8.263",liveRelease:"0.8.262",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
+});
+
+test("0.8.264 predeploy retains exact 0.8.263 dates and rejects premature postdeploy",()=>{
+ const pre=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.264",liveRelease:"0.8.263",integrity:"ok"});
+ assert.deepEqual(pre.dates,PREDEPLOY_263_MATERIAL_DATES);
+ for(const path of ["/pujceni-choditka/","/prahy-pro-choditko-a-vozik/","/najezdova-rampa-na-jeden-schod/"]){assert.equal(pre.dates[path],"2026-11-29");assert.equal(SOURCE_DATES[path],"2026-12-06");}
+ assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.264",liveRelease:"0.8.263",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
 });

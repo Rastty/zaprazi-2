@@ -12,7 +12,11 @@ get_header();
       <h1>Chodítko do bytu pro seniory: čtyřbodové, nebo dvoukolové?</h1>
       <p class="zp-lead">Nejdůležitější rozdíl není značka, ale způsob používání. Čtyřbodové chodítko se při kroku lehce nadzvedává. Dvoukolové se posouvá po předních kolečkách a zadní nohy zůstávají opěrné.</p>
       <a class="zp-btn" data-zp-journey="advisor" href="#poradce-choditko-byt">Ověřit vhodný typ v poradci</a>
-      <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#srovnani-wa17-wa21">WA17 vs. WA21: rozměry a ceny</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a> · <a class="zp-text-link" href="#vraceni-choditka">Co když chodítko nevyhovuje?</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
+      <nav aria-label="Další kroky při výběru chodítka">
+        <p class="zp-muted-copy"><strong>Vybírám nové chodítko:</strong> <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Nejdřív změřit dveře, madla a prostor doma</a> · <a class="zp-text-link" href="#srovnani-wa17-wa21">WA17 vs. WA21: rozměry a ceny</a> · <a class="zp-text-link" href="#rozhodnuti-choditko-byt">Co udělat před nákupem</a> · <a class="zp-text-link" href="#bezpecne-pouziti-choditka">Co ověřit před výběrem</a></p>
+        <p class="zp-muted-copy"><strong>Chodítko už mám:</strong> <a class="zp-text-link" href="#vraceni-choditka">Co když chodítko nevyhovuje?</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#servis-choditek' ) ); ?>">Kde řešit závadu nebo opravu</a>.</p>
+        <p class="zp-muted-copy"><a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Zpět na srovnání typů chodítek</a></p>
+      </nav>
     </div>
   </section>
 

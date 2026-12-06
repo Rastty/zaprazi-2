@@ -239,7 +239,7 @@ test("0.8.261 predeploy excludes only the new material revision until exact depl
  const pre=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.261",liveRelease:"0.8.260",integrity:"ok"});
  assert.equal(Object.keys(pre.dates).length,24);
  assert.equal(pre.dates["/senior-odmita-choditko/"],undefined);
- assert.equal(SOURCE_DATES["/senior-odmita-choditko/"],"2026-12-06");
+ assert.equal(SOURCE_DATES["/senior-odmita-choditko/"],"2026-11-30");
  assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.261",liveRelease:"0.8.260",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
 });
 

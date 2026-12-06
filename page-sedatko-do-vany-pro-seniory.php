@@ -19,6 +19,7 @@ get_header();
         <a class="zp-text-link" href="#kontrola-presunu-do-vany">Co ověřit před výběrem</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-vana' ) ); ?>">Změřit vanu a okolí</a>
         <a class="zp-text-link" href="#srovnani-sedatek-do-vany">Srovnat 2 konstrukce a rozměry</a>
+        <a class="zp-text-link" href="#mereni-a-nabidka-sedatka">Schéma měření a poptávka</a>
       </div>
     </div>
   </section>
@@ -139,6 +140,71 @@ get_header();
       <p>U dočasného řešení si vyžádejte nabídku půjčovny na přesný typ, dobu výpůjčky, kauci, způsob hygienické přípravy a případnou dopravu. U hypotetické sazby 200 Kč za měsíc, jednorázového nevratného poplatku 150 Kč a vratné kauce 500 Kč by tři měsíce znamenaly 750 Kč konečný náklad při plném vrácení kauce a 1 250 Kč dočasný výdaj. Nejde o skutečný ceník ani srovnání s konkrétním modelem. Pokud se potřeba prodlužuje, znovu posuďte vhodnost i celkové náklady.</p>
       <p>Před objednáním si potvrďte, zda konstrukce pasuje ke konkrétní vaně, jak se kontroluje její správné uchycení a zda je možné ji vrátit při nekompatibilitě. U nejistého či asistovaného přesunu se nejdřív poraďte s odborníkem; jiná velikost sedátka tento problém sama neřeší.</p>
       <p><a class="zp-btn" href="#poradce-sedatko-vana">Ověřit vhodný typ v poradci</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-vana' ) ); ?>">Připravit rozměry vany</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Prověřit úhradu</a></p>
+    </div>
+  </section>
+
+  <section id="mereni-a-nabidka-sedatka" class="zp-section zp-section-soft" aria-labelledby="zp-bath-layout-heading">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Rozměry před objednáním</p>
+      <h2 id="zp-bath-layout-heading" class="zp-section-title">Jak připravit rozměry vany pro sedátko nebo transferovou lavici?</h2>
+      <p>Nejdříve změřte prázdnou vanu a suchou koupelnu. Při této kontrole člověk nemusí vstupovat do vany ani předvádět přesun. Připravte jednoduchý nákres shora a z boku, na kterém budou okraje vany, okolní vybavení a překážky. Odborník nebo dodavatel pak může lépe rozlišit, zda je vůbec možné konkrétní konstrukci instalovat. Záznam rozměrů sám o sobě neověří, zda se člověk zvládne bezpečně přesunout.</p>
+      <figure class="zp-panel" style="margin:1.5rem 0" aria-labelledby="zp-bath-layout-caption">
+        <svg viewBox="0 0 640 350" width="640" height="350" style="display:block;width:100%;height:auto;max-width:640px;margin:auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="zp-bath-layout-title zp-bath-layout-desc">
+          <title id="zp-bath-layout-title">Dva principy uložení sedátka u vany</title>
+          <desc id="zp-bath-layout-desc">Dva schematické průřezy vanou. Vlevo leží sedátko na okrajích vany a A označuje vnitřní vzdálenost okrajů. Vpravo je lavice s nohami na dně vany a na podlaze mimo vanu; B je výška okraje od podlahy a C prostor mimo vanu. Schéma neurčuje rozměry konkrétního výrobku, bezpečnou výšku ani způsob montáže.</desc>
+          <rect x="8" y="8" width="624" height="334" rx="16" fill="#f3f5ef"/>
+          <path d="M24 263 H616" stroke="#344b42" stroke-width="3"/>
+          <g fill="#e2e8e4" stroke="#344b42" stroke-width="3" stroke-linejoin="round">
+            <path d="M36 143 H59 L82 231 H228 L251 143 H274 L250 252 H60 Z"/>
+            <path d="M336 143 H356 L377 231 H474 L493 143 H513 L489 252 H358 Z"/>
+          </g>
+          <rect x="30" y="123" width="250" height="17" rx="5" fill="#a8cbbb" stroke="#31594c" stroke-width="2.5"/>
+          <g stroke="#31594c" stroke-width="4" fill="none">
+            <path d="M68 140 L76 170 M242 140 L234 170"/>
+            <path d="M382 117 V231 M570 117 V263"/>
+            <path d="M368 231 H396 M556 263 H584"/>
+          </g>
+          <rect x="368" y="98" width="216" height="18" rx="5" fill="#a8cbbb" stroke="#31594c" stroke-width="2.5"/>
+          <g stroke="#31594c" stroke-width="2" fill="none">
+            <path d="M59 190 H251 M67 184 L59 190 L67 196 M243 184 L251 190 L243 196"/>
+            <path d="M529 143 V263 M523 151 L529 143 L535 151 M523 255 L529 263 L535 255"/>
+            <path d="M513 287 H616 M521 281 L513 287 L521 293 M608 281 L616 287 L608 293"/>
+          </g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="21" font-weight="700" text-anchor="middle">
+            <text x="155" y="57">Na okraji vany</text><text x="476" y="57">Transferová lavice</text>
+            <text x="155" y="182">A</text><text x="545" y="206">B</text><text x="564" y="313">C</text>
+          </g>
+          <text x="155" y="290" text-anchor="middle" fill="#20362c" font-family="system-ui,sans-serif" font-size="17">Uchycení na okrajích</text>
+        </svg>
+        <figcaption id="zp-bath-layout-caption">Vlastní schéma principu, není v měřítku. A – vnitřní šířka v místě upevnění; B – výška okraje od podlahy; C – volné místo mimo vanu. Zobrazené nohy a úchyty jsou zjednodušené, nikoli výkres modelu BS008 nebo P2203. Skutečné montážní body musí být doloženy návodem.</figcaption>
+      </figure>
+      <h3>Sedm údajů, které si připravte před návštěvou prodejny</h3>
+      <ol class="zp-checklist">
+        <li><strong>Vnitřní vzdálenost mezi okraji.</strong> Měřte v místě, kde má být sedátko upevněné. U tvarované vany se může vzdálenost v jiné části lišit. Zjistěte podle návodu přesné místo měření pro zvažovaný model.</li>
+        <li><strong>Tvar a využitelná plocha obou okrajů.</strong> Zaznamenejte zaoblení, šířku, výstupky a případnou sprchovou zástěnu. Ani správná vnitřní vzdálenost nezaručuje, že se konstrukce opře a zajistí podle návodu.</li>
+        <li><strong>Výška okraje od podlahy.</strong> Uveďte i případný výškový rozdíl mezi dnem vany a okolní podlahou. Nezaměňujte výšku okraje s výškou sedáku nebo celkovou výškou lavice v katalogu.</li>
+        <li><strong>Dno vany v místě opěrných bodů.</strong> U lavice je podstatný skutečný tvar a vhodný stabilní povrch. Zakreslete odtok a nerovnosti; nevyrovnávejte konstrukci improvizovanými podložkami.</li>
+        <li><strong>Volná podlaha vedle vany.</strong> Zaznamenejte nejmenší vzdálenost k WC, skříňce, topení a stěně. Zakreslete také otevírání dveří a zástěny, protože mohou omezovat přístup až při používání.</li>
+        <li><strong>Rozměry přesné pomůcky.</strong> Požádejte o obrys celé konstrukce, rozložení noh, rozsah nastavení a podmínky instalace. Rozměr sedací plochy není totožný s půdorysem všech částí.</li>
+        <li><strong>Podmínky bezpečného přesunu.</strong> Pokud nejsou předem ověřené, řešte s odborníkem výšku a místo usednutí, potřebnou oporu a další pohyb. Nepřecházejte rovnou k objednání podle výsledku geometrického srovnání.</li>
+      </ol>
+      <h3>Tři příklady, které vypadají podobně, ale vyžadují jiný postup</h3>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h4>Vana je široká 55 cm, ale má zaoblené okraje</h4><p>Naměřená hodnota je uvnitř katalogového rozsahu 41 až 65 cm pro BS008. Přesto zatím nevíme, zda rozpěrné prvky bezpečně dosednou na skutečný tvar vany. Dodavateli popište profil okraje a požádejte o potvrzení montážního rozsahu i podmínek upevnění. Nepoužívejte sedátko, které se nedá zajistit způsobem určeným výrobcem.</p></article>
+        <article class="zp-decision-card"><h4>U vany je málo místa kvůli skříňce</h4><p>Transferová židle P2203 má celkový půdorys 81 × 61 cm. Z těchto dvou čísel nelze vypočítat, kolik místa přesně potřebuje mimo vanu: záleží na poloze a rozestupu noh a na geometrii vany. Vyžádejte si rozměrový nákres s polohou opěrných bodů. Nestačí porovnat šířku volné podlahy se šířkou sedáku.</p></article>
+        <article class="zp-decision-card"><h4>Obě konstrukce se vejdou, ale přesun není jistý</h4><p>Geometrická kompatibilita řeší pouze část problému. Pokud je nutné člověka fyzicky zvedat, jistit nebo není jasné, zda bezpečně zvládne přenesení nohou přes okraj, nevybírejte konkrétní pomůcku podle této stránky. Domluvte odborné posouzení. Může být vhodné jiné řešení hygieny nebo změna dispozice koupelny, nikoli jen jiný rozměr sedátka.</p></article>
+      </div>
+      <h3>Rozpočet při krátkodobé potřebě a při trvalém používání</h3>
+      <p>Představte si dvě čistě modelové nabídky na tutéž předem ověřenou pomůcku. Nákup stojí 2 400 Kč včetně dopravy, pronájem 350 Kč měsíčně a jednorázová doprava oběma směry celkem 300 Kč. Kauce 500 Kč se při splnění podmínek vrací. Po jednom měsíci činí konečný náklad 650 Kč, po třech měsících 1 350 Kč a po šesti měsících 2 400 Kč. Kauce zvyšuje průběžnou potřebu peněz o 500 Kč, ale při úplném vrácení není konečným nákladem. Nejde o ceny konkrétních prodejců ani půjčoven; vyžádejte si vlastní srovnatelné nabídky.</p>
+      <p>Při krátkodobé potřebě může mít význam půjčení, pokud je vhodný model skutečně dostupný. U delšího používání porovnejte nejen náklady, ale také možnost údržby, výměny při změně potřeb a termín dodání. Pokud se zvažuje hrazená alternativa, nejprve potvrďte přesný prostředek a účinné podmínky úhrady. Nákup běžného maloobchodního modelu nepředstavuje příslib zpětného proplacení pojišťovnou.</p>
+      <h3>Co napsat dodavateli před objednáním</h3>
+      <div class="zp-panel">
+        <p>Dobrý den, zvažuji sedátko BS008 / lavici P2203. Vnitřní šířka vany v uvažovaném místě je ______ cm, tvar okrajů ______, výška okraje nad podlahou ______ cm a volný prostor vedle vany ______. Prosím o návod a potvrzení kompatibility přesného modelu, potřebné místo pro uchycení či opěrné nohy, výšku sedu po instalaci, nosnost, aktuální úplnou cenu s dopravou a termín dodání. Jak lze výrobek vrátit při zjištění nekompatibility bez použití? Děkuji.</p>
+        <p class="zp-muted-copy">Text si zkopírujte do vlastní komunikace. Zápraží jej neodesílá a nezpracovává rozměry ani zdravotní údaje. Nepřidávejte diagnózu ani údaje o jiných osobách. Technická odpověď dodavatele není odborné posouzení bezpečného přesunu.</p>
+      </div>
+      <p>Pokud dostanete pouze obecné ujištění, že výrobek je univerzální, požádejte o konkrétní rozměry a podmínky instalace. Rozpor s návodem nebo nejasný údaj není potvrzením kompatibility. Před platbou se seznamte s podmínkami vrácení; některé hygienické výrobky mají zvláštní podmínky, které je potřeba ověřit před rozbalením a použitím.</p>
+      <p class="zp-disclaimer">Zápraží může získat provizi ze způsobilé nabídky, která se zobrazí po ověření podmínek poradcem. Provize ani cena nemění pořadí bezpečných kroků. Tato sekce nepřidává nový katalogový údaj a nemění žádný technický parametr výrobku.</p>
+      <div class="zp-hero-actions"><a class="zp-btn" href="#poradce-sedatko-vana">Ověřit vhodný další krok</a><a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-vana' ) ); ?>">Projít celý měřicí návod</a><a class="zp-text-link" href="<?php echo esc_url( home_url( '/sprchovaci-zidle-pro-seniory/#poradce-sprchovaci-zidle' ) ); ?>">Pokud řešíte sprchový kout</a></div>
     </div>
   </section>
 

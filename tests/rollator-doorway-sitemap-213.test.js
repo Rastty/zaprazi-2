@@ -19,8 +19,8 @@ test("0.8.213 dates match three actual material mobility edits, not arbitrary pa
     assert.ok(source.includes("\x27"+slug+"\x27 => \x27"+
       expected[slug]+"T00:00:00+00:00\x27"),
       "Material sitemap date missing: "+slug);
-  assert.ok(source.includes("\x27pujceni-choditka\x27 => \x272026-11-29T00:00:00+00:00\x27"),
-    "The rental guide has a separately evidenced 29 November substantive revision");
+  assert.ok(source.includes("\x27pujceni-choditka\x27 => \x272026-12-06T00:00:00+00:00\x27"),
+    "The rental guide has a separately evidenced 6 December substantive revision");
   assert.ok(read("page-rollator-pro-seniory.php").includes('id="rollator-uzke-dvere"'));
   assert.ok(read("page-choditka-pro-seniory.php").includes("/rollator-pro-seniory/#rollator-uzke-dvere"));
   assert.ok(read("page-choditko-na-pojistovnu.php").includes("/rollator-pro-seniory/#rollator-uzke-dvere"));
@@ -51,7 +51,7 @@ test("0.8.213 dates match three actual material mobility edits, not arbitrary pa
   assert.equal(result.length,cases.length);
   for(const i of [0,1,2]) assert.equal(result[i].mod,
     expected[cases[i][0]]+"T00:00:00+00:00");
-  assert.equal(result[8].mod,"2026-11-29T00:00:00+00:00");
+  assert.equal(result[8].mod,"2026-12-06T00:00:00+00:00");
   for(const i of [3,4,5,6,7]) assert.equal(result[i].mod,cases[i][1],
     "Do not overwrite newer, foreign, draft, post or unrelated record");
   assert.ok(result.every(r=>!("lastmod" in r)),"Yoast uses mod, not lastmod");

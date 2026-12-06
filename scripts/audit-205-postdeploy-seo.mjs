@@ -41,7 +41,8 @@ export const SOURCE_DATES=materialLastmodDates(
   readFileSync(new URL("../src/seo/https-sitemaps.php",import.meta.url),"utf8")
 );
 // Exact accepted 0.8.261 dates before the service/repair editorial revision.
-export const PREDEPLOY_262_MATERIAL_DATES=Object.freeze({...SOURCE_DATES,"/choditka-pro-seniory/":"2026-11-30","/choditko-do-bytu-pro-seniory/":"2026-11-29","/rollator-pro-seniory/":"2026-11-29","/co-zmerit-pred-vyberem-choditka/":"2026-11-16"});
+export const PREDEPLOY_263_MATERIAL_DATES=Object.freeze({...SOURCE_DATES,"/pujceni-choditka/":"2026-11-29","/prahy-pro-choditko-a-vozik/":"2026-11-29","/najezdova-rampa-na-jeden-schod/":"2026-11-29"});
+export const PREDEPLOY_262_MATERIAL_DATES=Object.freeze({...PREDEPLOY_263_MATERIAL_DATES,"/choditka-pro-seniory/":"2026-11-30","/choditko-do-bytu-pro-seniory/":"2026-11-29","/rollator-pro-seniory/":"2026-11-29","/co-zmerit-pred-vyberem-choditka/":"2026-11-16"});
 export const PREDEPLOY_261_MATERIAL_DATES=Object.freeze({...PREDEPLOY_262_MATERIAL_DATES,"/choditka-pro-seniory/":"2026-11-17"});
 // Exact 0.8.260 predecessor, before the unused-walker material revision.
 export const PREDEPLOY_260_MATERIAL_DATES=Object.freeze(Object.fromEntries(
@@ -269,6 +270,8 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
     return {dates:PREDEPLOY_261_MATERIAL_DATES,mode:"predeploy_verified_261_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.263"&&liveRelease==="0.8.262")
     return {dates:PREDEPLOY_262_MATERIAL_DATES,mode:"predeploy_verified_262_dates_only"};
+  if(event==="pull_request"&&sourceRelease==="0.8.264"&&liveRelease==="0.8.263")
+    return {dates:PREDEPLOY_263_MATERIAL_DATES,mode:"predeploy_verified_263_dates_only"};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

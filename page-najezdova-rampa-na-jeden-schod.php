@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_263 */
+/* ZP_RELEASE_0_8_264 */
 /*
 Template Name: Zápraží — Rampa na jeden schod
 */
@@ -15,6 +15,8 @@ get_header();
       <a class="zp-text-link" href="#vypocet-sklonu-rampy">Příklady sklonu</a>
       <a class="zp-text-link" href="#mereni-rampy-schod">Co změřit před nákupem</a>
       <a class="zp-text-link" href="#srovnani-ramp-na-schod">Pět modelů a ceny</a>
+      <a class="zp-text-link" href="#schema-delky-rampy">Schéma délky a sklonu</a>
+      <a class="zp-text-link" href="#nakup-rampy-rozhodnuti">Nákup, půjčení a cenová nabídka</a>
       <a class="zp-text-link" href="#pracovni-list-rampa-schod">Pracovní list</a>
     </div>
     <p class="zp-muted-copy">Praktický návod · 26. 10. 2026 · katalogové srovnání doplněno 29. 11. 2026. Nejde o statický či stavební projekt ani schválení bezpečnosti konkrétní rampy.</p>
@@ -52,6 +54,20 @@ get_header();
     <p class="zp-kicker">Výpočet bez falešné jistoty</p>
     <h2 id="sklon-rampy-nadpis" class="zp-section-title">Sklon rampy: co znamená výška schodu 10 cm?</h2>
     <p>Orientační podélný sklon v procentech je <strong>100 × výška překážky ÷ vodorovná délka rampy</strong>. Měřte obě hodnoty ve stejných jednotkách. Pro výpočet použijte <strong>vodorovnou délku</strong>, nikoli jen délku rampy po její šikmé ploše. Jde o geometrii, nikoli o doporučený či dovolený sklon pro konkrétního člověka.</p>
+    <figure class="zp-panel" id="schema-delky-rampy" style="margin:1.5rem 0" aria-labelledby="zp-ramp-geometry-caption">
+      <svg viewBox="0 0 640 270" width="640" height="270" style="display:block;width:100%;height:auto;max-width:640px;margin:auto" role="img" aria-labelledby="zp-ramp-svg-title zp-ramp-svg-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="zp-ramp-svg-title">Rozdíl mezi vodorovnou a šikmou délkou rampy</title>
+        <desc id="zp-ramp-svg-desc">Pravoúhlý trojúhelník, H označuje svislou výšku, D vodorovnou vzdálenost, L šikmou délku. Za rampou je samostatná rovná plocha. Ilustrace není stavební plán.</desc>
+        <rect x="8" y="8" width="624" height="254" rx="16" fill="#f3f5ef"/>
+        <path d="M35 187 H430 V65 H605 V220 H35 Z" fill="#cbd5cc" stroke="#344b42" stroke-width="2.5"/>
+        <path d="M85 187 L430 65" stroke="#31594c" stroke-width="9" stroke-linecap="round"/>
+        <path d="M85 187 H430 V65" stroke="#31594c" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+        <g stroke="#31594c" stroke-width="2.5" fill="none"><path d="M85 239 H430 M94 232 L85 239 L94 246 M421 232 L430 239 L421 246"/><path d="M458 65 V187 M451 74 L458 65 L465 74 M451 178 L458 187 L465 178"/></g>
+        <g fill="#20362c" font-family="system-ui,sans-serif" font-size="24" font-weight="700"><text x="255" y="252" text-anchor="middle">D</text><text x="477" y="135">H</text><text x="244" y="108">L</text></g>
+        <text x="510" y="48" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle" fill="#20362c">Rovná plocha</text>
+      </svg>
+      <figcaption id="zp-ramp-geometry-caption"><strong>H</strong> = svislý rozdíl výšek, <strong>D</strong> = vodorovný průmět, <strong>L</strong> = šikmá délka. Sklon v procentech se počítá z H a D, ne z H a L. Rovný prostor potřebný pro zastavení se do D nezapočítává. Vlastní schéma, není v měřítku.</figcaption>
+    </figure>
     <div class="zp-decision-grid">
       <article class="zp-decision-card"><h3>Příklad 1 · Výška 5 cm, prostor 100 cm</h3><p>100 × 5 ÷ 100 = <strong>5 %</strong>. Příznivější číslo neprokazuje nosnost, stabilitu, bezpečný nájezd ani místo pro manévr.</p></article>
       <article class="zp-decision-card"><h3>Příklad 2 · Výška 10 cm, prostor 100 cm</h3><p>100 × 10 ÷ 100 = <strong>10 %</strong>. To je pouze vypočtený sklon; zda je přijatelný pro konkrétní vozík, způsob jízdy a právní situaci, musí být zvlášť ověřeno.</p></article>
@@ -149,6 +165,35 @@ get_header();
     </div>
     <p class="zp-disclaimer"><strong>Další krok:</strong> pošlete dodavateli rozměry vstupu a přesné označení pomůcky, požádejte o návod a ověření konkrétní sestavy. Bez potvrzené bezpečné trasy ani jeden z pěti příkladů nepoužívejte k přepravě člověka.</p>
     <p><a class="zp-btn" href="#pracovni-list-rampa-schod">Připravit údaje před poptávkou</a></p>
+  </div></section>
+
+  <section id="nakup-rampy-rozhodnuti" class="zp-section zp-section-soft" aria-labelledby="zp-ramp-purchase-title"><div class="zp-wrap">
+    <p class="zp-kicker">Rozhodnutí před objednávkou</p>
+    <h2 id="zp-ramp-purchase-title" class="zp-section-title">Koupit skládací rampu, půjčit ližiny, nebo upravit vstup?</h2>
+    <p class="zp-guide-quick-answer"><strong>Nejdřív musí být potvrzený vhodný typ a bezpečný postup.</strong> Teprve potom má smysl srovnávat náklady. Rampa, která je výhodná pro občasnou návštěvu, nemusí být vhodná pro každodenní samostatný návrat domů. Stejně tak dvě nájezdové ližiny nejsou automaticky levnou náhradou souvislé plochy.</p>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card"><h3>Občasná návštěva nebo dočasné řešení</h3><p>Pokud je vstup potřeba zpřístupnit na omezenou dobu, zvažte po odborném ověření půjčení. Zeptejte se na přesný model, termín, dopravu, převzetí, vratnou kauci a instrukce k umístění. Než návštěva přijede, musí být domluvený bezpečný způsob vstupu i odchodu. Pokud to nelze potvrdit, zajistěte jiný přístup místo improvizace.</p></article>
+      <article class="zp-decision-card"><h3>Pravidelné používání přenosné rampy</h3><p>U každodenního použití řešte také hmotnost ve složeném stavu, místo na uložení, způsob zajištění konstrukce a kdo ji bude bezpečně připravovat. Ověřte návod výrobce pro venkovní používání i údržbu. Nákup dává smysl až tehdy, když jsou tyto podmínky splněné; samotný rozpočet nenahradí bezpečnost.</p></article>
+      <article class="zp-decision-card"><h3>Trvalý přístup nebo chybějící prostor</h3><p>Pokud není rovné místo pro manévrování nebo dveře zasahují do plánovaného nájezdu, požádejte o zaměření a technický návrh. Je-li přístup společný pro více obyvatel, projednejte úpravu s odpovědnou osobou. Nechte vyřešit odvodnění, požadované vlastnosti dveří a další související podmínky. Rampa je pouze jedna z možností.</p><p><a class="zp-text-link" href="https://www.altech.cz/poptavka-a-poradenstvi/ceny-bezbarierovych-reseni/cena-najezdovych-ramp-pro-vozickare/" target="_blank" rel="noopener noreferrer">Příklad odborného zaměření a cenové nabídky ALTECH</a> (nepartnerský zdroj, veřejná nabídka konzultace zkontrolovaná 6. 12. 2026).</p></article>
+    </div>
+    <h3>Modelový rozpočet: srovnávejte pouze rovnocenné řešení</h3>
+    <p>Představme si dvě hypotetické nabídky na tentýž odborně potvrzený typ rampy: koupě za 5 000 Kč včetně dopravy nebo půjčení za 500 Kč měsíčně s celkovými nevratnými poplatky 500 Kč a vratnou kaucí 1 000 Kč. Jde o výukové částky, nikoli nabídku uvedených výrobců. Předpokládáme neměnnou sazbu, plné vrácení kauce a nezapočítáváme budoucí servis ani prodej použité rampy.</p>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card"><h4>1 měsíc</h4><p><strong>Půjčení 1 000 Kč</strong> po vrácení kauce; součet všech plateb včetně kauce 2 000 Kč. Koupě 5 000 Kč.</p></article>
+      <article class="zp-decision-card"><h4>3 měsíce</h4><p><strong>Půjčení 2 000 Kč</strong> po vrácení kauce; součet všech plateb včetně kauce 3 000 Kč. Koupě 5 000 Kč.</p></article>
+      <article class="zp-decision-card"><h4>9 měsíců</h4><p><strong>Půjčení 5 000 Kč</strong> po vrácení kauce; součet všech plateb včetně kauce 6 000 Kč. Stejný konečný náklad jako modelová koupě.</p></article>
+    </div>
+    <p>Vratná kauce zvyšuje potřebnou hotovost, ale při plném vrácení není nákladem. Součet plateb za celé období nemusí být splatný při převzetí. Zjistěte také, zda lze pronájem prodloužit, co se stane při poškození a zda je potřeba pravidelná kontrola. Pro skutečné srovnání použijte písemné nabídky, nikoliv tento ilustrační rozpočet.</p>
+    <h3>Co musí dodavatel potvrdit před platbou</h3>
+    <ol class="zp-guide-steps">
+      <li><strong>Přesná varianta a návod:</strong> označení výrobku, určený způsob použití, přípustné parametry překážky a skutečná šířka využitelné plochy.</li>
+      <li><strong>Kompatibilita:</strong> konkrétní model pomůcky, její výrobní omezení, způsob ovládání, rozložení zatížení a případná potřeba odborného zaměření.</li>
+      <li><strong>Podklad a umístění:</strong> jak se konstrukce opírá či upevňuje, co se vyžaduje na obou koncích a jaké jsou podmínky venkovního použití.</li>
+      <li><strong>Úplná cena:</strong> doprava, případné zaměření, montáž, předání, servis, podmínky vrácení a skutečný termín dodávky.</li>
+    </ol>
+    <p>Pokud ještě nemáte ověřený vhodný typ pomůcky, začněte <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">porovnáním chodítek</a> nebo <a class="zp-text-link" href="<?php echo esc_url( home_url( '/invalidni-vozik/#poradce-vozik' ) ); ?>">poradcem pro vozík</a>. Změna pomůcky pouze kvůli dostupné rampě není bezpečný výběr. Pokud jde jen o nízký dveřní práh, <a class="zp-text-link" href="<?php echo esc_url( home_url( '/prahy-pro-choditko-a-vozik/#nabidka-upravy-prahu' ) ); ?>">připravte podklady k úpravě prahu</a>.</p>
+    <p class="zp-muted-copy">Katalogové produktové odkazy v článku jsou zdrojové, nikoli potvrzené affiliate nabídky. Při chybějícím údaji či nejasné bezpečnosti nekupujte pouze podle ceny. Zápraží neodesílá poptávku ani údaje o zdravotním stavu.</p>
+    <p><a class="zp-btn" href="#pracovni-list-rampa-schod">Připravit osm údajů pro dodavatele</a> · <a class="zp-text-link" href="#srovnani-ramp-na-schod">Zpět k porovnání pěti příkladů</a></p>
   </div></section>
 
   <section id="pracovni-list-rampa-schod" class="zp-section zp-section-soft" aria-labelledby="pracovni-list-rampa-nadpis"><div class="zp-wrap">

@@ -56,7 +56,7 @@ foreach ( array( 'senior-odmita-choditko', 'najezdova-rampa-na-jeden-schod', 'pr
   zp_assert( $input['isPartOf'] === $output['isPartOf'], 'Schema graph unexpectedly rewritten: ' . $slug );
 }
 zp_set_page( 'rollator-pro-seniory' );
-$recent = zp_schema( 'rollator-pro-seniory', '2026-11-29T07:00:00+00:00' );
+$recent = zp_schema( 'rollator-pro-seniory', '2026-12-06T07:00:00+00:00' );
 zp_assert(
   $recent === zaprazi_2_yoast_material_webpage_date( $recent ),
   'A genuine more recent modification must never be moved backwards'
@@ -80,6 +80,6 @@ $GLOBALS['zp_test_is_page'] = false;
 zp_assert( $post === zaprazi_2_yoast_material_webpage_date( $post ), 'Non-page request mutated' );
 $GLOBALS['zp_test_is_page'] = true;
 $latePublished = zp_schema( 'rollator-pro-seniory', '2026-10-06T20:35:01+00:00' );
-$latePublished['datePublished'] = '2026-12-01T00:00:00+00:00';
+$latePublished['datePublished'] = '2026-12-07T00:00:00+00:00';
 zp_assert( $latePublished === zaprazi_2_yoast_material_webpage_date( $latePublished ), 'Schema predates publication' );
 echo "PASS Yoast material dateModified 25 source slugs, positive/negative scope and chronology\n";

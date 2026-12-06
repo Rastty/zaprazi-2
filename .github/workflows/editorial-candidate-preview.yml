@@ -1,0 +1,38 @@
+name: Editorial candidate layout preview
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/editorial-candidate-preview.yml"
+      - "scripts/editorial-candidate-preview.mjs"
+      - "page-choditka-pro-seniory.php"
+      - "page-pujceni-choditka.php"
+      - "page-prahy-pro-choditko-a-vozik.php"
+      - "page-najezdova-rampa-na-jeden-schod.php"
+      - "page-co-zmerit-pred-vyberem-choditka.php"
+      - "style.css"
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-package-lock puppeteer-core@24
+      - run: node scripts/editorial-candidate-preview.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-layout-preview
+          path: .editorial-preview/*.png
+          include-hidden-files: true
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-layout-report
+          path: .editorial-preview/layout-report.json
+          include-hidden-files: true
+          retention-days: 7

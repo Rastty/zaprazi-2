@@ -23,6 +23,7 @@ get_header();
         <a class="zp-text-link" href="#jak-pujcit-choditko">Jak postupovat při půjčení chodítka</a>
         <a class="zp-text-link" href="#ceny">Příklady cen a osm sazeb pro kalkulačku (29. 11. 2026)</a>
         <a class="zp-text-link" href="#pujcovny-choditek-podle-mesta">Půjčovny podle města</a>
+        <a class="zp-text-link" href="#pujcovna-choditek-ustecky-kraj">Půjčovna chodítek: Teplice, Most a Ústecký kraj</a>
         <a class="zp-text-link" href="#pujcovna-noano">NOANO: další tři možnosti pronájmu</a>
         <a class="zp-text-link" href="#rozpocet-pujceni-choditka"><?php echo $zp_rental_is_fresh ? 'Spočítat orientační půjčovné' : 'Proč nyní nelze přepočítat starší ceny'; ?></a>
         <a class="zp-text-link" href="#porovnani-koupe-a-pujceni">Porovnat koupi a půjčení</a>
@@ -343,7 +344,7 @@ get_header();
       <p class="zp-kicker">Kde půjčit · místní možnosti</p>
       <h2 id="zp-regional-rentals-title" class="zp-section-title">Kde si půjčit chodítko nebo rollátor v ČR?</h2>
       <p class="zp-guide-quick-answer"><strong>Začněte v místě bydliště:</strong> kromě komerčních půjčoven mají chodítka v nabídce také některé charity a sociální poradny. Místní výpůjčka může ušetřit cestu a usnadnit vrácení. Nejprve ověřte bezpečný typ pomůcky, pak kontaktujte konkrétní poskytovatele.</p>
-      <p>Přehled níže je výběr veřejně doložených služeb, nikoli úplný seznam všech půjčoven nebo žebříček podle ceny. Informace z webů poskytovatelů zkontrolovány 28. 11. 2026. Uvedené částky zachycují zveřejněné sazby k tomuto datu, nikoli aktuální rezervaci; sklad, konečnou cenu, podmínky pro klienty a provoz ověřte před cestou.</p>
+      <p>Přehled níže je výběr veřejně doložených služeb, nikoli úplný seznam všech půjčoven nebo žebříček podle ceny. Informace z webů poskytovatelů zkontrolovány 28. 11. 2026, nová položka Zdravotníček 6. 12. 2026. Uvedené částky zachycují zveřejněné sazby k uvedeným datům, nikoli aktuální rezervaci; sklad, konečnou cenu, podmínky pro klienty a provoz ověřte před cestou.</p>
       <div class="zp-rental-grid">
         <article class="zp-rental-card">
           <p class="zp-acquisition-label">Praha</p>
@@ -386,6 +387,16 @@ get_header();
           <p><strong>Co uvádí v nabídce:</strong> Chodítka v půjčovně odborné poradny.</p>
           <p>Lužická 101/7. Smlouva o nájmu; zveřejněný ceník od 1. 1. 2026. Potvrďte konkrétní model a možnost prodloužení.</p>
           <a class="zp-link-btn" href="https://www.trendvozickaru.cz/socialni-sluzby/pujcovna-kompenzacnich-pomucek" target="_blank" rel="noopener noreferrer">Otevřít ceník a podmínky</a>
+        </article>
+        <article class="zp-rental-card" id="pujcovna-choditek-ustecky-kraj">
+          <p class="zp-acquisition-label">Teplice, Most a Ústecký kraj</p>
+          <h3>Zdravotníček – půjčovna chodítek</h3>
+          <p><strong>Co uvádí v nabídce:</strong> Pevné a krokovací chodítko, rollátor a dvě konstrukce s vyšší oporou. Výdej a vrácení na prodejnách v Teplicích a Mostě, dovoz po Ústeckém kraji.</p>
+          <p><strong>Ceníkový snímek 6. 12. 2026:</strong> při 1–30 dnech pevné chodítko 13 Kč/den, krokovací a rollátor 15 Kč/den. Minimální zápůjčka 14 dní, vratná záloha u těchto tří typů 400 Kč.</p>
+          <p>Za 14 dní tak pevné chodítko vychází na 182 Kč a rollátor na 210 Kč; za 30 dní rollátor na 450 Kč. S vratnou zálohou jde u rollátoru o 610 Kč, resp. 850 Kč před případnou dopravou, pokud je celé půjčovné hrazeno při převzetí. Ověřte způsob platby a podmínky vrácení zálohy.</p>
+          <p>Poskytovatel uvádí jiná denní pásma při delším pronájmu. Předem si potvrďte celkový výpočet, dopravu oběma směry, skutečný termín a přesný model. Sazby nejsou živou nabídkou a neprokazují vhodnost pomůcky.</p>
+          <a class="zp-link-btn" href="https://www.zdravotnicek.cz/pujcovna-choditka/" target="_blank" rel="noopener noreferrer">Ověřit aktuální ceník chodítek</a>
+          <p><a class="zp-text-link" href="https://www.zdravotnicek.cz/pujcovna-zdravotnich-pomucek/" target="_blank" rel="noopener noreferrer">Podmínky dovozu a vrácení v kraji</a> · <a class="zp-text-link" href="#porovnani-koupe-a-pujceni">Porovnat s koupí</a></p>
         </article>
       </div>
       <p class="zp-muted-copy">Odkazy vedou přímo na poskytovatele, bez affiliate provize. V Olomouci Charita na svém webu k 28. 11. 2026 uváděla <a class="zp-text-link" href="https://www.olomouc.charita.cz/nase-sluzby/seniori-a-pecujici/pujcovna-kompenzacnich-pomucek/" target="_blank" rel="noopener noreferrer">dočasné uzavření půjčovny</a>; před návštěvou zkontrolujte aktuální oznámení.</p>

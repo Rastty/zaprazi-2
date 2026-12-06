@@ -10,6 +10,11 @@ on:
       - "page-najezdova-rampa-na-jeden-schod.php"
       - "page-co-zmerit-pred-vyberem-choditka.php"
       - "style.css"
+      - "page-sprchovaci-zidle-pro-seniory.php"
+      - "page-sprchova-zidle-maly-kout-80x80.php"
+      - "page-nastavec-na-wc-pro-seniory.php"
+      - "page-madlo-k-wc-pro-seniory.php"
+      - "page-sedatko-do-vany-pro-seniory.php"
 permissions:
   contents: read
 jobs:
@@ -22,17 +27,23 @@ jobs:
           node-version: 20
       - run: npm install --no-save --no-package-lock puppeteer-core@24
       - run: node scripts/editorial-candidate-preview.mjs
+      - run: mv .editorial-preview .editorial-preview-mobility
+      - run: node scripts/editorial-candidate-preview.mjs --bathroom
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: editorial-layout-preview
-          path: .editorial-preview/*.png
+          path: |
+            .editorial-preview/*.png
+            .editorial-preview-mobility/*.png
           include-hidden-files: true
           retention-days: 7
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: editorial-layout-report
-          path: .editorial-preview/layout-report.json
+          path: |
+            .editorial-preview/layout-report.json
+            .editorial-preview-mobility/layout-report.json
           include-hidden-files: true
           retention-days: 7

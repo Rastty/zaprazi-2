@@ -1,6 +1,8 @@
 # Zápraží 2.0 — PROJECT_STATE
 
-**6. 12. 2026: 0.8.262 LIVE, plně akceptováno (Chrome 9/9); ověřený runtime main=dev `fdb6f71`.**
+**6. 12. 2026: poslední nezávisle akceptované produkční vydání 0.8.262 LIVE, plně akceptováno (Chrome 9/9); zdroj akceptovaného runtime `fdb6f71`.**
+
+**0.8.263 MERGED, main=dev `6d669bae44361d5555d2b9f034b2b6bb6abd8c66`, WordPress nasazení a postdeploy akceptace dosud nepotvrzené.** [#1000](https://github.com/Rastty/zaprazi-2/pull/1000), [postmerge CI](https://github.com/Rastty/zaprazi-2/actions/runs/47658889325), [ref preflight](https://github.com/Rastty/zaprazi-2/actions/runs/47658895198).
 
 ## CÍL
 Bezpečně a samostatně doma: problém → poradce → řešení → koupit / půjčit / prověřit úhradu → bezpečný další krok. Obchodní milník = připsaná **schválená affiliate provize** (UNKNOWN).
@@ -30,7 +32,7 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 - Předchozí přijaté produkční vydání **0.8.261** — [#993](https://github.com/Rastty/zaprazi-2/pull/993):** čtyři karty pro již pořízené nevyužívané chodítko, FAQ 6→7, tři kontextové odkazy, SEO popis a 25. materiální datum. [CI](https://github.com/Rastty/zaprazi-2/actions/runs/46484846163), [predeploy Chrome/SEO](https://github.com/Rastty/zaprazi-2/actions/runs/46483665708), [XML](https://github.com/Rastty/zaprazi-2/actions/runs/46483665675) PASS; [produkční Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46486702731), [monitor 0.8.261](https://github.com/Rastty/zaprazi-2/actions/runs/46486639260), [availability smoke](https://github.com/Rastty/zaprazi-2/actions/runs/46487565314) PASS; #991 uzavřen jako duplicita. Merge 30. 11., dev synchronizován. GSC mergedDate není datum nasazení ani indexace.
 
 ## DALŠÍ PRIORITA
-1. Integrovaný kandidát [#999](https://github.com/Rastty/zaprazi-2/pull/999): přenést pouze redakční delta na 0.8.262 (zachovat servisní sekci), zkontrolovat material dates, release manifest a CI před samostatným vydáním 0.8.263. #995 je již obsažen v #997, samostatně neslučovat. #948 stále neautorizován.
-2. Aktivovat/ověřit CJ property/PID a eHUB doménu, získat autorizovanou provizní evidenci; readiness není provize.
+1. Dokončit WordPress Pull + Deploy 0.8.263 a přesnou produkční akceptaci (integrity, affiliate a 14 poradců). #999 již nahrazen a uzavřen, #995 obsažen v #997. Poté integrace redakčních kandidátů [#1003](https://github.com/Rastty/zaprazi-2/pull/1003) (regionální půjčovny) a [#1001](https://github.com/Rastty/zaprazi-2/pull/1001) (sprchovací židle, až pokud P0 neblokuje rozšíření). #948 stále neautorizován.
+2. Aktivovat/ověřit CJ property/PID a eHUB doménu, získat autorizovanou provizní evidenci; readiness není provize. Přímý affiliate [Zdravotníček #1002](https://github.com/Rastty/zaprazi-2/issues/1002): majitel 6. 12. potvrdil odeslání registrace; program v přípravě, čeká na kontakt/aktivaci. Finální podmínky, deeplinky, přesný REF a provize UNKNOWN. Žádné nové CTA do ověření.
 3. Paralelní kandidát [NOANO #946](https://github.com/Rastty/zaprazi-2/issues/946): veřejná odměňovaná spolupráce pro poskytovatele sociálních služeb; způsobilost Zápraží a podmínky UNKNOWN. Poptávka připravena, neodeslána. Pilot jen stávající `/pujceni-choditka/` po schválení a release acceptance, bez zdravotních dat a bez nových slotů. Přednost CJ/eHUB; [Empolas DMA 100, 4 % / 30 dní](https://github.com/Rastty/zaprazi-2/issues/857#issuecomment-7288250633), přesný REF/IFU, publisher a provizní způsobilost HOLD. [Jistý krok #990](https://github.com/Rastty/zaprazi-2/issues/990): 1 000 Kč za zaplacenou montáž, registrace neschválena, mimo P0.
 4. Po obnovení analytiky měřit kvalifikované organické vstupy → consented guide_advisor_click → builder_start → merchant klik → skutečné schválené provize.

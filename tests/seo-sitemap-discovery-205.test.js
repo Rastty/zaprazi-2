@@ -37,7 +37,7 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
     "$before=['loc'=>'http://zaprazi.cz/pujceni-choditka/','mod'=>'2026-10-02T10:00:00+00:00'];",
     "$rent=(object)['post_type'=>'page','post_status'=>'publish','post_name'=>'pujceni-choditka'];",
     "$r1=zaprazi_2_https_sitemap_entry($before,'post',$rent);",
-    "$r2=zaprazi_2_https_sitemap_entry(['loc'=>'https://zaprazi.cz/pujceni-choditka/','mod'=>'2026-11-30T12:00:00+00:00'],'post',$rent);",
+    "$r2=zaprazi_2_https_sitemap_entry(['loc'=>'https://zaprazi.cz/pujceni-choditka/','mod'=>'2026-12-06T12:00:00+00:00'],'post',$rent);",
     "$revised=(object)['post_type'=>'page','post_status'=>'publish','post_name'=>'senior-malo-pije'];",
     "$r3=zaprazi_2_https_sitemap_entry(['loc'=>'https://zaprazi.cz/senior-malo-pije/','mod'=>'2026-10-01'],'post',$revised);",
     "$draft=(object)['post_type'=>'page','post_status'=>'draft','post_name'=>'pujceni-choditka'];",
@@ -66,7 +66,7 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
   assert.equal(renderedDate(x.r1),"2026-12-06");
   assert.equal(renderedDate(x.r2),"2026-12-06");
   assert.equal(renderedDate(x.r3),"2026-11-18");
-  assert.equal(x.r2.mod,"2026-12-06T00:00:00+00:00");
+  assert.equal(x.r2.mod,"2026-12-06T12:00:00+00:00");
   assert.equal(x.r3.mod,"2026-11-18T00:00:00+00:00");
   assert.equal(x.r4.mod,"2026-10-02T10:00:00+00:00");
   assert.equal(x.r5.mod,"2026-10-01");
@@ -79,5 +79,5 @@ test("Only materially changed canonical pages receive bounded sitemap lastmod",(
     "kompenzacni-pomucky-pro-seniory","co-zmerit-pred-vyberem-choditka",
     "choditka-pro-seniory","rollator-pro-seniory","senior-nemuze-vstat-z-postele",
     "jak-vybrat-pecovatelskou-sluzbu","navrat-z-nemocnice",
-    "otazky-pred-propustenim-z-nemocnice","senior-malo-pije","prevoz-seniora-k-lekari","oblekani-ponozek-a-kalhot-bez-ohybani","vstavani-z-kresla-pro-seniora","najezdova-rampa-na-jeden-schod","prahy-pro-choditko-a-vozik","schody-pro-seniora-doma","choditko-do-bytu-pro-seniory","toaletni-zidle-pro-seniory","sprchovaci-zidle-pro-seniory","nastavec-na-wc-pro-seniory"].sort());
+    "otazky-pred-propustenim-z-nemocnice","senior-malo-pije","prevoz-seniora-k-lekari","oblekani-ponozek-a-kalhot-bez-ohybani","vstavani-z-kresla-pro-seniora","najezdova-rampa-na-jeden-schod","prahy-pro-choditko-a-vozik","schody-pro-seniora-doma","choditko-do-bytu-pro-seniory","toaletni-zidle-pro-seniory","sprchovaci-zidle-pro-seniory","nastavec-na-wc-pro-seniory","sprchova-zidle-maly-kout-80x80"].sort());
 });

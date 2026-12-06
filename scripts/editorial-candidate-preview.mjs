@@ -3,7 +3,14 @@ import {mkdirSync,writeFileSync} from "node:fs";
 import {resolve} from "node:path";
 import {pathToFileURL} from "node:url";
 import puppeteer from "puppeteer-core";
-const pages={
+const bathroomPages={
+ "sprchovaci-zidle-pro-seniory":["srovnani-sprchovacich-zidli","poptavka-sprchovaci-zidle"],
+ "sprchova-zidle-maly-kout-80x80":["modely-v-malem-koutu","rozhodovaci-tabulka-sprcha"],
+ "nastavec-na-wc-pro-seniory":["schema-vysky-nastavce-grafika","srovnani-nastavcu-na-wc"],
+ "madlo-k-wc-pro-seniory":["mereni-a-nabidka-opory","srovnani-madel-a-opor"],
+ "sedatko-do-vany-pro-seniory":["mereni-a-nabidka-sedatka","srovnani-sedatek-do-vany"]
+};
+const pages=process.argv.includes("--bathroom")?bathroomPages:{
  "choditka-pro-seniory":["ceny-choditek"],
  "pujceni-choditka":["modelovy-rozpocet-choditka","pujcovna-choditek-ustecky-kraj"],
  "prahy-pro-choditko-a-vozik":["schema-mereni-prahu","nabidka-upravy-prahu"],
@@ -47,6 +54,27 @@ try{
     }
     return {viewport,documentWidth:document.documentElement.scrollWidth,problems:[...new Set(problems)],cssLoaded:!!document.querySelector("link[rel=stylesheet]").sheet};
    },sections);
+   if(Object.hasOwn(bathroomPages,slug)&&width===1440){
+    const editorial=await page.evaluate(()=>{
+     const exclude=".zp-advisor-section,.zp-hero-actions,.zp-paper-checklist,form,[role=form],fieldset,nav,aside,footer,svg,script,style,[hidden],[aria-hidden=true]";
+     const root=document.querySelector("main");
+     const blocks="p,h1,h2,h3,h4,li,figcaption";
+     const getCount=()=>{
+      const values=[...root.querySelectorAll(blocks)].filter(el=>!el.closest(exclude)&&el.getClientRects().length&&getComputedStyle(el).visibility!=="hidden"&&!el.parentElement.closest(blocks)).map(el=>el.innerText.replace(/\s+/g," ").trim()).filter(Boolean);
+      return [...new Set(values)].reduce((n,b)=>n+(b.match(/\p{L}+(?:[-’']\p{L}+)*/gu)||[]).length,0);
+     };
+     const initialCount=getCount();
+     const expanded=[...root.querySelectorAll("details:not([open])")].filter(el=>!el.closest(exclude));
+     expanded.forEach(el=>el.open=true);
+     const readerAccessibleCount=getCount();
+     expanded.forEach(el=>el.open=false);
+     const ids=[...root.querySelectorAll("[id]")].map(el=>el.id);
+     return {initialCount,readerAccessibleCount,minimum:1800,h1:root.querySelectorAll("h1").length,duplicateIds:ids.filter((id,i)=>ids.indexOf(id)!==i),missingAnchors:[...root.querySelectorAll('a[href^="#"]')].map(el=>el.getAttribute("href").slice(1)).filter(id=>id&&!document.getElementById(id))};
+    });
+    data.editorial=editorial;
+    console.log("ZP_BATHROOM_EDITORIAL_COUNT "+JSON.stringify({slug,...editorial}));
+    if(editorial.initialCount<1800||editorial.readerAccessibleCount<1800||editorial.h1!==1||editorial.duplicateIds.length||editorial.missingAnchors.length)data.problems.push("editorial count or structural gate");
+   }
    results.push({slug,width,...data});console.log("ZP_EDITORIAL_LAYOUT "+JSON.stringify(results.at(-1)));
    await page.screenshot({path:resolve(dir,slug+"-"+width+"-hero.png")});
    for(const id of sections){

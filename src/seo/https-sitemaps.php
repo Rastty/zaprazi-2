@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_264 */
+/* ZP_RELEASE_0_8_265 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -98,6 +98,8 @@ add_filter( 'wpseo_sitemap_index_links', 'zaprazi_2_https_sitemap_index_links', 
  * bath transfer model comparisons, with measured dimensions and price context.
  * 2026-11-29: nine local transport tariffs and two substantial buying guides
  * (dressing and lift chairs); only these three editorial URLs are added.
+ * 2026-12-06: five Bathroom/WC buying guides gained substantive geometry,
+ * acquisition examples and supplier handoff checks (0.8.265).
  * These are source-backed content changes, not release or deploy timestamps.
  */
 function zaprazi_2_material_sitemap_page_dates() {
@@ -108,14 +110,15 @@ function zaprazi_2_material_sitemap_page_dates() {
     'schody-pro-seniora-doma' => '2026-11-29T00:00:00+00:00',
     'choditko-do-bytu-pro-seniory' => '2026-12-06T00:00:00+00:00',
     'toaletni-zidle-pro-seniory' => '2026-11-29T00:00:00+00:00',
-    'sprchovaci-zidle-pro-seniory' => '2026-11-29T00:00:00+00:00',
-    'nastavec-na-wc-pro-seniory' => '2026-11-29T00:00:00+00:00',
+    'sprchovaci-zidle-pro-seniory' => '2026-12-06T00:00:00+00:00',
+    'sprchova-zidle-maly-kout-80x80' => '2026-12-06T00:00:00+00:00',
+    'nastavec-na-wc-pro-seniory' => '2026-12-06T00:00:00+00:00',
     'prevoz-seniora-k-lekari' => '2026-11-29T00:00:00+00:00',
     'oblekani-ponozek-a-kalhot-bez-ohybani' => '2026-11-29T00:00:00+00:00',
     'vstavani-z-kresla-pro-seniora' => '2026-11-29T00:00:00+00:00',
     'pujceni-choditka' => '2026-12-06T00:00:00+00:00',
-    'madlo-k-wc-pro-seniory' => '2026-11-29T00:00:00+00:00',
-    'sedatko-do-vany-pro-seniory' => '2026-11-29T00:00:00+00:00',
+    'madlo-k-wc-pro-seniory' => '2026-12-06T00:00:00+00:00',
+    'sedatko-do-vany-pro-seniory' => '2026-12-06T00:00:00+00:00',
     'choditko-na-pojistovnu' => '2026-11-27T00:00:00+00:00',
     'koupelna-a-wc' => '2026-11-09T00:00:00+00:00',
     'kompenzacni-pomucky-pro-seniory' => '2026-11-09T00:00:00+00:00',

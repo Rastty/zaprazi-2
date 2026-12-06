@@ -37,8 +37,8 @@
   "nodes": {
     "safety_qa": {
       "status": "verified",
-      "verifiedRelease": "0.8.263",
-      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/47662838238"
+      "verifiedRelease": "0.8.264",
+      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/47683438526"
     },
     "affiliate_audit": {
       "status": "in_progress",

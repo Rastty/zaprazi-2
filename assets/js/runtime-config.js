@@ -1,2 +1,2 @@
-// ZP_RELEASE_0_8_264
+// ZP_RELEASE_0_8_265
 window.ZaPraziRuntime = window.ZaPraziRuntime || { affiliateMap: {} };

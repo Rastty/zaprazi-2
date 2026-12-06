@@ -1348,7 +1348,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Chodítko na pojišťovnu v roce 2026: jak řešit ePoukaz, u koho ověřit úhradu a doplatek a proč nekupovat pomůcku předem. Praktický postup.';
   }
   if ( is_page( 'pujceni-choditka' ) ) {
-    return 'Půjčení chodítka či rollátoru: 11 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců, kauce, půjčovny podle města a porovnání nákladů s koupí.';
+    return 'Půjčení chodítka a rollátoru: příklady cen, kauce, půjčovny v 7 oblastech a kalkulačka nákladů. Porovnejte pronájem s koupí.';
   }
   if ( zaprazi_2_is_bathroom_page() ) {
     return 'Jak vybrat pomůcky do koupelny pro seniory: nástavec na WC, madlo, sprchovací či toaletní židli a sedátko do vany podle přesunu, prostoru a stability.';
@@ -1360,7 +1360,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Antidekubitní matrace na polohovací postel: 3 modely, pěna a kompresor, rozměry, zatížení, kompatibilita zábran, pronájem a kontrolní seznam.';
   }
   if ( zaprazi_2_is_one_step_ramp_page() ) {
-    return 'Nájezdová rampa na jeden schod: výpočet sklonu, 5 katalogových příkladů s cenami, nosností a půjčením. Co změřit a ověřit před nákupem.';
+    return 'Nájezdová rampa na jeden schod: schéma délky a sklonu, 5 katalogových příkladů, ceny a porovnání koupě s půjčením. Co ověřit před nákupem.';
   }
   if ( zaprazi_2_is_suction_grab_bar_page() ) {
     return 'Přísavné madlo do koupelny bez vrtání: proč nestačí jako nosná opora, jak bezpečně řešit vstávání z WC či vany a co ověřit před koupí.';
@@ -1408,7 +1408,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Rollátor se sedátkem pro seniory: kdy lze bezpečně odpočívat, jak vybrat brzdy a rozměry. MEYRA Ideal a Rollator 2: ceny a možnosti pořízení.';
   }
   if ( zaprazi_2_is_mobility_hub_page() ) {
-    return 'Průvodce chodítky pro seniory: rozdíl mezi čtyřbodovým, dvoukolovým chodítkem a rollátorem, parametry před nákupem, půjčení a pojišťovna.';
+    return 'Chodítka pro seniory: srovnání 3 typů, konkrétní cenové příklady, rozměry a bezpečný výběr. Kdy koupit, půjčit nebo ověřit úhradu.';
   }
   return $description;
 }
@@ -3111,7 +3111,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( zaprazi_2_is_bed_hair_washing_page() ) return 'Mytí vlasů na lůžku doma: nafukovací vanička, bezoplachová čepice, bezpečný postup, sedm kontrol a kdy požádat o pomoc sestru.';
   if ( is_page( 'madlo-na-sadrokarton-u-wc' ) ) return 'Madlo do sádrokartonu u WC? Sedm kontrol nosné konstrukce, ukotvení, umístění a rozdíl proti samostatné toaletní opoře, než cokoli namontujete.';
   if ( is_page( 'toaletni-zidle-vedle-postele' ) ) return 'Toaletní židle k posteli: 7 kontrol volného prostoru, výšky sedu, osvětlení a bezpečného přesunu. Pomocník, kolečka, hygiena a bezpečný výběr.';
-  if ( is_page( 'prahy-pro-choditko-a-vozik' ) ) return 'Chodítko či vozík naráží do prahu? Porovnejte 6 nájezdových klínů a můstků, rozměry a orientační ceny. Sedm kontrol před úpravou.';
+  if ( is_page( 'prahy-pro-choditko-a-vozik' ) ) return 'Chodítko nebo vozík naráží do prahu? Schéma měření, 6 klínů a můstků s cenovými příklady a vzor poptávky. Ověřte řešení před koupí.';
   if ( is_page( 'sprchova-zidle-maly-kout-80x80' ) ) return 'Vejde se sprchová židle do koutu 80 × 80 cm? Sedm kontrol skutečné šířky, vstupu, vaničky, opory a bezpečného usedání před nákupem.';
   if ( is_page( 'senior-spadl-doma' ) ) return 'Senior spadl doma? Jak poznat, kdy volat 155, čemu se vyhnout při zvedání, sedm kroků pro rodinu a odkazy na praktické poradce pro bezpečnější byt.';
   if ( is_page( 'senior-nemuze-vstat-z-postele' ) ) return 'Senior nedokáže vstát z postele? Bezpečný první krok, 5 příkladů madel a hrazd, rozměry a omezení. Sedm kontrol lůžka před výběrem pomůcky.';
@@ -3129,7 +3129,7 @@ function zaprazi_2_resource_description( $description ) {
     return 'Jak správně změřit délku a šířku obou chodidel před výběrem bot pro seniora. Šest kroků doma, kontrola velikosti konkrétního modelu a praktický poradce.';
   }
   if ( zaprazi_2_is_walker_measurements_page() ) {
-    return 'Co změřit doma před pořízením chodítka nebo rollátoru: výška madel, dveře, otočení, brzdy, nosnost, sed a složení. Praktický seznam a bezpečné poradce.';
+    return 'Co změřit před výběrem chodítka: 7 kontrol, názorné měření dveří, srovnání 3 modelů a tiskový seznam. Ověřte parametry před nákupem.';
   }
   if ( zaprazi_2_is_night_wc_page() ) {
     return 'Noční cesta z postele na WC: praktická kontrola světla, překážek, vstávání, chůze a bezpečného návratu. Sedm bodů a návazní poradci.';

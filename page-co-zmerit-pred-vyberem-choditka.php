@@ -102,11 +102,11 @@ get_header();
           <path d="M25 95 H172 V118 H25 Z M468 95 H615 V118 H468 Z" fill="#afc0b5" stroke="#344b42" stroke-width="2"/>
           <path d="M172 95 V29 H192 V118 H172 Z" fill="#a2b3a8" stroke="#344b42" stroke-width="2"/>
           <path d="M192 118 A86 86 0 0 0 278 32" stroke="#31594c" stroke-dasharray="5 5" fill="none" stroke-width="2"/>
-          <g fill="none" stroke="#31594c" stroke-width="3"><path d="M195 106 H465 M204 99 L195 106 L204 113 M456 99 L465 106 L456 113"/><path d="M235 179 H425 M244 172 L235 179 L244 186 M416 172 L425 179 L416 186"/></g>
+          <g fill="none" stroke="#31594c" stroke-width="3"><path d="M195 106 H465 M204 99 L195 106 L204 113 M456 99 L465 106 L456 113"/><path d="M222 179 H439 M231 172 L222 179 L231 186 M430 172 L439 179 L430 186"/></g>
           <path d="M235 208 V145 H425 V208" fill="none" stroke="#344b42" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
           <rect x="227" y="205" width="17" height="22" rx="5" fill="#344b42"/><rect x="417" y="205" width="17" height="22" rx="5" fill="#344b42"/>
-          <path d="M315 65 H405 M405 65 L393 53 M405 65 L393 77" stroke="#31594c" stroke-width="3" fill="none" stroke-linecap="round"/>
-          <g fill="#20362c" font-family="system-ui,sans-serif" font-weight="700" font-size="24"><text x="330" y="97" text-anchor="middle">A</text><text x="330" y="171" text-anchor="middle">B</text><text x="360" y="50" text-anchor="middle">C</text></g>
+          <path d="M305 46 H422 V79 H305 Z" fill="none" stroke="#31594c" stroke-width="2" stroke-dasharray="5 4"/><path d="M335 68 Q350 48 391 62 M391 62 L381 52 M391 62 L379 71" stroke="#31594c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-weight="700" font-size="24"><text x="330" y="97" text-anchor="middle">A</text><text x="330" y="171" text-anchor="middle">B</text><text x="360" y="38" text-anchor="middle">C</text></g>
           <text x="330" y="263" text-anchor="middle" fill="#20362c" font-family="system-ui,sans-serif" font-size="20">Chodítko – schematický půdorys</text>
         </svg>
         <figcaption id="zp-walker-door-caption"><strong>A</strong> = skutečný průchod při otevřených dveřích; <strong>B</strong> = celková šířka rámu; <strong>C</strong> = místo potřebné pro změnu směru a bezpečné vedení pomůcky. Vlastní ilustrace, není v měřítku a nezobrazuje doporučenou rezervu.</figcaption>

@@ -166,13 +166,13 @@ get_header();
           </g>
           <rect x="368" y="98" width="216" height="18" rx="5" fill="#a8cbbb" stroke="#31594c" stroke-width="2.5"/>
           <g stroke="#31594c" stroke-width="2" fill="none">
-            <path d="M59 190 H251 M67 184 L59 190 L67 196 M243 184 L251 190 L243 196"/>
+            <path d="M62 154 H248 M70 148 L62 154 L70 160 M240 148 L248 154 L240 160"/>
             <path d="M529 143 V263 M523 151 L529 143 L535 151 M523 255 L529 263 L535 255"/>
             <path d="M513 287 H616 M521 281 L513 287 L521 293 M608 281 L616 287 L608 293"/>
           </g>
           <g fill="#20362c" font-family="system-ui,sans-serif" font-size="21" font-weight="700" text-anchor="middle">
             <text x="155" y="57">Na okraji vany</text><text x="476" y="57">Transferová lavice</text>
-            <text x="155" y="182">A</text><text x="545" y="206">B</text><text x="564" y="313">C</text>
+            <text x="155" y="179">A</text><text x="545" y="206">B</text><text x="564" y="313">C</text>
           </g>
           <text x="155" y="290" text-anchor="middle" fill="#20362c" font-family="system-ui,sans-serif" font-size="17">Uchycení na okrajích</text>
         </svg>
@@ -197,6 +197,9 @@ get_header();
       <h3>Rozpočet při krátkodobé potřebě a při trvalém používání</h3>
       <p>Představte si dvě čistě modelové nabídky na tutéž předem ověřenou pomůcku. Nákup stojí 2 400 Kč včetně dopravy, pronájem 350 Kč měsíčně a jednorázová doprava oběma směry celkem 300 Kč. Kauce 500 Kč se při splnění podmínek vrací. Po jednom měsíci činí konečný náklad 650 Kč, po třech měsících 1 350 Kč a po šesti měsících 2 400 Kč. Kauce zvyšuje průběžnou potřebu peněz o 500 Kč, ale při úplném vrácení není konečným nákladem. Nejde o ceny konkrétních prodejců ani půjčoven; vyžádejte si vlastní srovnatelné nabídky.</p>
       <p>Při krátkodobé potřebě může mít význam půjčení, pokud je vhodný model skutečně dostupný. U delšího používání porovnejte nejen náklady, ale také možnost údržby, výměny při změně potřeb a termín dodání. Pokud se zvažuje hrazená alternativa, nejprve potvrďte přesný prostředek a účinné podmínky úhrady. Nákup běžného maloobchodního modelu nepředstavuje příslib zpětného proplacení pojišťovnou.</p>
+      <h3>Co připravit k předání a kontrole dodané pomůcky</h3>
+      <p>Ještě před dodáním si ujasněte, kdo zkontroluje shodu objednaného a dodaného modelu a případně sestaví konstrukci podle jejího návodu. U půjčené pomůcky si vyžádejte informace o předchozí kontrole stavu, úplnosti a hygienické přípravě. U zakoupené pomůcky si ponechte návod, objednací kód a doklad pro případ reklamace. Pokud chybí upevňovací díl, koncovka či jiná součást, neimprovizujte náhradou z domácnosti.</p>
+      <p>Při plánování koupelny myslete i na to, co se stane po skončení hygieny: bude přístup k ručníku a dveřím možný bez nebezpečného natahování a bude cesta z koupelny volná? Pokud je potřeba pomoc druhé osoby, domluvte ji předem a nečekejte, že samotná instalace sedátka odstraní potřebu asistence. Při změně schopností člověka nebo při výměně pomůcky znovu ověřte vhodnost celé sestavy. Dříve bezpečně ověřený model neznamená automaticky bezpečné používání v nové situaci.</p>
       <h3>Co napsat dodavateli před objednáním</h3>
       <div class="zp-panel">
         <p>Dobrý den, zvažuji sedátko BS008 / lavici P2203. Vnitřní šířka vany v uvažovaném místě je ______ cm, tvar okrajů ______, výška okraje nad podlahou ______ cm a volný prostor vedle vany ______. Prosím o návod a potvrzení kompatibility přesného modelu, potřebné místo pro uchycení či opěrné nohy, výšku sedu po instalaci, nosnost, aktuální úplnou cenu s dopravou a termín dodání. Jak lze výrobek vrátit při zjištění nekompatibility bez použití? Děkuji.</p>

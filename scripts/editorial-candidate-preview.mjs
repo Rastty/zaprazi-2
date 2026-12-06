@@ -6,7 +6,7 @@ import puppeteer from "puppeteer-core";
 const bathroomPages={
  "sprchovaci-zidle-pro-seniory":["srovnani-sprchovacich-zidli","poptavka-sprchovaci-zidle"],
  "sprchova-zidle-maly-kout-80x80":["modely-v-malem-koutu","rozhodovaci-tabulka-sprcha"],
- "nastavec-na-wc-pro-seniory":["schema-vysky-nastavce","poptavka-nastavce-wc"],
+ "nastavec-na-wc-pro-seniory":["schema-vysky-nastavce-grafika","srovnani-nastavcu-na-wc"],
  "madlo-k-wc-pro-seniory":["mereni-a-nabidka-opory","srovnani-madel-a-opor"],
  "sedatko-do-vany-pro-seniory":["mereni-a-nabidka-sedatka","srovnani-sedatek-do-vany"]
 };

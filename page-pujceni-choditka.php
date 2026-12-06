@@ -345,43 +345,53 @@ get_header();
       <h2 id="zp-regional-rentals-title" class="zp-section-title">Kde si půjčit chodítko nebo rollátor v ČR?</h2>
       <p class="zp-guide-quick-answer"><strong>Začněte v místě bydliště:</strong> kromě komerčních půjčoven mají chodítka v nabídce také některé charity a sociální poradny. Místní výpůjčka může ušetřit cestu a usnadnit vrácení. Nejprve ověřte bezpečný typ pomůcky, pak kontaktujte konkrétní poskytovatele.</p>
       <p>Přehled níže je výběr veřejně doložených služeb, nikoli úplný seznam všech půjčoven nebo žebříček podle ceny. Informace z webů poskytovatelů zkontrolovány 28. 11. 2026, nová položka Zdravotníček 6. 12. 2026. Uvedené částky zachycují zveřejněné sazby k uvedeným datům, nikoli aktuální rezervaci; sklad, konečnou cenu, podmínky pro klienty a provoz ověřte před cestou.</p>
+      <nav class="zp-hero-actions" aria-label="Půjčovny chodítek podle města nebo kraje">
+        <p><strong>Přejít na nejbližší oblast:</strong></p>
+        <a class="zp-text-link" href="#pujcovna-choditek-praha">Praha</a>
+        <a class="zp-text-link" href="#pujcovna-choditek-brno">Brno</a>
+        <a class="zp-text-link" href="#pujcovna-choditek-ostrava">Ostrava</a>
+        <a class="zp-text-link" href="#pujcovna-choditek-plzensky-kraj">Plzeňský kraj</a>
+        <a class="zp-text-link" href="#pujcovna-choditek-zlin">Zlín</a>
+        <a class="zp-text-link" href="#pujcovna-choditek-olomouc">Olomouc</a>
+        <a class="zp-text-link" href="#pujcovna-choditek-ustecky-kraj">Teplice, Most, Ústecký kraj</a>
+      </nav>
       <div class="zp-rental-grid">
-        <article class="zp-rental-card">
+        <article class="zp-rental-card" id="pujcovna-choditek-praha">
           <p class="zp-acquisition-label">Praha</p>
           <h3>Půjčovna Javor</h3>
           <p><strong>Co uvádí v nabídce:</strong> Kloubové a podpažní chodítko, rollátor.</p>
           <p>Veřejný ceník uvádí rollátor za 10 Kč/den nebo 300 Kč/měsíc. Přesný kus, kauci a termín potvrďte přímo.</p>
           <a class="zp-link-btn" href="https://www.pujcovna-javor.cz/cenik/" target="_blank" rel="noopener noreferrer">Otevřít ceník a kontakt</a>
         </article>
-        <article class="zp-rental-card">
+        <article class="zp-rental-card" id="pujcovna-choditek-brno">
           <p class="zp-acquisition-label">Brno</p>
           <h3>Diecézní charita Brno</h3>
           <p><strong>Co uvádí v nabídce:</strong> Nízká, vysoká, pultová a venkovní chodítka.</p>
           <p>Žižkova 3. Převzetí i vrácení domluvte předem. Poskytovatel zveřejňuje katalog a ceník.</p>
           <a class="zp-link-btn" href="https://brno.charita.cz/nase-sluzby/pujcovna-kompenzacnich-pomucek/" target="_blank" rel="noopener noreferrer">Ověřit dostupnost v Brně</a>
         </article>
-        <article class="zp-rental-card">
+        <article class="zp-rental-card" id="pujcovna-choditek-ostrava">
           <p class="zp-acquisition-label">Ostrava</p>
           <h3>Charita Ostrava</h3>
           <p><strong>Co uvádí v nabídce:</strong> Pevná, pojízdná a vysoká chodítka.</p>
           <p>Charvátská 785/8, Výškovice. Web uvádí pevná za 3 Kč/den a pojízdná za 6 Kč/den; návštěvu si domluvte.</p>
           <a class="zp-link-btn" href="https://poradna.ostrava.charita.cz/pujcovna/" target="_blank" rel="noopener noreferrer">Otevřít podmínky a kontakt</a>
         </article>
-        <article class="zp-rental-card">
+        <article class="zp-rental-card" id="pujcovna-choditek-plzensky-kraj">
           <p class="zp-acquisition-label">Plzeňský kraj</p>
           <h3>Centrum pro zdravotně postižené</h3>
           <p><strong>Co uvádí v nabídce:</strong> Pevná, pojízdná chodítka a rollátory.</p>
           <p>Dočasné výpůjčky pro klienty služby. Zveřejněná sazba rollátoru je 7 Kč/den a vratná záloha 500 Kč; ověřte podmínky přijetí.</p>
           <a class="zp-link-btn" href="https://czppk.cz/nase-sluzby/poradenstvi/pujcovna/" target="_blank" rel="noopener noreferrer">Ověřit možnosti zapůjčení</a>
         </article>
-        <article class="zp-rental-card">
+        <article class="zp-rental-card" id="pujcovna-choditek-zlin">
           <p class="zp-acquisition-label">Zlín</p>
           <h3>Charita Zlín</h3>
           <p><strong>Co uvádí v nabídce:</strong> Krokovací, nízká, tříkolová a vysoká chodítka.</p>
           <p>Zálešná I/4057. Smlouva, vratná kauce, předání s proškolením; možnost dovozu a odvozu dle domluvy.</p>
           <a class="zp-link-btn" href="https://www.zlin.charita.cz/odkazy/kompenzacni-pomucky-vypujcka/" target="_blank" rel="noopener noreferrer">Otevřít nabídku Charity Zlín</a>
         </article>
-        <article class="zp-rental-card">
+        <article class="zp-rental-card" id="pujcovna-choditek-olomouc">
           <p class="zp-acquisition-label">Olomouc</p>
           <h3>Trend vozíčkářů</h3>
           <p><strong>Co uvádí v nabídce:</strong> Chodítka v půjčovně odborné poradny.</p>
@@ -394,7 +404,7 @@ get_header();
           <p><strong>Co uvádí v nabídce:</strong> Pevné a krokovací chodítko, rollátor a dvě konstrukce s vyšší oporou. Výdej a vrácení na prodejnách v Teplicích a Mostě, dovoz po Ústeckém kraji.</p>
           <p><strong>Ceníkový snímek 6. 12. 2026:</strong> při 1–30 dnech pevné chodítko 13 Kč/den, krokovací a rollátor 15 Kč/den. Minimální zápůjčka 14 dní, vratná záloha u těchto tří typů 400 Kč.</p>
           <p>Za 14 dní tak pevné chodítko vychází na 182 Kč a rollátor na 210 Kč; za 30 dní rollátor na 450 Kč. S vratnou zálohou jde u rollátoru o 610 Kč, resp. 850 Kč před případnou dopravou, pokud je celé půjčovné hrazeno při převzetí. Ověřte způsob platby a podmínky vrácení zálohy.</p>
-          <p>Poskytovatel uvádí jiná denní pásma při delším pronájmu. Předem si potvrďte celkový výpočet, dopravu oběma směry, skutečný termín a přesný model. Sazby nejsou živou nabídkou a neprokazují vhodnost pomůcky.</p>
+          <p>Při zápůjčce delší než dva měsíce poskytovatel zveřejňuje bezplatný dovoz i odvoz v Ústeckém kraji; u kratší doby cena závisí na vzdálenosti. Delší pronájem má jiné denní sazby. Předem si potvrďte celkový výpočet, zda se podmínka dopravy vztahuje na váš pronájem, skutečný termín a přesný model. Sazby nejsou živou nabídkou a neprokazují vhodnost pomůcky.</p>
           <a class="zp-link-btn" href="https://www.zdravotnicek.cz/pujcovna-choditka/" target="_blank" rel="noopener noreferrer">Ověřit aktuální ceník chodítek</a>
           <p><a class="zp-text-link" href="https://www.zdravotnicek.cz/pujcovna-zdravotnich-pomucek/" target="_blank" rel="noopener noreferrer">Podmínky dovozu a vrácení v kraji</a> · <a class="zp-text-link" href="#porovnani-koupe-a-pujceni">Porovnat s koupí</a></p>
         </article>

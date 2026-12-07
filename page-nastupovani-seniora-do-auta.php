@@ -155,6 +155,12 @@ get_header();
         <p><a class="zp-text-link" href="https://standerresources.com/product/handybar/" target="_blank" rel="noopener noreferrer">Podklady k modelu HandyBar 3001</a></p>
       </article>
     </div>
+    <aside class="zp-resource-callout" aria-labelledby="identita-maximex-auto">
+      <h3 id="identita-maximex-auto">Levnější sedák MAXIMEX: proč při porovnání nestačí název výrobku?</h3>
+      <p>V katalogu WENKO je otočná podložka MAXIMEX vedena pod číslem <strong>7733500</strong> a úplným kódem EAN <strong>4008838773307</strong>. Katalog uvádí průměr 39 cm; u českého prodejce s tímto úplným EAN je uvedena také výška 2 cm a nosnost 100 kg. Jiný český prodejce přitom zobrazuje jen dvanáctimístný kód. Podobné rozměry a fotografie ještě nepotvrzují totožnost dodávaného kusu.</p>
+      <p>Jestliže porovnáváte tuto tenkou podložku s vyšší variantou s výměnnými potahy, požádejte o přesný katalogový kód a celý EAN. Ověřte návod, rozměry a podmínky používání během jízdy; údaj prodejce o nosnosti není potvrzením kompatibility s vaším sedadlem ani samostatným důkazem bezpečnosti. Neuvádíme aktuální cenu ani doporučení ke koupi, dokud není identita dodávané varianty a návod potvrzen.</p>
+      <p class="zp-muted-copy">Podklad: <a class="zp-text-link" href="https://shop.wenko.nl/Wonen/Accessoires/Auto-draaikussen" target="_blank" rel="noopener noreferrer">katalog WENKO (výrobek 7733500)</a> a český katalogový záznam s úplným EAN, prověřeno 7. 12. 2026. Úplný návod pro jízdu nebyl doložen. Nejde o čtvrtou ověřenou nákupní nabídku.</p>
+    </aside>
     <p class="zp-muted-copy">Technické údaje z veřejných stránek výrobců, ověřeny 7. 12. 2026. Uvedené limity nejsou posouzením vhodnosti. Přesná dodaná varianta, návod v češtině, kompatibilita s vozidlem, povolení k ponechání sedáku při jízdě, česká cena, sklad a partnerský odkaz nejsou potvrzeny. Proto zde nejsou nákupní tlačítka. Dokud není potvrzené bezpečné použití, nesmí se nákupní příklad chápat jako doporučení.</p>
   </div></section>
 

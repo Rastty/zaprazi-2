@@ -52,7 +52,7 @@ test("reject wrong source, canonical, identity, release, integrity or duplicates
 test("0.8.234 hydration revision has a twelfth independently checked schema date",()=>{
   const hydrationPath="/senior-malo-pije/",hydrationUrl="https://zaprazi.cz"+hydrationPath;
   const date="2026-11-18",live="0.8.234",clock=new Date("2026-11-19T00:00:00Z");
-  assert.equal(Object.keys(SOURCE_DATES).length,26);
+  assert.equal(Object.keys(SOURCE_DATES).length,27);
   assert.equal(SOURCE_DATES["/sprchova-zidle-maly-kout-80x80/"],"2026-12-06");
   assert.equal(SOURCE_DATES[hydrationPath],date);
   const valid=html({canonical:hydrationUrl,pageUrl:hydrationUrl,id:hydrationUrl,

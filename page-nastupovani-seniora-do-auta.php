@@ -146,7 +146,8 @@ get_header();
         <p class="zp-kicker">Otočný sedák s upevněním</p><h3>Etac Immedia AutoTurn</h3>
         <p>Model IM99999 má podle výrobce průměr 45 cm a limit hmotnosti uživatele 150 kg. Oproti měkké podložce EasyTurn má vlastní upevňovací popruh s přezkou kolem sedadla. Toto upevnění není bezpečnostním pásem cestujícího.</p>
         <p><strong>Před objednáním:</strong> ověřte, zda konstrukce vašeho sedadla dovoluje upevnění podle návodu, zda nejsou dotčeny bezpečnostní prvky a co platí pro dobu jízdy. Nestačí, že popruh fyzicky dosáhne kolem sedadla. Při nejasném návodu nebo kompatibilitě podložku nepoužívejte.</p>
-        <p><a class="zp-text-link" href="https://www.etac.com/products/patient-handling/immedia-autoturn/" target="_blank" rel="noopener noreferrer">Technická dokumentace AutoTurn</a></p>
+        <p>V návodu IMM1049, verze 9 z 14. 2. 2023, je výslovně uveden model IM99999. Návod vyžaduje kontrolu stavu pomůcky, upevnění podle výrobce a individuální posouzení rizik. Nepovažujte samotnou přítomnost upevnění za potvrzení bezpečnosti jízdy ve vašem voze.</p>
+        <p><a class="zp-text-link" href="https://www.etac.com/products/patient-handling/immedia-autoturn/" target="_blank" rel="noopener noreferrer">Technická dokumentace AutoTurn</a> · <a class="zp-text-link" href="https://www.etac.com/globalassets/inriver/resources/document/usermanual/imm1049_ifu-autoturn-w_belt.pdf" target="_blank" rel="noopener noreferrer">Návod výrobce (PDF, str. 4–8)</a></p>
       </article>
       <article class="zp-decision-card">
         <p class="zp-kicker">Přenosná opora u dveří</p><h3>Stander HandyBar 3001</h3>

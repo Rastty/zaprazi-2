@@ -52,7 +52,7 @@ test("old live 0.8.236 sitemap passes predecessor checks but fails new release d
   assert.equal(assertMaterialLastmod(old,"2026-11-19",PREDEPLOY_236_MATERIAL_DATES).lastmodsVerified,12);
   assert.throws(()=>assertMaterialLastmod(old,"2026-11-19",SOURCE_DATES),
     /SITEMAP_MISSING_OR_DUPLICATE_PAGE|SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
-  assert.equal(assertMaterialLastmod(xmlFor(SOURCE_DATES),"2026-12-06",SOURCE_DATES).lastmodsVerified,25);
+  assert.equal(assertMaterialLastmod(xmlFor(SOURCE_DATES),"2026-12-06",SOURCE_DATES).lastmodsVerified,26);
 });
 
 test("each corrected page has a matching bounded future-release Yoast WebPage date",()=>{

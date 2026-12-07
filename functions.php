@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.266' );
+  define( 'ZAPRAZI_RELEASE', '0.8.267' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => 'e3fd57a4ba50ec8a6f15c03c7eaf2b5037b022b1',
-    'src/mobility/offer-fit-gate.js' => '122043fec1c845be351a9b22e00beebb1e591555',
+    'src/mobility/engine.js' => '4f07f3687d0538bf7ac4ca14ac0cbdc7944e2656',
+    'src/mobility/offer-fit-gate.js' => '6eb42c5efd148673c5664132745374c6e6c04d27',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );
@@ -1345,7 +1345,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Praktický domácí poradce pro chůzi, koupelnu a WC, polohovací postel, invalidní vozík, návrat z nemocnice a každodenní soběstačnost.';
   }
   if ( is_page( 'choditko-na-pojistovnu' ) ) {
-    return 'Chodítko na pojišťovnu v roce 2026: jak řešit ePoukaz, u koho ověřit úhradu a doplatek a proč nekupovat pomůcku předem. Praktický postup.';
+    return 'Chodítko na pojišťovnu 2026: ePoukaz, úhrada, příklady doplatku a změna modelu ve výdejně. Co ověřit před nákupem.';
   }
   if ( is_page( 'pujceni-choditka' ) ) {
     return 'Půjčení chodítka: 11 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců, kauce, půjčovny podle města a porovnání nákladů s koupí. 7 oblastí.';
@@ -3105,7 +3105,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( zaprazi_2_is_hygiene_reluctance_page() ) return 'Senior nechce do sprchy? Stud, zima, bolest a strach z pádu: 7 kroků pro rodinu, bezpečné alternativy koupání a kdy požádat o pomoc.';
   if ( zaprazi_2_is_walker_reluctance_page() ) return 'Senior nechce chodítko? Tři příklady rozhovorů, sedm kroků bez nátlaku a praktické řešení závady, rozměrů, nastavení nebo půjčení.';
   if ( zaprazi_2_is_senior_sos_page() ) return 'Senior sám doma: jak bezpečně přivolat pomoc? Srovnejte SOS tlačítko, tísňovou péči, detekci pádu, dosah, dispečink a 9 kontrol před výběrem.';
-  if ( zaprazi_2_is_senior_car_access_page() ) return 'Jak senior bezpečně nastoupí a vystoupí z auta: otočný sedák, madlo, pomůcka pro nohy, 7 kontrol a kdy je potřeba pomoc terapeuta.';
+  if ( zaprazi_2_is_senior_car_access_page() ) return 'Jak senior nastoupí do auta: srovnání otočných sedáků a madla, konkrétní modely, schéma měření, bezpečnost a otázky před nákupem.';
   if ( zaprazi_2_is_bedbound_hygiene_page() ) return 'Hygiena ležícího seniora doma: jak na bezpečné mytí na lůžku, péči o kůži, inkontinenci, pomůcky a kdy požádat o pomoc.';
   if ( zaprazi_2_is_dressing_without_bending_page() ) return 'Jak obléct ponožky a kalhoty bez předklonu: srovnání 7 modelů navlékačů a podavačů, rozměry, ceny, 7 kontrol a bezpečný nácvik po operaci kyčle.';
   if ( zaprazi_2_is_bed_hair_washing_page() ) return 'Mytí vlasů na lůžku doma: nafukovací vanička, bezoplachová čepice, bezpečný postup, sedm kontrol a kdy požádat o pomoc sestru.';
@@ -3138,7 +3138,7 @@ function zaprazi_2_resource_description( $description ) {
     return 'Propuštění z nemocnice: 7 otázek pro lékaře, sestru a rodinu. Co dělat, když doma není zajištěná péče? Praktický tisknutelný seznam.';
   }
   if ( zaprazi_2_is_insurance_walker_page() ) {
-    return 'Jak v roce 2026 funguje chodítko na pojišťovnu: ePoukaz, podmínky úhrady, platnost poukazu a měsíčně ověřovaný příklad MEYRA Ideal podle SÚKL.';
+    return 'Chodítko na pojišťovnu 2026: ePoukaz, příklady výpočtu doplatku, změna modelu a měsíčně ověřovaná úhrada MEYRA Ideal. Co ověřit před nákupem.';
   }
 
   if ( zaprazi_2_is_rental_walker_page() ) {

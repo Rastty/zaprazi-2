@@ -139,7 +139,7 @@ Sources:
 - https://www.etac.com/products/patient-handling/immedia-autoturn/
 - https://www.etac.com/globalassets/inriver/resources/document/usermanual/imm1049_ifu-autoturn-w_belt.pdf
 
-Next: obtain exact delivered variant and applicable Czech instructions including whether/how it may be used during a journey; verify compatibility and appropriate fit path. Owner verifies/requests Velkykosik.cz membership for zaprazi.cz in existing Dognet account and obtains an authorized product deeplink. Product eligibility, current price/stock, publisher attribution and approved net commission remain UNKNOWN. No inferred EAN completion for Lékárna.cz, no direct merchant link for an affiliate advertiser in article, no purchase or tracking probe. Keep existing CJ/eHUB priorities and use the existing merchant/fit-gate process; no parallel engine.
+Next: obtain exact delivered variant and applicable Czech instructions including whether/how it may be used during a journey; verify compatibility and appropriate fit path. Owner stated on 7 Dec that he will request Velkykosik.cz membership and report the outcome; application submission/approval not confirmed. Continue other work independently. After approval, verify exact registered property and obtain an authorized product deeplink. Product eligibility, current price/stock, publisher attribution and approved net commission remain UNKNOWN. No inferred EAN completion for Lékárna.cz, no direct merchant link for an affiliate advertiser in article, no purchase or tracking probe. Keep existing CJ/eHUB priorities and use the existing merchant/fit-gate process; no parallel engine.
 
 ## Production activation gate
 

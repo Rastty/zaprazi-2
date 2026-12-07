@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_262_MATERIAL_DATES,PREDEPLOY_263_MATERIAL_DATES,PREDEPLOY_264_MATERIAL_DATES,PREDEPLOY_265_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
+import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_262_MATERIAL_DATES,PREDEPLOY_263_MATERIAL_DATES,PREDEPLOY_264_MATERIAL_DATES,PREDEPLOY_265_MATERIAL_DATES,PREDEPLOY_266_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
 
 const html=String.raw`<html><main>
 <article class="zp-decision-card"><h3>Chůze a opora</h3>
@@ -27,9 +27,9 @@ test("Exact visible homepage decision cards link to matching useful guides",()=>
   assert.throws(()=>assertHomepageCards(html.replace("/co-zmerit-pred-vyberem-choditka/","/co-zmerit-pred-vyberem-choditka/?symptom=x")),
     /MISSING_CONTEXTUAL_HOME_LINK/);
 });
-test("All 26 source-declared material changes have bounded real sitemap dates",()=>{
+test("All 27 source-declared material changes have bounded real sitemap dates",()=>{
   const v=assertMaterialLastmod(xml,"2026-12-07");
-  assert.equal(v.lastmodsVerified,26);
+  assert.equal(v.lastmodsVerified,27);
   assert.deepEqual(v.pages.map(x=>x.path),Object.keys(SOURCE_DATES));
   assert.throws(()=>assertMaterialLastmod(xml.replaceAll("<lastmod>","<lastmid>"),"2026-12-07"),
     /SITEMAP_LASTMOD_UNVERIFIED/);
@@ -64,7 +64,7 @@ test("Only prior four changed pages are asserted before 0.8.209 deploy; full six
   assert.throws(()=>selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.216",liveRelease:"0.8.214",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
   const post=selectLiveSitemapScope({event:"schedule",sourceRelease:"0.8.215",liveRelease:"0.8.215",integrity:"ok"});
   assert.equal(post.mode,"postdeploy_exact_release");
-  assert.equal(assertMaterialLastmod(xml,"2026-12-07",post.dates).lastmodsVerified,26);
+  assert.equal(assertMaterialLastmod(xml,"2026-12-07",post.dates).lastmodsVerified,27);
   const pre220=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.221",liveRelease:"0.8.220",integrity:"ok"});
   assert.equal(pre220.mode,"predeploy_verified_220_dates_only");
   assert.equal(pre220.dates["/choditka-pro-seniory/"],"2026-11-10");
@@ -160,7 +160,7 @@ test("0.8.211 actual first-screen safety answer and repeated safe navigation pas
   ])assert.throws(()=>assertBedFirstAnswer(v,"0.8.211"));
 });
 test("0.8.211's dated bed page must appear once, with actual verified date",()=>{
-  assert.equal(Object.keys(SOURCE_DATES).length,26);
+  assert.equal(Object.keys(SOURCE_DATES).length,27);
   assert.equal(PREDEPLOY_258_MATERIAL_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-09");
   assert.equal(SOURCE_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-29");
   const missing=xml.replace(/<url><loc>https:\/\/zaprazi\.cz\/senior-nemuze-vstat-z-postele\/<\/loc>[\s\S]*?<\/url>/,"");
@@ -171,10 +171,10 @@ test("0.8.211's dated bed page must appear once, with actual verified date",()=>
 });
 
 
-test("all 26 source material lastmods are captured; no hardcoded ten-page blind spot",()=>{
-  assert.equal(Object.keys(SOURCE_DATES).length,26);
+test("all 27 source material lastmods are captured; no hardcoded ten-page blind spot",()=>{
+  assert.equal(Object.keys(SOURCE_DATES).length,27);
   assert.equal(SOURCE_DATES["/senior-malo-pije/"],"2026-11-18");
-  assert.equal(SOURCE_DATES["/choditko-na-pojistovnu/"],"2026-11-27");
+  assert.equal(SOURCE_DATES["/choditko-na-pojistovnu/"],"2026-12-07");
   assert.equal(SOURCE_DATES["/rollator-pro-seniory/"],"2026-12-06");
   assert.equal(SOURCE_DATES["/choditka-pro-seniory/"],"2026-12-06");
   assert.equal(SOURCE_DATES["/jak-vybrat-pecovatelskou-sluzbu/"],"2026-11-10");
@@ -284,7 +284,19 @@ test("0.8.266 PR retains exactly the accepted 0.8.265 material dates",()=>{
  assert.equal(Object.keys(pre.dates).length,26);
  assert.equal(pre.dates["/senior-odmita-choditko/"],"2026-11-30");
  assert.equal(SOURCE_DATES["/senior-odmita-choditko/"],"2026-12-07");
- assert.deepEqual(Object.entries(SOURCE_DATES).filter(([path,date])=>date!==pre.dates[path]).map(([path])=>path),["/senior-odmita-choditko/"]);
+ assert.deepEqual(Object.entries(PREDEPLOY_266_MATERIAL_DATES).filter(([path,date])=>date!==pre.dates[path]).map(([path])=>path),["/senior-odmita-choditko/"]);
  assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.266",liveRelease:"0.8.265",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
  assert.throws(()=>selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.266",liveRelease:"0.8.264",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
 });
+
+ test("0.8.267 PR verifies exact 0.8.266 predecessor; both new material edits require actual deploy",()=>{
+ const pre=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.267",liveRelease:"0.8.266",integrity:"ok"});
+ assert.deepEqual(pre.dates,PREDEPLOY_266_MATERIAL_DATES);
+ assert.equal(Object.keys(pre.dates).length,26);
+ assert.equal(pre.dates["/choditko-na-pojistovnu/"],"2026-11-27");
+ assert.equal(pre.dates["/nastupovani-seniora-do-auta/"],undefined);
+ for(const path of ["/choditko-na-pojistovnu/","/nastupovani-seniora-do-auta/"])assert.equal(SOURCE_DATES[path],"2026-12-07");
+ assert.deepEqual(Object.entries(SOURCE_DATES).filter(([path,date])=>date!==pre.dates[path]).map(([path])=>path),["/choditko-na-pojistovnu/","/nastupovani-seniora-do-auta/"]);
+ assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.267",liveRelease:"0.8.266",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
+ assert.throws(()=>selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.267",liveRelease:"0.8.265",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
+ });

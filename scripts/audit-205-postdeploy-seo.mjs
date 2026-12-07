@@ -40,8 +40,10 @@ export function materialLastmodDates(source) {
 export const SOURCE_DATES=materialLastmodDates(
   readFileSync(new URL("../src/seo/https-sitemaps.php",import.meta.url),"utf8")
 );
+// Exact accepted 0.8.266 dates before car and ePoukaz editorial changes.
+export const PREDEPLOY_266_MATERIAL_DATES=Object.freeze(Object.fromEntries(Object.entries(SOURCE_DATES).filter(([path])=>path!=="/nastupovani-seniora-do-auta/").map(([path,date])=>[path,path==="/choditko-na-pojistovnu/"?"2026-11-27":date])));
 // Exact accepted 0.8.265 dates before the family walker-refusal revision.
-export const PREDEPLOY_265_MATERIAL_DATES=Object.freeze({...SOURCE_DATES,"/senior-odmita-choditko/":"2026-11-30"});
+export const PREDEPLOY_265_MATERIAL_DATES=Object.freeze({...PREDEPLOY_266_MATERIAL_DATES,"/senior-odmita-choditko/":"2026-11-30"});
 // Exact accepted 0.8.264 dates before five bathroom editorial revisions.
 export const PREDEPLOY_264_MATERIAL_DATES=Object.freeze(Object.fromEntries(
   Object.entries(PREDEPLOY_265_MATERIAL_DATES).filter(([path])=>path!=="/sprchova-zidle-maly-kout-80x80/").map(([path,date])=>[path,["/sprchovaci-zidle-pro-seniory/","/nastavec-na-wc-pro-seniory/","/madlo-k-wc-pro-seniory/","/sedatko-do-vany-pro-seniory/"].includes(path)?"2026-11-29":date])
@@ -281,6 +283,8 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
     return {dates:PREDEPLOY_264_MATERIAL_DATES,mode:"predeploy_verified_264_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.266"&&liveRelease==="0.8.265")
     return {dates:PREDEPLOY_265_MATERIAL_DATES,mode:"predeploy_verified_265_dates_only"};
+  if(event==="pull_request"&&sourceRelease==="0.8.267"&&liveRelease==="0.8.266")
+    return {dates:PREDEPLOY_266_MATERIAL_DATES,mode:"predeploy_verified_266_dates_only"};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

@@ -257,3 +257,9 @@ test("0.8.266 PR accepts only verified 0.8.265",()=>{
  assert.deepEqual(selectIndexWatchScope("pull_request","0.8.266",live),{release:"0.8.265",mode:"predeploy_verified_265_only"});
  for(const [event,readiness] of [["push",live],["schedule",live],["pull_request",{...live,release:"0.8.264"}],["pull_request",{...live,integrity:"partial"}]])assert.throws(()=>selectIndexWatchScope(event,"0.8.266",readiness),/INDEX_LIVE_/);
 });
+
+test("0.8.267 PR accepts only verified 0.8.266",()=>{
+ const live={release:"0.8.266",integrity:"ok",configured_total:25,slot_total:25};
+ assert.deepEqual(selectIndexWatchScope("pull_request","0.8.267",live),{release:"0.8.266",mode:"predeploy_verified_266_only"});
+ for(const [event,readiness] of [["push",live],["schedule",live],["pull_request",{...live,release:"0.8.265"}],["pull_request",{...live,integrity:"partial"}]])assert.throws(()=>selectIndexWatchScope(event,"0.8.267",readiness),/INDEX_LIVE_/);
+});

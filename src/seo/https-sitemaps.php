@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_266 */
+/* ZP_RELEASE_0_8_267 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -119,7 +119,8 @@ function zaprazi_2_material_sitemap_page_dates() {
     'pujceni-choditka' => '2026-12-06T00:00:00+00:00',
     'madlo-k-wc-pro-seniory' => '2026-12-06T00:00:00+00:00',
     'sedatko-do-vany-pro-seniory' => '2026-12-06T00:00:00+00:00',
-    'choditko-na-pojistovnu' => '2026-11-27T00:00:00+00:00',
+    'choditko-na-pojistovnu' => '2026-12-07T00:00:00+00:00',
+    'nastupovani-seniora-do-auta' => '2026-12-07T00:00:00+00:00',
     'koupelna-a-wc' => '2026-11-09T00:00:00+00:00',
     'kompenzacni-pomucky-pro-seniory' => '2026-11-09T00:00:00+00:00',
     'co-zmerit-pred-vyberem-choditka' => '2026-12-06T00:00:00+00:00',

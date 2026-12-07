@@ -13,7 +13,7 @@ test("0.8.213 dates match three actual material mobility edits, not arbitrary pa
   const expected={
     "rollator-pro-seniory":"2026-12-06",
     "choditka-pro-seniory":"2026-12-06",
-    "choditko-na-pojistovnu":"2026-11-27"
+    "choditko-na-pojistovnu":"2026-12-07"
   };
   for(const slug of pages)
     assert.ok(source.includes("\x27"+slug+"\x27 => \x27"+

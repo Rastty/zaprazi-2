@@ -114,6 +114,33 @@ Official manufacturer sources:
 - https://www.meyra.com/products/rehab-aid/rehab-aid/reha-wheelchair-details/ideal-rollator
 - https://kisss-by-meyra.de/ALLdokuarchiv.php?suche=Ideal
 
+## Car access — MAXIMEX/WENKO and Etac AutoTurn (2026-12-07)
+
+**HOLD / production_eligible=false** — for existing /nastupovani-seniora-do-auta/ candidate [#1015](https://github.com/Rastty/zaprazi-2/pull/1015). No new merchant slot, offer, ranking change, or tracking URL.
+
+| Evidence | Exact identifier | Finding |
+| --- | --- | --- |
+| WENKO catalogue | 7733500 / EAN 4008838773307 | 39 cm nominal product |
+| Promedijek.cz | full EAN 4008838773307 | seller 39 × 2 cm, seller-stated 100 kg |
+| Lékárna.cz | product 495143 | truncated EAN 400883877330; delivered identity not confirmed |
+| Velkykosik.cz | retailer SKU 654733 / EAN 4008838773307 | matching full EAN, 39 × 39 × 2 cm; older page snapshot cannot prove current stock or price |
+| Etac AutoTurn | IM99999 | manufacturer product page 450 mm/150 kg; IFU IMM1049 version 9, 2023-02-14, printed pages 4–8: exact article, secure attachment, checks for wear, individual risk assessment. Text extraction reviewed; PDF page rendering unavailable. No claim of crash testing or universal in-motion suitability. |
+
+Public commercial discovery: Velkykosik.cz is listed in Dognet's catalogue with up to 10% and 30-day attribution; merchant advertises 10% for ordinary publisher traffic (other rates for cashback/coupon). These are public program terms, not confirmed publisher membership or SKU-specific payout. The product page's 499 CZK and 1-unit stock come from a stale opened snapshot; no current commercial promise. Full EAN provides a stronger candidate identity than the truncated Lékárna listing, but never activates an offer by itself.
+
+Sources:
+- https://shop.wenko.nl/Wonen/Accessoires/Auto-draaikussen
+- https://www.promedijek.cz/otocny-sedak-do-auta-maximex
+- https://www.lekarna.cz/maximex-otocny-sedak-do-auta/
+- https://www.velkykosik.cz/otocny-sedak-do-auta/
+- https://www.velkykosik.cz/clanky/affiliate-program/
+- https://www.dognet.cz/kampane/velkykosik-cz/
+- https://www.dognet.cz/kampane/
+- https://www.etac.com/products/patient-handling/immedia-autoturn/
+- https://www.etac.com/globalassets/inriver/resources/document/usermanual/imm1049_ifu-autoturn-w_belt.pdf
+
+Next: obtain exact delivered variant and applicable Czech instructions including whether/how it may be used during a journey; verify compatibility and appropriate fit path. Owner stated on 7 Dec that he will request Velkykosik.cz membership and report the outcome; application submission/approval not confirmed. Continue other work independently. After approval, verify exact registered property and obtain an authorized product deeplink. Product eligibility, current price/stock, publisher attribution and approved net commission remain UNKNOWN. No inferred EAN completion for Lékárna.cz, no direct merchant link for an affiliate advertiser in article, no purchase or tracking probe. Keep existing CJ/eHUB priorities and use the existing merchant/fit-gate process; no parallel engine.
+
 ## Production activation gate
 
 Before any affiliate CTA goes live, verify per merchant:

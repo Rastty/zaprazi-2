@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_266 */
+/* ZP_RELEASE_0_8_267 */
 /*
 Template Name: Zápraží — Chodítko na pojišťovnu
 */
@@ -35,6 +35,7 @@ get_header();
         <p class="zp-muted-copy"><strong>Rychlá odpověď:</strong> Některá chodítka mohou být hrazena z veřejného zdravotního pojištění, ale pouze při splnění podmínek pro konkrétní zdravotnický prostředek, správném předpisu a výdeji. Nestačí koupit chodítko v e-shopu a poslat účtenku pojišťovně. <a class="zp-text-link" href="#rychla-cesta-na-epoukaz">Tři kroky před nákupem</a> · <a class="zp-text-link" href="#zp-overit-mesicni-seznam">Ověřit platnou úhradu u SÚKL</a>.</p>
         <div class="zp-insurance-hero-more">
           <a class="zp-text-link" href="#priprava-pro-lekare">Co říct lékaři a výdejně</a>
+          <a class="zp-text-link" href="#doplatek-choditka">Kolik mohu doplácet?</a>
           <button type="button" class="zp-link-btn zp-paper-print-button" data-zp-paper-print hidden>Vytisknout otázky pro lékaře a výdejnu</button>
           <a class="zp-text-link" href="#postup">Jak postupovat s ePoukazem</a>
           <a class="zp-text-link" href="#vyzvednuti-epoukazu">Vyzvednutí bez telefonu, platnost a čekání</a>
@@ -58,6 +59,8 @@ get_header();
           <li><a href="#postup">Předpis a výdej</a></li>
           <li><a href="#kdyz-cekate-na-epoukaz">Dočasné řešení</a></li>
           <li><a href="#vyzvednuti-epoukazu">Vyzvednutí a platnost</a></li>
+          <li><a href="#doplatek-choditka">Výpočet doplatku</a></li>
+          <li><a href="#zmena-modelu-epoukaz">Změna modelu</a></li>
           <li><a href="#zp-overit-mesicni-seznam">Platný seznam SÚKL</a></li>
         </ol>
       </div>
@@ -340,6 +343,56 @@ get_header();
         <a class="zp-btn" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#poptavka-choditka' ) ); ?>">Připravit otázky k přesnému modelu</a>
         <a class="zp-text-link" href="#zp-overit-mesicni-seznam">Ověřit aktuální úhradu</a>
       </div>
+    </div>
+  </section>
+
+
+  <section id="doplatek-choditka" class="zp-section zp-section-soft" aria-labelledby="doplatek-choditka-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Rozpočet před výdejem · modelové částky</p>
+      <h2 id="doplatek-choditka-title" class="zp-section-title">Kolik doplatím za chodítko a proč může být ve dvou výdejnách jiná cena?</h2>
+      <p>VZP vysvětluje, že obchodní cena pomůcky se může u jednotlivých dodavatelů lišit. I při stejném úhradovém údaji proto nemusí být výsledný doplatek stejný. Nechte si před výdejem potvrdit konečnou cenu a skutečně použitelnou úhradu u svého poukazu. Porovnávejte pouze přesný model, který je pro člověka vhodný.</p>
+      <figure class="zp-hero-art">
+        <svg viewBox="0 0 640 290" role="img" aria-labelledby="zp-payment-diagram-title zp-payment-diagram-desc" style="display:block;width:100%;height:auto;max-width:640px;margin:auto">
+          <title id="zp-payment-diagram-title">Dva modelové příklady doplatku</title>
+          <desc id="zp-payment-diagram-desc">Při modelové úhradě 3000 korun je u ceny 3000 korun doplatek nula a u ceny 3800 korun doplatek 800 korun.</desc>
+          <rect x="1" y="1" width="638" height="288" rx="18" fill="#fffdf8" stroke="#d9ddd6"/>
+          <g font-family="system-ui,sans-serif" fill="#20251f" font-size="21">
+            <text x="32" y="42" font-weight="700">Modelová cena A · 3 000 Kč</text>
+            <rect x="32" y="60" width="420" height="46" rx="8" fill="#355d4b"/>
+            <text x="48" y="90" fill="#ffffff" font-size="19">Modelová úhrada 3 000 Kč</text>
+            <text x="32" y="133" font-size="19">Model A: pacient platí 0 Kč</text>
+            <text x="32" y="178" font-weight="700">Modelová cena B · 3 800 Kč</text>
+            <rect x="32" y="195" width="420" height="46" rx="8" fill="#355d4b"/>
+            <rect x="452" y="195" width="112" height="46" rx="8" fill="#b96537"/>
+            <text x="48" y="225" fill="#ffffff" font-size="19">Modelová úhrada 3 000 Kč</text>
+            <text x="508" y="225" text-anchor="middle" fill="#ffffff" font-size="18">800 Kč</text>
+            <text x="32" y="268" font-size="19">Model B: pacient platí 800 Kč</text>
+          </g>
+        </svg>
+        <figcaption>Vymyšlené ceny a úhrada pouze pro vysvětlení výpočtu. Nejde o aktuální ceník, skutečný poukaz ani údaje k modelu MEYRA.</figcaption>
+      </figure>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h3>Výdejna A: stejný model za 3 000 Kč</h3><p>Pokud je v příkladu skutečně použitelná úhrada 3 000 Kč a cena stejná, nevzniká cenový rozdíl. To ještě neznamená, že každý člověk dostane chodítko bez doplatku nebo že jsou zahrnuté další objednané služby.</p></article>
+        <article class="zp-decision-card"><h3>Výdejna B: stejný model za 3 800 Kč</h3><p>Za stejných modelových podmínek vychází doplatek 800 Kč. Před rozhodnutím zkontrolujte, zda porovnáváte totožnou variantu, možnost vyzkoušení, potřebné nastavení, příslušenství a případnou dopravu.</p></article>
+      </div>
+      <p>Praktická otázka pro výdejnu: „Jakou částku zaplatím při převzetí přesně tohoto modelu na svůj poukaz? Co je v ceně a co je samostatně placená služba?“ Požádejte o rozlišení položek ještě před tím, než se zavážete k objednávce. Cena při přímé koupi v e-shopu sama neurčuje doplatek na ePoukaz.</p>
+      <p class="zp-muted-copy">Zdroj pravidla o doplatku: <a class="zp-text-link" href="https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/proplaceni-choditka" target="_blank" rel="noopener noreferrer">VZP – Proplacení chodítka</a>, ověřeno 7. 12. 2026. Aktuální úhrada konkrétního výrobku se ověřuje v platném seznamu a u výdejce; zde použitých 3 000 Kč je záměrně pouze ilustrativní hodnota.</p>
+    </div>
+  </section>
+  <section id="zmena-modelu-epoukaz" class="zp-section" aria-labelledby="zmena-modelu-epoukaz-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Když se při výdeji něco změní</p>
+      <h2 id="zmena-modelu-epoukaz-title" class="zp-section-title">Výdejna nabízí jiné chodítko, než jsme čekali. Jak postupovat?</h2>
+      <p>Rozlišujte chybu v předpisu od nabídky jiného zdravotnického prostředku při výdeji. Oficiální ePreskripce připouští výdej jiného kódu; změnu ostatních údajů předpisu kromě údajů o pojištění ovšem musí řešit předepisující. U pomůcky podléhající schválení doporučuje ePreskripce projednat záměnu s pojišťovnou. To není potvrzení, že libovolná záměna chodítka je bezpečná nebo hrazená.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h3>1. Předpis obsahuje nesprávný údaj</h3><p>Kontaktujte předepisujícího a popište, v čem se očekávaný výsledek liší. Podle stavu poukazu určí, zda jej lze opravit, nebo je třeba nový. Neobjednávejte druhou pomůcku v domnění, že se původní poukaz automaticky zruší.</p></article>
+        <article class="zp-decision-card"><h3>2. Nabízený model je jiný</h3><p>Požádejte o přesná katalogová označení původního a nabízeného výrobku a vysvětlení rozdílů v rozměrech, způsobu opory, brzdách či výšce madel. Pokud změna ovlivňuje bezpečné používání, vyžádejte si odborné posouzení před převzetím. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/' ) ); ?>">Praktický seznam rozměrů</a>.</p></article>
+        <article class="zp-decision-card"><h3>3. Nevíte, zda je poukaz už použitý</h3><p>Ve vlastní pacientské aplikaci eRecept lze zobrazit evidenci ePoukazů a údaj o jejich výdeji. Pokud aplikaci nepoužíváte nebo údaji nerozumíte, požádejte o vysvětlení výdejnu či předepisujícího. Přihlášení provádějte pouze přes oficiální službu, nikoli přes odkaz z nevyžádané zprávy.</p><p><a class="zp-text-link" href="https://epreskripce.gov.cz/aplikace-erecept/webove-a-mobilni-aplikace-pro-pacienta/" target="_blank" rel="noopener noreferrer">Oficiální pacientská aplikace</a>.</p></article>
+        <article class="zp-decision-card"><h3>4. Potřebujete jiné řešení dřív, než se situace vyjasní</h3><p>Neodkládejte potřebnou pomoc při nebezpečné chůzi. Domluvte odborně vhodný dočasný postup; případná zápůjčka je samostatná smlouva. Pokud se obáváte dvojí platby, před uzavřením smlouvy si vyjasněte dobu nájmu, vrácení a podmínky výdeje na poukaz.</p><p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#porovnani-koupe-a-pujceni' ) ); ?>">Porovnat náklady půjčení a koupě</a>.</p></article>
+      </div>
+      <p class="zp-section-note">Při každé změně si ověřte tři samostatné věci: zda je nový model vhodný pro člověka, zda jej lze vydat na daný poukaz a kolik bude skutečný doplatek. Souhlas s jednou z těchto věcí nepotvrzuje zbývající dvě.</p>
+      <p class="zp-muted-copy">Oficiální podklady ověřeny 7. 12. 2026: <a class="zp-text-link" href="https://epreskripce.gov.cz/faq/20-ma-vydejce-moznost-zmenit-cislo-pojistovny-a-cislo-pojistence/" target="_blank" rel="noopener noreferrer">ePreskripce – změna údajů a záměna</a> a <a class="zp-text-link" href="https://epreskripce.gov.cz/aplikace-erecept/webove-a-mobilni-aplikace-pro-pacienta/" target="_blank" rel="noopener noreferrer">informace o pacientské aplikaci</a>. Zápraží neověřuje individuální poukazy, neshromažďuje jejich identifikátory a nevydává potvrzení úhrady.</p>
     </div>
   </section>
 

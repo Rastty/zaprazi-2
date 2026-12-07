@@ -52,7 +52,7 @@ test("old live 0.8.236 sitemap passes predecessor checks but fails new release d
   assert.equal(assertMaterialLastmod(old,"2026-11-19",PREDEPLOY_236_MATERIAL_DATES).lastmodsVerified,12);
   assert.throws(()=>assertMaterialLastmod(old,"2026-11-19",SOURCE_DATES),
     /SITEMAP_MISSING_OR_DUPLICATE_PAGE|SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
-  assert.equal(assertMaterialLastmod(xmlFor(SOURCE_DATES),"2026-12-07",SOURCE_DATES).lastmodsVerified,26);
+  assert.equal(assertMaterialLastmod(xmlFor(SOURCE_DATES),"2026-12-07",SOURCE_DATES).lastmodsVerified,27);
 });
 
 test("each corrected page has a matching bounded future-release Yoast WebPage date",()=>{
@@ -60,9 +60,9 @@ test("each corrected page has a matching bounded future-release Yoast WebPage da
     const currentDate=SOURCE_DATES[path];
     const html=schemaFor(path,currentDate);
     assert.deepEqual(assertMaterialWebpageSchema(html,path,currentDate,"0.8.237",
-      new Date("2026-12-06T12:00:00Z")),{path,verified:true});
+      new Date("2026-12-07T12:00:00Z")),{path,verified:true});
     const stale=PREDEPLOY_236_MATERIAL_DATES[path];
     assert.throws(()=>assertMaterialWebpageSchema(schemaFor(path,stale),path,currentDate,"0.8.237",
-      new Date("2026-12-06T12:00:00Z")),/SCHEMA_MODIFIED_MATERIAL_DATE_NOT_VERIFIED/);
+      new Date("2026-12-07T12:00:00Z")),/SCHEMA_MODIFIED_MATERIAL_DATE_NOT_VERIFIED/);
   }
 });

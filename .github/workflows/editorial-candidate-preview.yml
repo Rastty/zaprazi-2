@@ -6,6 +6,8 @@ on:
       - "scripts/editorial-candidate-preview.mjs"
       - "page-choditka-pro-seniory.php"
       - "page-senior-odmita-choditko.php"
+      - "page-nastupovani-seniora-do-auta.php"
+      - "page-choditko-na-pojistovnu.php"
       - "page-pujceni-choditka.php"
       - "page-prahy-pro-choditko-a-vozik.php"
       - "page-najezdova-rampa-na-jeden-schod.php"
@@ -32,6 +34,10 @@ jobs:
       - run: node scripts/editorial-candidate-preview.mjs --bathroom
       - run: mv .editorial-preview .editorial-preview-bathroom
       - run: node scripts/editorial-candidate-preview.mjs --family
+      - run: mv .editorial-preview .editorial-preview-family
+      - run: node scripts/editorial-candidate-preview.mjs --car
+      - run: mv .editorial-preview .editorial-preview-car
+      - run: node scripts/editorial-candidate-preview.mjs --insurance
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -40,6 +46,8 @@ jobs:
             .editorial-preview/*.png
             .editorial-preview-mobility/*.png
             .editorial-preview-bathroom/*.png
+            .editorial-preview-family/*.png
+            .editorial-preview-car/*.png
           include-hidden-files: true
           retention-days: 7
       - uses: actions/upload-artifact@v4
@@ -50,5 +58,7 @@ jobs:
             .editorial-preview/layout-report.json
             .editorial-preview-mobility/layout-report.json
             .editorial-preview-bathroom/layout-report.json
+            .editorial-preview-family/layout-report.json
+            .editorial-preview-car/layout-report.json
           include-hidden-files: true
           retention-days: 7

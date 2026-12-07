@@ -5,7 +5,7 @@ Template Name: Zápraží — Nastupování seniora do auta
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-family-editorial" tabindex="-1">
   <section class="zp-hero"><div class="zp-wrap">
     <p class="zp-kicker">Zápraží · Cesta autem · Bezpečný přesun</p>
     <h1>Jak pomoci seniorovi nastoupit a vystoupit z auta? Co opravdu pomůže</h1>
@@ -14,9 +14,9 @@ get_header();
       <a class="zp-btn" href="#situace-nastupovani-auto">Najít řešení podle problému</a>
       <a class="zp-text-link" href="#bezpecny-postup-auto">Postup před cestou</a>
       <a class="zp-text-link" href="#sedm-mereni-auto">Sedm kontrol</a>
-      <a class="zp-text-link" href="#srovnani-pomucek-auto">Srovnání pomůcek</a>
+      <a class="zp-text-link" href="#modely-pomucek-auto">3 konkrétní modely</a>
     </div>
-    <p class="zp-muted-copy">Praktický průvodce pro rodiny · odborné podklady prověřeny 26. 10. 2026 · bez ukládání odpovědí a neověřených produktových doporučení.</p>
+    <p class="zp-muted-copy">Praktický průvodce pro rodiny · technické příklady ověřeny 7. 12. 2026 · odborné podklady 26. 10. 2026 · bez ukládání odpovědí a neověřených produktových doporučení.</p>
     <p class="zp-section-note">Není bezpečné člověka přesunout na běžné sedadlo, nebo řešíte dopravu na lékařské vyšetření? <a class="zp-text-link" href="<?php echo esc_url( home_url( '/prevoz-seniora-k-lekari/#vyber-dopravy' ) ); ?>">Jak posoudit zdravotnický transport, upravené auto a podmínky úhrady</a>. Vhodnost transportu a případný příkaz určuje lékař.</p>
   </div></section>
 
@@ -127,6 +127,89 @@ get_header();
       <li><strong>Skutečné schopnosti a potřebná asistence:</strong> zvládne člověk dosednout, natočit se, přenést nohy a později vystoupit bez ztráty rovnováhy? Pokud ne, první nácvik patří odborníkovi.</li>
     </ol>
     <p>Pro konzultaci si zapište model a rok auta, typ sedadla, dostupnou výšku a průchod u dveří, která fáze nastupování je problém a zda je potřeba fyzická asistence. Diagnózu ani žádné citlivé údaje nezadávejte do webového formuláře.</p>
+  </div></section>
+
+
+  <section id="modely-pomucek-auto" class="zp-section" aria-labelledby="modely-pomucek-auto-title"><div class="zp-wrap">
+    <p class="zp-kicker">Konkrétní modely · technické údaje výrobce, ne doporučení ke koupi</p>
+    <h2 id="modely-pomucek-auto-title" class="zp-section-title">Tři příklady pomůcek: jak porovnat otočný sedák a opěrné madlo?</h2>
+    <p>Podobné fotografie neznamenají stejný výrobek. I dvě podložky stejného průměru se mohou lišit způsobem upevnění, účelem a podmínkami používání. Následující příklady pomáhají vytvořit přesnou poptávku. Nejsou žebříčkem ani potvrzením, že daná pomůcka vyhovuje vašemu automobilu nebo zdravotnímu stavu. V případě nejasností požadujte návod k přesnému katalogovému číslu.</p>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card">
+        <p class="zp-kicker">Měkký otočný sedák</p><h3>Etac Immedia EasyTurn</h3>
+        <p>Výrobce popisuje podložku určenou k usnadnění otočení při přesunu, například u auta nebo lůžka. Nabízí tři velikosti; uvádí maximální hmotnost uživatele 150 kg. Rozměr vybírejte až po ověření prostoru a odborném posouzení.</p>
+        <ul><li>IM999405: průměr 40 cm</li><li>IM990454: průměr 45 cm</li><li>IM999505: průměr 50 cm</li></ul>
+        <p><strong>Před objednáním:</strong> potvrďte skutečný průměr, kontakt podložky se sedadlem, podmínky použití a zda je potřeba ji po přesunu odstranit. Nízké tření může být prospěšné při otočení, ale samo o sobě není vhodnou vlastností pro cestování.</p>
+        <p><a class="zp-text-link" href="https://www.etac.com/products/patient-handling/immedia-easyturn/" target="_blank" rel="noopener noreferrer">Technická dokumentace výrobce Etac</a></p>
+      </article>
+      <article class="zp-decision-card">
+        <p class="zp-kicker">Otočný sedák s upevněním</p><h3>Etac Immedia AutoTurn</h3>
+        <p>Model IM99999 má podle výrobce průměr 45 cm a limit hmotnosti uživatele 150 kg. Oproti měkké podložce EasyTurn má vlastní upevňovací popruh s přezkou kolem sedadla. Toto upevnění není bezpečnostním pásem cestujícího.</p>
+        <p><strong>Před objednáním:</strong> ověřte, zda konstrukce vašeho sedadla dovoluje upevnění podle návodu, zda nejsou dotčeny bezpečnostní prvky a co platí pro dobu jízdy. Nestačí, že popruh fyzicky dosáhne kolem sedadla. Při nejasném návodu nebo kompatibilitě podložku nepoužívejte.</p>
+        <p><a class="zp-text-link" href="https://www.etac.com/products/patient-handling/immedia-autoturn/" target="_blank" rel="noopener noreferrer">Technická dokumentace AutoTurn</a></p>
+      </article>
+      <article class="zp-decision-card">
+        <p class="zp-kicker">Přenosná opora u dveří</p><h3>Stander HandyBar 3001</h3>
+        <p>Výrobce určuje madlo pro automobil s odpovídajícím protikusem dveřní západky ve tvaru U. Popis výrobku uvádí jmenovitou kapacitu 350 lb (přibližně 159 kg). Jde o údaj o výrobku, nikoli potvrzení nosnosti konkrétního automobilu nebo možnosti přenášet celou váhu člověka.</p>
+        <p><strong>Před objednáním:</strong> vyžádejte si potvrzení pro přesný model a rok vozu i konkrétní dveře. Výrobce výslovně odlišuje západku ve tvaru U od jednoduchého čepu. Nezasahujte do zámku ani nepřizpůsobujte protikus nástroji.</p>
+        <p><a class="zp-text-link" href="https://standerresources.com/product/handybar/" target="_blank" rel="noopener noreferrer">Podklady k modelu HandyBar 3001</a></p>
+      </article>
+    </div>
+    <p class="zp-muted-copy">Technické údaje z veřejných stránek výrobců, ověřeny 7. 12. 2026. Uvedené limity nejsou posouzením vhodnosti. Přesná dodaná varianta, návod v češtině, kompatibilita s vozidlem, povolení k ponechání sedáku při jízdě, česká cena, sklad a partnerský odkaz nejsou potvrzeny. Proto zde nejsou nákupní tlačítka. Dokud není potvrzené bezpečné použití, nesmí se nákupní příklad chápat jako doporučení.</p>
+  </div></section>
+
+  <section id="geometrie-nastupu-auto" class="zp-section zp-section-soft" aria-labelledby="geometrie-nastupu-auto-title"><div class="zp-wrap">
+    <p class="zp-kicker">Měření bez zkoušení s člověkem</p>
+    <h2 id="geometrie-nastupu-auto-title" class="zp-section-title">Jak připravit rozměry auta pro porovnání dvou řešení</h2>
+    <p>Obvykle nestačí jedna hodnota výšky sedadla z katalogu. Změřte vůz na rovném povrchu při otevřených dveřích a zaznamenejte nastavení sedadla. Stejnou metodou můžete porovnat vlastní auto s autem rodiny nebo s vozidlem, které vám nabízí dopravce. Schéma ukazuje, které vzdálenosti zaznamenat; nejsou zde žádné univerzální bezpečné mezní hodnoty.</p>
+    <figure class="zp-hero-art">
+      <svg viewBox="0 0 640 360" role="img" aria-labelledby="auto-geometry-title auto-geometry-desc" style="width:100%;height:auto;max-width:640px;display:block;margin:auto">
+        <title id="auto-geometry-title">Schéma měření prostoru u dveří vozidla</title>
+        <desc id="auto-geometry-desc">Boční pohled na otevřený dveřní otvor s výškou sedu A, výškou prahu B, světlou výškou vstupu C a šířkou dostupného otvoru D.</desc>
+        <rect x="1" y="1" width="638" height="358" rx="18" fill="#fffdf8" stroke="#d9ddd6"/>
+        <path d="M75 310H565" stroke="#59625a" stroke-width="3"/>
+        <path d="M165 270V78Q165 43 203 43H473Q515 43 515 86V270" fill="none" stroke="#355d4b" stroke-width="8" stroke-linejoin="round"/>
+        <path d="M165 270H515" stroke="#355d4b" stroke-width="10"/>
+        <path d="M337 213H466V237H337Q321 237 321 225Q321 213 337 213Z" fill="#a8bfaf" stroke="#355d4b" stroke-width="2"/>
+        <path d="M451 212L469 118Q476 105 487 113L480 218Z" fill="#a8bfaf" stroke="#355d4b" stroke-width="2"/>
+        <path d="M337 238V269M466 238V269" stroke="#59625a" stroke-width="4"/>
+        <g stroke="#b96537" stroke-width="3" fill="none">
+          <path d="M105 310V213M97 310H113M97 213H113M105 213H315" stroke-dasharray="5 3"/>
+          <path d="M140 310V270M132 310H148M132 270H148"/>
+          <path d="M548 270V48M540 270H556M540 48H556"/>
+          <path d="M174 91H506M174 83V99M506 83V99"/>
+        </g>
+        <g fill="#20251f" font-family="system-ui,sans-serif" font-size="21" font-weight="700">
+          <text x="77" y="257">A</text><text x="151" y="302">B</text><text x="559" y="162">C</text><text x="333" y="82">D</text>
+        </g>
+        <text x="320" y="337" text-anchor="middle" fill="#59625a" font-family="system-ui,sans-serif" font-size="16">Schematicky · bez měřítka</text>
+      </svg>
+      <figcaption>Čtyři měření: A výška sedu nad zemí, B výška prahu, C dostupná výška vstupu nad prahem, D šířka otvoru v relevantní výšce. Skutečné dveře mají jiný tvar a omezují prostor i svým úhlem otevření.</figcaption>
+    </figure>
+    <div class="zp-decision-grid">
+      <article class="zp-decision-card"><h3>Rozměry zaznamenejte ve dvojici</h3><p>Zapište výšku sedáku i prahu od stejné podlahy a poznamenejte, zda se hodnota mění při posunu sedadla. Pro otvor dveří uveďte, v jaké výšce byl měřen, protože u horního okraje může být výrazně užší. Šířku samotných dveří neměřte místo volného průchodu.</p><p>Při porovnávání sedáků zaznamenejte také šířku využitelné plochy mezi bočními polštáři a tvar předního okraje. Celková vnější šířka autosedadla není totéž. Neodstraňujte ani neupravujte původní čalounění nebo opěrné prvky.</p></article>
+      <article class="zp-decision-card"><h3>Modelový příklad: 45cm podložka a úzký sed</h3><p>Představme si sedadlo s využitelnou šířkou mezi bočním vedením 39 cm a podložku s průměrem 45 cm. Rozdíl činí 6 cm. Je to důvod neobjednávat podle samotného průměru a vyžádat si ověření tvaru, materiálu a návodu, nikoli důkaz, že je kompatibilní jiná velikost.</p><p>Pokud má druhé auto širší sedadlo, stále ověřte hloubku, tvar, pás a bezpečnostní prvky. Neexistuje jednoduchý výpočet, který by na základě jednoho rozměru potvrdil bezpečný přesun.</p></article>
+    </div>
+    <p class="zp-muted-copy">Princip porovnávání skutečných rozměrů vozidel: <a class="zp-text-link" href="https://ridc.org.uk/features-reviews/out-and-about/car-search/how-we-measure-cars" target="_blank" rel="noopener noreferrer">RiDC – metodika měření automobilů</a>. Schéma je původní redakční pomůcka, ne technický výkres automobilu.</p>
+  </div></section>
+
+  <section id="poptavka-pomucky-auto" class="zp-section" aria-labelledby="poptavka-pomucky-auto-title"><div class="zp-wrap">
+    <p class="zp-kicker">Poptávka bez závazku nákupu</p>
+    <h2 id="poptavka-pomucky-auto-title" class="zp-section-title">Co požadovat od dodavatele a kdy raději změnit způsob dopravy?</h2>
+    <p>Potíže s cestou na jedno vyšetření nejsou automaticky důvodem k nákupu nové pomůcky. Nejdříve si ujasněte, zda potřebujete opakované cestování nebo jednorázový přesun. U jediné cesty může být rozumnější řešit vhodnou přepravu. U pravidelných návštěv má smysl s odborníkem probrat dlouhodobý způsob nastupování, případně vhodnější automobil.</p>
+    <h3>Co poslat dodavateli ještě před objednávkou</h3>
+    <ol class="zp-guide-steps">
+      <li><strong>Identifikace vozidla:</strong> značka, model, rok a konkrétní dveře či sedadlo. Nezasílejte registrační značku, fotografie osob ani citlivé dokumenty, pokud nejsou potřeba.</li>
+      <li><strong>Identifikace výrobku:</strong> přesný katalogový kód, rozměr a verze návodu. Pokud dodavatel nabízí podobné výrobky pod jedním názvem, požádejte ho o potvrzení konkrétní varianty.</li>
+      <li><strong>Potvrzení technických podmínek:</strong> jak ověřit tvar sedu či západky, kde lze pomůcku upevnit, kdy se má odstranit a co výrobce vozidla dovoluje. Bez jasných odpovědí nepokračujte k používání.</li>
+      <li><strong>Celková nabídka:</strong> cena výrobku, doprava, možnost odborného vyzkoušení, potřebné příslušenství, případná montáž a podmínky vrácení. Nezaměňujte cenu pomůcky za cenu kompletního řešení.</li>
+    </ol>
+    <div class="zp-decision-card">
+      <h3>Vzor poptávky, který můžete opsat</h3>
+      <p>Dobrý den, zvažuji pomůcku k nastupování do automobilu [značka, model, rok, sedadlo]. Zajímá mě výrobek [kód]. Můžete potvrdit technickou kompatibilitu, poskytnout přesný návod a uvést, co platí při jízdě? Je možné před nákupem odborné vyzkoušení a jaké jsou podmínky vrácení? Prosím o celkovou cenu včetně dopravy a potřebných dílů.</p>
+      <p class="zp-muted-copy">Tento vzor není formulář a nic neodesílá. O zdravotní vhodnosti se poraďte s odborníkem, nikoli s katalogem.</p>
+    </div>
+    <p>Jestliže se člověk nemůže bezpečně přesunout na běžné sedadlo, nezvyšujte sílu ani počet domácích pokusů. Předem zjistěte způsob přepravy a případné požadavky na asistenci. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/prevoz-seniora-k-lekari/#vyber-dopravy' ) ); ?>">Porovnat možnosti převozu k lékaři</a>. Pokud je bezpečný přesun vyřešen a potřebujete pouze naložit vozík, pokračujte <a class="zp-text-link" href="<?php echo esc_url( home_url( '/invalidni-vozik-do-auta/' ) ); ?>">kontrolou kufru a hmotnosti vozíku</a>. Každý z těchto úkolů má jiné podmínky.</p>
   </div></section>
 
   <section id="faq-nastupovani-auto" class="zp-section zp-section-soft"><div class="zp-wrap zp-faq">

@@ -1,11 +1,11 @@
 <?php
-/* ZP_RELEASE_0_8_265 */
+/* ZP_RELEASE_0_8_266 */
 /*
 Template Name: Zápraží — Senior odmítá chodítko
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-family-editorial" tabindex="-1">
   <section class="zp-hero zp-illustrated-hero">
     <div class="zp-wrap zp-hero-layout">
       <div class="zp-hero-copy">
@@ -16,8 +16,9 @@ get_header();
           <a class="zp-btn" href="#proc-senior-odmita">Zjistit, co mu vadí</a>
           <a class="zp-text-link" href="#sedm-kroku-bez-natlaku">7 kroků pro rodinu</a>
           <a class="zp-text-link" href="#choditko-uz-mame">Chodítko už máme</a>
+          <a class="zp-text-link" href="#tri-pribehy-choditko">Příklady rozhovorů</a>
         </div>
-        <p class="zp-muted-copy">Praktický návod · 30. 11. 2026 · bez dotazníku a sběru zdravotních údajů · nenahrazuje posouzení fyzioterapeutem.</p>
+        <p class="zp-muted-copy">Praktický návod · 7. 12. 2026 · bez dotazníku a sběru zdravotních údajů · nenahrazuje posouzení fyzioterapeutem.</p>
       </div>
       <figure class="zp-hero-art">
         <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/illustrations/doma-v-bezpeci.svg' ); ?>" width="720" height="510" alt="Klidný domácí prostor, kde senior tráví čas s blízkým člověkem." decoding="async" loading="eager">
@@ -77,6 +78,73 @@ get_header();
         <article class="zp-decision-card"><h3>Zkuste přirozeněji</h3><p>„Všiml jsem si, že je pro tebe cesta ke dveřím těžší. Jak to vnímáš ty?“</p><p>„Co by ti pomohlo bezpečně dojít tam, kam potřebuješ?“</p><p>„Mohli bychom se společně zeptat fyzioterapeuta, co by bylo pohodlné?“</p></article>
       </div>
       <p class="zp-section-note">Cílem není získat okamžitý souhlas za každou cenu. Smysluplným výsledkem je i domluva na prohlídce domácnosti nebo na odborné konzultaci.</p>
+    </div>
+  </section>
+
+
+  <section id="tri-pribehy-choditko" class="zp-section zp-section-soft" aria-labelledby="tri-pribehy-choditko-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Modelové situace · ne skutečné příběhy pacientů</p>
+      <h2 id="tri-pribehy-choditko-title" class="zp-section-title">Tři rozhovory, které mohou změnit další krok rodiny</h2>
+      <p>Stejná věta „chodítko nechci“ může vést ke třem úplně odlišným rozhodnutím. Následující příklady nejsou diagnózy ani návod na domácí zkoušku chůze. Ukazují, jak místo sporu o pomůcku získat konkrétní informaci, která pomůže při konzultaci a výběru řešení.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>1. Maminka chce dál chodit na návštěvy, ale vadí jí pohled sousedů</h3>
+          <p>Dcera přinesla katalog a začala vysvětlovat, které chodítko je nejmodernější. Maminka se však neptá na barvu ani cenu: má obavu, že ji okolí bude považovat za nesamostatnou. Dcera může katalog odložit a vrátit se k tomu, co návštěvy pro maminku znamenají.</p>
+          <p><strong>Možný rozhovor:</strong> „Je pro tebe důležité zajít za sousedkou. Nechci ti říkat, jak máš vypadat. Můžeme si nejdřív ujasnit, co by ti pomohlo tu cestu zvládnout?“ Pokud maminka souhlasí, domluví spolu konzultaci, při níž může popsat své obavy a priority vlastními slovy.</p>
+          <p><strong>Co si odnést:</strong> nevybírat pomůcku jako prostředek k získání poslušnosti. Výběr i případný nácvik mají respektovat potřeby člověka. Rodina si může předem ujasnit, kdo doprovodí maminku na konzultaci, aniž by za ni automaticky mluvil.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>2. Tatínek chodítko nechává v předsíni, protože s ním neprojede</h3>
+          <p>Syn vidí nepoužívanou pomůcku a usoudí, že tatínek odmítá pomoc. Při rozhovoru zjistí, že se chodítko nevejde mezi komodu a dveře. Když chce tatínek dojít do kuchyně, musí ho odložit. Překážka se týká uspořádání bytu a možná i typu pomůcky, nikoli nutně jeho postoje k pomoci.</p>
+          <p><strong>Možný rozhovor:</strong> „Ukážeš mi, kde ti chodítko překáží? Nemusíš s ním teď chodit. Můžeme si nejdřív projít místo a připravit rozměry.“ Rodina změří průchod bez zkoušení s člověkem, vyhledá štítek pomůcky a připraví údaje pro odborníka.</p>
+          <p><strong>Co si odnést:</strong> ověřit, zda vůbec existuje bezpečná cesta s odborně zvolenou oporou. Samotná menší šířka není důvodem k výměně. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditko-do-bytu-pro-seniory/#poradce-choditko-byt' ) ); ?>">Porovnat možnosti pro byt</a>.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>3. Babička se po nepříjemné zkušenosti bojí brzdit</h3>
+          <p>Rodina pořídila rollátor, který vypadal dobře v obchodě. Babička říká, že se s ním necítí bezpečně. Vnuk navrhne, že ji naučí brzdit na chodníku, ale tím by přeskočil otázku technického stavu a toho, zda je tento způsob opory pro babičku vhodný.</p>
+          <p><strong>Možný rozhovor:</strong> „Co přesně se stalo? Který okamžik tě znepokojil? Nebudeme to zkoušet znovu jen proto, abychom si dokázali, že to jde.“ Rodina popíše potíž servisu a odborníkovi, který může posoudit chůzi a případně doporučit bezpečný nácvik.</p>
+          <p><strong>Co si odnést:</strong> přerušit nebezpečné používání a neobjednávat další rollátor pouze podle fotografie nebo ceny. Nejdřív se musí rozlišit závada, nevhodná volba a potřeba odborného vedení. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#servis-choditek' ) ); ?>">Připravit podklady pro servis</a>.</p>
+        </article>
+      </div>
+      <p class="zp-muted-copy">Příklady jsou původní redakční ilustrace rozhovoru. Opírají se o princip respektování preferencí a individuálního posouzení, nikoli o slib účinnosti konkrétní techniky. <a class="zp-text-link" href="https://www.nice.org.uk/guidance/ng249/chapter/Recommendations" target="_blank" rel="noopener noreferrer">NICE NG249 – doporučení k individuálnímu posouzení a obavám z pádu</a>; <a class="zp-text-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2768139/" target="_blank" rel="noopener noreferrer">studie zkušeností s opěrnými pomůckami</a>, kontrola zdrojů 7. 12. 2026.</p>
+    </div>
+  </section>
+
+  <section id="dohoda-rodiny-choditko" class="zp-section" aria-labelledby="dohoda-rodiny-choditko-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Pracovní list pro rodinu · nic se neodesílá</p>
+      <h2 id="dohoda-rodiny-choditko-title" class="zp-section-title">Jak se domluvit na dalším kroku, když každý chce něco jiného?</h2>
+      <p>Rodina nemusí během jediného rozhovoru vyřešit celý problém. Užitečné je rozdělit rozhodnutí na část, kterou může udělat člověk sám, část pro odborníka a část, kterou mohou zařídit blízcí. Vyhněte se tomu, aby několik příbuzných současně přicházelo s jinou pomůckou a jiným doporučením.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <p class="zp-kicker">Člověk</p>
+          <h3>Co chci zachovat a co nechci?</h3>
+          <p>Nechte člověka popsat jednu důležitou každodenní činnost, třeba cestu k jídelnímu stolu, návštěvu souseda nebo možnost dojít si na zahradu. Zeptejte se, při čem mu současné řešení vadí, jakou pomoc přijímá a jaké otázky chce položit odborníkovi. Nehodnoťte odpovědi jako správné či špatné.</p>
+          <p>Výsledkem může být i přání odložit rozhodnutí o nákupu. To neznamená odložit řešení nebezpečné chůze nebo akutní potíže. Domluvte, jak v mezidobí zajistit potřebnou pomoc podle doporučení odborníka.</p>
+        </article>
+        <article class="zp-decision-card">
+          <p class="zp-kicker">Odborník</p>
+          <h3>Co je potřeba posoudit?</h3>
+          <p>Na konzultaci přineste označení stávající pomůcky, její návod, rozměry problematických míst a stručný popis činnosti, kterou člověk nezvládá nebo které se obává. Důležité je odlišit otázky technického stavu od potřeby posouzení pohybu, nastavení a používání.</p>
+          <p>Požádejte o srozumitelný další postup: zda je nutné něco změnit v prostředí, který typ podpory má být posouzen, jak má proběhnout případné vyzkoušení a na koho se obrátit při problému. Nepoužívejte samotnou cenovou nabídku jako náhradu odborného posouzení.</p>
+        </article>
+        <article class="zp-decision-card">
+          <p class="zp-kicker">Rodina</p>
+          <h3>Co můžeme zařídit bez rozhodování za druhého?</h3>
+          <p>Jeden člověk může domluvit termín konzultace, druhý připravit rozměry a dokumentaci, třetí zjistit podmínky vrácení, servisu nebo půjčení. Zeptejte se, co z toho si senior přeje zařídit sám. Příprava není souhlas s koupí.</p>
+          <p>Pokud se řeší rozpočet, nechte si od obchodníka nebo půjčovny vyjasnit celkové náklady, dopravu, servis a případné vrácení. Teprve u odborně posouzeného typu má smysl porovnávat varianty a peníze. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pujceni-choditka/#porovnani-koupe-a-pujceni' ) ); ?>">Porovnat možnosti pořízení</a>.</p>
+        </article>
+      </div>
+      <h3>Čtyři otázky na závěr společného rozhovoru</h3>
+      <ol class="zp-guide-steps">
+        <li><strong>Co už víme?</strong> Zopakujte vlastními slovy konkrétní problém a ověřte, že s popisem člověk souhlasí. Oddělte to, co sám popsal, od domněnek ostatních členů rodiny.</li>
+        <li><strong>Co nevíme?</strong> Například zda je problém ve vhodnosti opory, závadě nebo prostoru. Nechte tyto otázky otevřené, dokud není k dispozici potřebné posouzení nebo technická kontrola.</li>
+        <li><strong>Kdo udělá nejbližší krok?</strong> Domluvte odpovědnost za jedinou praktickou činnost, například telefonát do servisu nebo sjednání konzultace. Uveďte, kdy si společně předáte výsledek.</li>
+        <li><strong>Kdy rozhodnutí přehodnotíme?</strong> Až budete znát výsledek domluvené činnosti, znovu proberte, zda původní plán stále dává smysl. Pokud se mezitím objeví akutní potíže, nečekejte na tento termín.</li>
+      </ol>
+      <p>Seznam můžete opsat na papír. Neposílejte do internetového formuláře diagnózy, fotografie zdravotních dokumentů ani údaje o člověku. Pro servisní poptávku zpravidla stačí označení výrobku a technická závada; odborné zdravotní informace řešte přímo s příslušným odborníkem. <a class="zp-text-link" href="https://www.nhsinform.scot/healthy-living/preventing-falls/keeping-well/moving-around-safely-to-help-prevent-falls/" target="_blank" rel="noopener noreferrer">NHS inform – bezpečný pohyb a odborná podpora</a>, zdroj zkontrolován 7. 12. 2026.</p>
+      <p class="zp-section-note">Úspěchem není počet zakoupených pomůcek. Je jím jasný další krok, který respektuje člověka a neodkládá potřebnou pomoc. Poradce Zápraží slouží k orientaci v možnostech, nikoli k potvrzení bezpečné chůze.</p>
     </div>
   </section>
 
@@ -191,7 +259,7 @@ get_header();
         <li><a class="zp-text-link" href="https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/" target="_blank" rel="noopener noreferrer">NICE NG249: individuální posouzení rizika pádu a potřeby člověka (2025)</a></li>
         <li><a class="zp-text-link" href="https://www.healthnz.govt.nz/health-topics/tests-and-treatments/home-equipment/walking-frames" target="_blank" rel="noopener noreferrer">Health New Zealand: rozdíly typů chodítek a bezpečnost brzd</a></li>
       </ul>
-      <p class="zp-muted-copy">Redakční metodika Zápraží, nikoli doložená externí odborná revize. Článek neposkytuje diagnózu, individuální výběr pomůcky ani garanci zabránění pádu. Aktualizováno 30. 11. 2026.</p>
+      <p class="zp-muted-copy">Redakční metodika Zápraží, nikoli doložená externí odborná revize. Článek neposkytuje diagnózu, individuální výběr pomůcky ani garanci zabránění pádu. Aktualizováno 7. 12. 2026.</p>
       <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/jak-vznika-doporuceni/' ) ); ?>">Jak Zápraží ověřuje doporučení</a></p>
     </div>
   </section>

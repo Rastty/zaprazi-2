@@ -5,6 +5,7 @@ on:
       - ".github/workflows/editorial-candidate-preview.yml"
       - "scripts/editorial-candidate-preview.mjs"
       - "page-choditka-pro-seniory.php"
+      - "page-senior-odmita-choditko.php"
       - "page-pujceni-choditka.php"
       - "page-prahy-pro-choditko-a-vozik.php"
       - "page-najezdova-rampa-na-jeden-schod.php"
@@ -29,6 +30,8 @@ jobs:
       - run: node scripts/editorial-candidate-preview.mjs
       - run: mv .editorial-preview .editorial-preview-mobility
       - run: node scripts/editorial-candidate-preview.mjs --bathroom
+      - run: mv .editorial-preview .editorial-preview-bathroom
+      - run: node scripts/editorial-candidate-preview.mjs --family
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -36,6 +39,7 @@ jobs:
           path: |
             .editorial-preview/*.png
             .editorial-preview-mobility/*.png
+            .editorial-preview-bathroom/*.png
           include-hidden-files: true
           retention-days: 7
       - uses: actions/upload-artifact@v4
@@ -45,5 +49,6 @@ jobs:
           path: |
             .editorial-preview/layout-report.json
             .editorial-preview-mobility/layout-report.json
+            .editorial-preview-bathroom/layout-report.json
           include-hidden-files: true
           retention-days: 7

@@ -48,6 +48,7 @@ function zp_schema( $slug, $modified ) {
 $dates = zaprazi_2_material_sitemap_page_dates();
 zp_assert( 26 === count( $dates ), 'The schema source must be exactly the canonical twenty-six-page date map' );
 zp_assert( isset( $dates['sprchova-zidle-maly-kout-80x80'] ) && '2026-12-06T00:00:00+00:00' === $dates['sprchova-zidle-maly-kout-80x80'], 'New small-shower guide must retain its evidenced material date' );
+zp_assert( '2026-12-07T00:00:00+00:00' === $dates['senior-odmita-choditko'], 'Family guide material revision must be reflected' );
 foreach ( array_keys( $dates ) as $slug ) {
   zp_set_page( $slug );
   $input = zp_schema( $slug, '2026-10-06T20:35:01+00:00' );

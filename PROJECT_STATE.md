@@ -9,9 +9,7 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 - Historie: [0.8.254 #960](https://github.com/Rastty/zaprazi-2/pull/960), [0.8.256 #965](https://github.com/Rastty/zaprazi-2/pull/965), [0.8.257 #971](https://github.com/Rastty/zaprazi-2/pull/971). 25/25 affiliate pozic není důkaz nákupu ani provize.
 - **0.8.250** [#941](https://github.com/Rastty/zaprazi-2/pull/941): prosincový seznam SÚKL, kód 5005963 / IDEAL ROLLATOR 3061982 / 3 408 Kč pouze 1.–31. 12. 2026, listopad platný do pražské půlnoci; leden UNKNOWN. [#944](https://github.com/Rastty/zaprazi-2/pull/944) kontroluje měsíční důkaz a pražské datum. [Chrome PASS](https://github.com/Rastty/zaprazi-2/actions/runs/46051479218).
 
-- **Integrovaný obsah [#973](https://github.com/Rastty/zaprazi-2/pull/973)**: převoz k lékaři, 9 místo 6 regionálních tarifů, výběr města, Pardubice/Kroměříž/Opava, podklady 29. 11.; [CI PASS](https://github.com/Rastty/zaprazi-2/actions/runs/46245634840). Převzato beze změny do #975.
-- 0.8.258 [#975](https://github.com/Rastty/zaprazi-2/pull/975): [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46263700638), 11 produktových příkladů a 9 lokalit převozu k lékaři.
-- 0.8.259 [#981](https://github.com/Rastty/zaprazi-2/pull/981): 9 průvodců, 92 parametrů, 14 nabídek; [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/46286851772).
+- Starší obsah: [9 tarifů převozu #975](https://github.com/Rastty/zaprazi-2/pull/975), [9 průvodců a 14 nabídek #981](https://github.com/Rastty/zaprazi-2/pull/981).
 
 ## OVĚŘENO
 - Poslední přijaté produkční vydání **0.8.265**: [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/47827072019), 14 poradců, 26 schema dateModified, integrity ok, 25/25 affiliate pozic; [SEO](https://github.com/Rastty/zaprazi-2/actions/runs/47827072105) 26 lastmods, 5 technických URL. Poslední detailní parita destinací 0.8.262 [47629835869](https://github.com/Rastty/zaprazi-2/actions/runs/47629835869); ownership/atribuce/provize UNKNOWN. 0.8.264 akceptace [47683438526](https://github.com/Rastty/zaprazi-2/actions/runs/47683438526).
@@ -25,7 +23,7 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 - **Git merge / synchronizace není WordPress deploy**; pouze ověřený majitelův Deployer for Git. WPVibe nepoužívat.
 - Nedoložené hromadné 301/noindex/mazání 4 359 historických URL HOLD [#461](https://github.com/Rastty/zaprazi-2/issues/461).
 
-- Starší přijatá vydání: [0.8.260 #988](https://github.com/Rastty/zaprazi-2/pull/988), [0.8.261 #993](https://github.com/Rastty/zaprazi-2/pull/993), [Chrome 0.8.261](https://github.com/Rastty/zaprazi-2/actions/runs/46486702731). Historie v příslušných PR; GSC mergedDate není datum nasazení ani indexace.
+- Historie dalších vydání v [#988](https://github.com/Rastty/zaprazi-2/pull/988) a [#993](https://github.com/Rastty/zaprazi-2/pull/993); GSC mergedDate není nasazení ani indexace.
 
 ## DALŠÍ PRIORITA
 - Redakční gate 6. 12.: všechny nové články a obsahové revize min. 1 800 unikátních viditelných slov, SEO, důvěryhodnost, přidaná hodnota, UX/grafika, relevantní monetizace a evidence podle AGENTS.md.

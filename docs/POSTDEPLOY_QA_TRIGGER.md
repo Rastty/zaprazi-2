@@ -537,3 +537,9 @@ This documented change requests a **fresh complete read-only postdeploy QA** aft
 
 - Exact runtime #1014, source main=dev `38ae19ba9d59cb3e90436ab89da8eae2e93ab60e`. Scheduled [Chrome QA 47839298335 attempt 2](https://github.com/Rastty/zaprazi-2/actions/runs/47839298335) all nine jobs PASS; job 146733734773 reports live release 0.8.266, integrity ok, 25 configured slots, two readiness checks, 14 advisors and 26 material schema dates at 15:04–15:09 UTC. Earlier attempt saw predecessor 0.8.265; no owner acknowledgment or exact deployment time inferred.
 - This doc-only push requests established full exact-source Chrome and public sitemap acceptance on the unchanged runtime. No WP writes, deploy request, revenue or indexing claims. Retain safety_qa.verifiedRelease at 0.8.265 until the complete exact-release evidence, including public sitemap, passes. Hold #1015 runtime release; no second deploy required for this documentation change.
+
+
+## 2026-12-07 — independently observed live 0.8.267; request complete acceptance
+
+- Scheduled [public SEO 47876809344](https://github.com/Rastty/zaprazi-2/actions/runs/47876809344), job 146830578111 at 17:17 UTC, source/live 0.8.267, integrity ok, 25 configured slots, 27 material lastmods and five coherent HTTP 200 self-canonical pages. Runtime PR #1015; main=dev `0179dd0207ebfb1a311ded2011bebdc23f373f17` before this doc-only handoff. No owner acknowledgment or exact deployment time inferred.
+- Existing push-path full non-PR Chrome and sitemap acceptance on the unchanged runtime. No WP writes, deploy request, revenue or indexing claims. Retain safety_qa.verifiedRelease at 0.8.266 until both required exact-source checks pass; no second deploy or overlapping runtime release.

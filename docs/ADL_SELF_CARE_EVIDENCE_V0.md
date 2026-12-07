@@ -170,3 +170,14 @@ The four slots remain:
 ## Next step
 
 Fill the four slots with exact generated eHUB deeplinks when available.
+
+## Hair hygiene acquisition candidates — 2026-12-07
+
+HOLD / production_eligible=false. Existing guide /myti-vlasu-na-luzku/; GSC final 6 Nov–3 Dec: 81 impressions, 2 clicks, avg 6.41. No new slots, offers, or recommendation logic.
+
+- DMA ADL 17, supplier PDK 3660470, SUN-SHINE LAND: 66 × 58.5 cm, drain hose 120 cm, water bag 9 L, pump and shower. https://www.dmapraha.cz/adl-17_z579/ — cached retailer/distributor snapshot, no current price/stock claim. Distinct from seated BA 7170.
+- Aidapt VM970: manufacturer nominal 560 × 530 × 160 mm, assisted hair washing in bed. https://www.aidapt.eu/inflatable-basin--vm970 — verify delivered set/IFU and exact CZ seller before offer.
+- HARTMANN MoliCare SKIN REF 995077, EAN 4052199675978, one use, no rinse; official manufacturer identification and application https://www.hartmann.info/en/products/medical-skin-care/for-dry,-aged,-irritated-skin/molicare-skin-rinse-free-shampoo-cap. Lékárna.cz product 516147 exact EAN matches https://www.lekarna.cz/molicare-skin-cepice-na-myti-vlasu-bez-oplachu-1-kus/ (112 CZK snapshot, NOT current; cosmetic/benefit payment explicitly listed, commission exclusions require verification). Verify publisher PID, SKU eligibility and final instructions, current inventory/price; no direct merchant link in guide. Dr.Max category shows MoliCare SKIN, exact variant not checked.
+- UNIZDRAV P2034 https://unizdrav.cz/zbozi/2034/umyvadlo-na-vlasy seller-only 60 × 50 × 19 cm, 110 cm hose, pump; cached record not current, manufacturer identity/IFU missing. P2382 no-rinse cap, exact REF/EAN not confirmed. No inferred identity match.
+
+No clinical suitability, stocking or approved revenue inferred. Manufacturer links only for documentation in the article (DMA is a distributor source with no known approved affiliate route). If an advertiser is approved, every public commercial link must use the verified publisher route. Reuse existing fit/affiliate gate, no extra engine. Article uses original workspace schematic without positioning a person, illustrative costs explicitly non-market, and existing safe service links.

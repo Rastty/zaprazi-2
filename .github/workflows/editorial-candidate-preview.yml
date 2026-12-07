@@ -8,6 +8,7 @@ on:
       - "page-senior-odmita-choditko.php"
       - "page-nastupovani-seniora-do-auta.php"
       - "page-choditko-na-pojistovnu.php"
+      - "page-myti-vlasu-na-luzku.php"
       - "page-pujceni-choditka.php"
       - "page-prahy-pro-choditko-a-vozik.php"
       - "page-najezdova-rampa-na-jeden-schod.php"
@@ -38,6 +39,8 @@ jobs:
       - run: node scripts/editorial-candidate-preview.mjs --car
       - run: mv .editorial-preview .editorial-preview-car
       - run: node scripts/editorial-candidate-preview.mjs --insurance
+      - run: mv .editorial-preview .editorial-preview-insurance
+      - run: node scripts/editorial-candidate-preview.mjs --hair
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -48,6 +51,7 @@ jobs:
             .editorial-preview-bathroom/*.png
             .editorial-preview-family/*.png
             .editorial-preview-car/*.png
+            .editorial-preview-insurance/*.png
           include-hidden-files: true
           retention-days: 7
       - uses: actions/upload-artifact@v4
@@ -60,5 +64,6 @@ jobs:
             .editorial-preview-bathroom/layout-report.json
             .editorial-preview-family/layout-report.json
             .editorial-preview-car/layout-report.json
+            .editorial-preview-insurance/layout-report.json
           include-hidden-files: true
           retention-days: 7

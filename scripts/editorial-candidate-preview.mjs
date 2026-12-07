@@ -10,7 +10,8 @@ const bathroomPages={
  "madlo-k-wc-pro-seniory":["mereni-a-nabidka-opory","srovnani-madel-a-opor"],
  "sedatko-do-vany-pro-seniory":["mereni-a-nabidka-sedatka","srovnani-sedatek-do-vany"]
 };
-const pages=process.argv.includes("--bathroom")?bathroomPages:{
+const familyPages={"senior-odmita-choditko":["tri-pribehy-choditko","dohoda-rodiny-choditko","choditko-uz-mame"]};
+const pages=process.argv.includes("--family")?familyPages:process.argv.includes("--bathroom")?bathroomPages:{
  "choditka-pro-seniory":["ceny-choditek"],
  "pujceni-choditka":["modelovy-rozpocet-choditka","pujcovna-choditek-ustecky-kraj"],
  "prahy-pro-choditko-a-vozik":["schema-mereni-prahu","nabidka-upravy-prahu"],
@@ -54,7 +55,7 @@ try{
     }
     return {viewport,documentWidth:document.documentElement.scrollWidth,problems:[...new Set(problems)],cssLoaded:!!document.querySelector("link[rel=stylesheet]").sheet};
    },sections);
-   if(Object.hasOwn(bathroomPages,slug)&&width===1440){
+   if((Object.hasOwn(bathroomPages,slug)||Object.hasOwn(familyPages,slug))&&width===1440){
     const editorial=await page.evaluate(()=>{
      const exclude=".zp-advisor-section,.zp-hero-actions,.zp-paper-checklist,form,[role=form],fieldset,nav,aside,footer,svg,script,style,[hidden],[aria-hidden=true]";
      const root=document.querySelector("main");
@@ -72,7 +73,7 @@ try{
      return {initialCount,readerAccessibleCount,minimum:1800,h1:root.querySelectorAll("h1").length,duplicateIds:ids.filter((id,i)=>ids.indexOf(id)!==i),missingAnchors:[...root.querySelectorAll('a[href^="#"]')].map(el=>el.getAttribute("href").slice(1)).filter(id=>id&&!document.getElementById(id))};
     });
     data.editorial=editorial;
-    console.log("ZP_BATHROOM_EDITORIAL_COUNT "+JSON.stringify({slug,...editorial}));
+    console.log((Object.hasOwn(familyPages,slug)?"ZP_FAMILY_EDITORIAL_COUNT ":"ZP_BATHROOM_EDITORIAL_COUNT ")+JSON.stringify({slug,...editorial}));
     if(editorial.initialCount<1800||editorial.readerAccessibleCount<1800||editorial.h1!==1||editorial.duplicateIds.length||editorial.missingAnchors.length)data.problems.push("editorial count or structural gate");
    }
    results.push({slug,width,...data});console.log("ZP_EDITORIAL_LAYOUT "+JSON.stringify(results.at(-1)));

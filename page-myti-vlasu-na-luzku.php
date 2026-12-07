@@ -120,7 +120,7 @@ get_header();
     <h2 id="schema-pripravy-vlasy-title" class="zp-section-title">Jak ověřit, že vanička, odtok a ochrana matrace fungují společně</h2>
     <p>Než se pomůcka použije při péči, má smysl připravit ji a ověřit jednotlivé součásti podle návodu bez člověka. Cílem není trénovat manipulaci s hlavou, ale zjistit, zda je dostatek pracovního prostoru, voda má kam odtékat a lze vše uklidit bez nebezpečného přenášení.</p>
     <figure class="zp-hero-art">
-      <svg viewBox="0 0 640 350" role="img" aria-labelledby="vlasy-schema-title vlasy-schema-desc" style="width:100%;height:auto;max-width:640px;display:block;margin:auto">
+      <svg viewBox="0 0 640 350" role="img" aria-labelledby="vlasy-schema-title vlasy-schema-desc" style="width:min(640px,calc(100vw - 64px));height:auto;display:block;margin:auto">
         <title id="vlasy-schema-title">Půdorys prostoru pro vaničku a odtok</title>
         <desc id="vlasy-schema-desc">Prázdné lůžko s ochrannou podložkou A, nafukovací vaničkou B, odtokovou hadicí C a samostatnou nádobou D. Jde o organizační schéma bez návodu k poloze osoby.</desc>
         <rect x="1" y="1" width="638" height="348" rx="18" fill="#fffdf8" stroke="#d9ddd6"/>

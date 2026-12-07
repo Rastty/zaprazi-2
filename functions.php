@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.264' );
+  define( 'ZAPRAZI_RELEASE', '0.8.265' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => 'cd8d54c9ee185804c469f7f3f74068183edb13be',
-    'src/mobility/offer-fit-gate.js' => 'b1d95dbf12ed6916d560a7438892ff1e434dc32c',
+    'src/mobility/engine.js' => '66f29e63b7e6449eaa5e365b706bf6aebdc3a4e4',
+    'src/mobility/offer-fit-gate.js' => '51cc97d9b81fced72b0c3fc584a1273e1755a206',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );
@@ -1396,10 +1396,10 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Jak vybrat toaletní židli pro seniora: statická židle u lůžka nebo 4v1 pro WC i sprchu. 4 modely s cenami, 3 půjčovny, rozměry a bezpečný přesun.';
   }
   if ( zaprazi_2_is_toilet_support_page() ) {
-    return 'Madlo k WC nebo samostatná toaletní opora? Porovnejte 2 modely, rozměry, nosnost, kotvení a ceny. Poradce pomůže ověřit další bezpečný krok.';
+    return 'Madlo k WC nebo toaletní opora? Porovnejte 2 modely, rozměry, nosnost, kotvení a ceny. Schéma měření prostoru a vzory poptávky montáže.';
   }
   if ( zaprazi_2_is_bath_transfer_page() ) {
-    return 'Sedátko do vany nebo transferová lavice? Srovnání 2 modelů, šířka vany, nosnost, prostor vedle vany a praktická kontrola před výběrem.';
+    return 'Sedátko do vany nebo transferová lavice? Srovnání 2 modelů, šířka vany, nosnost, prostor vedle vany, schéma měření a koupě či půjčení.';
   }
   if ( zaprazi_2_is_indoor_walker_page() ) {
     return 'Jak vybrat chodítko do bytu pro seniora: čtyřbodové nebo dvoukolové? Srovnání BESCO WA17 a WA21, rozměry, orientační ceny a bezpečný výběr.';
@@ -3093,8 +3093,8 @@ add_filter( 'wpseo_title', 'zaprazi_2_resource_title', 30 );
 function zaprazi_2_resource_description( $description ) {
   if ( zaprazi_2_is_bed_page() ) return 'Srovnejte 3 elektrické polohovací postele: rozměry, výšku, nosnost, matraci a náklady. Praktický poradce, kontrola montáže a možnosti pořízení.';
   if ( zaprazi_2_is_wheelchair_page() ) return 'Mechanický nebo elektrický invalidní vozík? Srovnejte 3 modely, šířku, nosnost, hmotnost, průchod dveřmi a náklady. Ověřte vhodný typ v poradci.';
-  if ( zaprazi_2_is_shower_chair_page() ) return 'Sprchovací židle pro seniory: porovnejte rozměry, výšku sedu a nosnost 3 modelů, ceny 4 půjčoven a ověřte vhodný typ v praktickém poradci.';
-  if ( zaprazi_2_is_toilet_riser_page() ) return 'Nástavec na WC 5, 10, 11,5 nebo 15 cm? Srovnejte 4 modely, nosnost, uchycení a madla. Ověřte kompatibilitu mísy a výslednou výšku sedu.';
+  if ( zaprazi_2_is_shower_chair_page() ) return 'Sprchovací židle pro seniory: rozměry, výška sedu a nosnost 3 modelů, ceny 4 půjčoven, praktický poradce a vzor dotazu před nákupem.';
+  if ( zaprazi_2_is_toilet_riser_page() ) return 'Nástavec na WC 5, 10, 11,5 nebo 15 cm? Srovnejte 4 modely, nosnost, uchycení a madla. Schéma výšky sedu a dotaz na kompatibilitu mísy.';
   if ( zaprazi_2_is_toilet_chair_page() ) return 'Porovnejte 4 toaletní židle pro seniory: statickou, skládací a 4v1. Rozměry, nosnost, náhradní nádoby a bezpečný výběr židle vedle postele.';
   // Exact, already-live editorial routes: distinct search intent, no personal claims.
   if ( is_page( 'prevoz-seniora-k-lekari' ) ) return 'Převoz seniora k lékaři: kdy požádat lékaře o zdravotnickou dopravu, ceny Senior Taxi v 9 lokalitách a jak řešit vozík, schody a návrat.';
@@ -3112,7 +3112,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( is_page( 'madlo-na-sadrokarton-u-wc' ) ) return 'Madlo do sádrokartonu u WC? Sedm kontrol nosné konstrukce, ukotvení, umístění a rozdíl proti samostatné toaletní opoře, než cokoli namontujete.';
   if ( is_page( 'toaletni-zidle-vedle-postele' ) ) return 'Toaletní židle k posteli: 7 kontrol volného prostoru, výšky sedu, osvětlení a bezpečného přesunu. Pomocník, kolečka, hygiena a bezpečný výběr.';
   if ( is_page( 'prahy-pro-choditko-a-vozik' ) ) return 'Chodítko nebo vozík naráží do prahu? Schéma měření, 6 klínů a můstků s cenovými příklady a vzor poptávky. Ověřte řešení před koupí.';
-  if ( is_page( 'sprchova-zidle-maly-kout-80x80' ) ) return 'Vejde se sprchová židle do koutu 80 × 80 cm? Sedm kontrol skutečné šířky, vstupu, vaničky, opory a bezpečného usedání před nákupem.';
+  if ( is_page( 'sprchova-zidle-maly-kout-80x80' ) ) return 'Vejde se sprchová židle do koutu 80 × 80 cm? Sedm kontrol skutečné šířky, vstupu, vaničky a opory. Schéma měření a srovnání 3 modelů.';
   if ( is_page( 'senior-spadl-doma' ) ) return 'Senior spadl doma? Jak poznat, kdy volat 155, čemu se vyhnout při zvedání, sedm kroků pro rodinu a odkazy na praktické poradce pro bezpečnější byt.';
   if ( is_page( 'senior-nemuze-vstat-z-postele' ) ) return 'Senior nedokáže vstát z postele? Bezpečný první krok, 5 příkladů madel a hrazd, rozměry a omezení. Sedm kontrol lůžka před výběrem pomůcky.';
   if ( is_page( 'vstavani-z-kresla-pro-seniora' ) ) return 'Senior nemůže vstát z křesla? 4 zvedací modely, rozměry sedu, nosnost, katalogové ceny, prostor v bytě a 7 bezpečnostních kontrol před koupí.';

@@ -1,11 +1,11 @@
 <?php
-/* ZP_RELEASE_0_8_264 */
+/* ZP_RELEASE_0_8_265 */
 /*
 Template Name: Zápraží — Nástavec na WC pro seniory
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-editorial-long-hero zp-bathroom-editorial" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · WC · Nástavec</p>
@@ -16,6 +16,7 @@ get_header();
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/pomucky-do-koupelny-na-pojistovnu/' ) ); ?>">Jak funguje pojišťovna</a>
         <a class="zp-text-link" href="#vyska-nastavce-5-10-15">Nástavec 5, 10 nebo 15 cm: jakou výšku?</a>
         <a class="zp-text-link" href="#srovnani-nastavcu-na-wc">Porovnat čtyři modely a ceny</a>
+        <a class="zp-text-link" href="#schema-vysky-nastavce">Názorné měření výsledné výšky</a>
         <a class="zp-text-link" href="#kontrola-nastavce-na-wc">Co ověřit před výběrem</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-v-koupelne-pred-vyberem-pomucky/#mereni-wc' ) ); ?>">Změřit WC před nákupem nástavce</a>
       </div>
@@ -193,15 +194,48 @@ get_header();
       </div>
       <h3>Proč se nástavec nemusí vejít na závěsné nebo hranaté WC?</h3>
       <p>Označení „univerzální“ není záruka shody. U konkrétní mísy záleží na tvaru horního okraje, skutečné šířce, místě pro fixační části a přístupu ke šroubům. U nástavce s madly navíc zkontrolujte volný prostor mezi WC, stěnou, skříňkou nebo topením. Vnější rozměry samotného nástavce nemusí popisovat šířku včetně opor. Neodhadujte je z fotografie.</p>
-      <h3>Jak porovnat výslednou výšku bez dvojího započítání prkénka?</h3>
+      <h3 id="schema-vysky-nastavce">Jak porovnat výslednou výšku bez dvojího započítání prkénka?</h3>
       <p>Ilustrační příklad: okraj keramické mísy je 40 cm nad podlahou, současný sed s prkénkem má 43 cm. Pokud se nástavec podle návodu montuje místo prkénka a skutečné zvýšení od okraje mísy činí 5 cm, výsledný sed je přibližně 45 cm, nikoli 48 cm. U varianty se zvýšením 10 cm od stejné základny vychází 50 cm. Skutečnou výšku vždy potvrďte podle montážního návodu a přeměřte po instalaci; nejde o doporučenou výšku.</p>
-      <h3>Čtyři otázky pro prodejce před objednáním</h3>
+      <figure id="schema-vysky-nastavce-grafika" class="zp-panel" style="margin:1.5rem 0" aria-labelledby="zp-riser-height-caption">
+        <svg viewBox="0 0 640 325" width="640" height="325" style="display:block;width:100%;height:auto;max-width:640px;margin:auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="zp-riser-height-svg-title zp-riser-height-svg-desc">
+          <title id="zp-riser-height-svg-title">Měření výšky WC před a po montáži nástavce</title>
+          <desc id="zp-riser-height-svg-desc">Dva schematické boční pohledy na stejnou WC mísu. Vlevo původní sed s prkénkem, vpravo nástavec místo prkénka. A je výška okraje mísy od podlahy, B původní výška sedu a C výsledná výška nástavce od podlahy. Rozměry jsou ilustrativní a neslouží k určení bezpečné výšky.</desc>
+          <rect x="8" y="8" width="624" height="309" rx="16" fill="#f3f5ef"/>
+          <path d="M25 260 H615" stroke="#344b42" stroke-width="3"/>
+          <path d="M96 143 H250 Q249 187 207 195 L207 260 H138 L138 210 Q101 190 96 143Z M382 143 H536 Q535 187 493 195 L493 260 H424 L424 210 Q387 190 382 143Z" fill="#e2e8e4" stroke="#344b42" stroke-width="3"/>
+          <rect x="94" y="130" width="158" height="13" rx="5" fill="#afc0b5" stroke="#344b42" stroke-width="2"/>
+          <path d="M380 143 V100 Q380 92 390 92 H528 Q538 92 538 100 V143Z" fill="#a8cbbb" stroke="#31594c" stroke-width="2.5"/>
+          <g stroke="#31594c" stroke-width="2" fill="none">
+            <path d="M65 143 V260 M59 149 L65 143 L71 149 M59 254 L65 260 L71 254"/>
+            <path d="M272 130 V260 M266 136 L272 130 L278 136 M266 254 L272 260 L278 254"/>
+            <path d="M571 92 V260 M565 98 L571 92 L577 98 M565 254 L571 260 L577 254"/>
+            <path d="M75 143 H94 M252 130 H282 M538 92 H581" stroke-dasharray="4 4"/>
+          </g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="21" font-weight="700" text-anchor="middle">
+            <text x="46" y="201">A</text><text x="290" y="193">B</text><text x="590" y="175">C</text>
+            <text x="173" y="65">Před montáží</text><text x="459" y="65">Po montáži</text>
+          </g>
+          <g fill="#20362c" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle">
+            <text x="320" y="290">Pevná podlaha – stejná výchozí rovina</text>
+          </g>
+        </svg>
+        <figcaption id="zp-riser-height-caption">A – výška okraje mísy; B – původní výška sedu; C – výsledná výška po montáži. Vlastní schéma není v měřítku. Zobrazuje jen variantu s odstraněným prkénkem; skutečné provedení se řídí návodem konkrétního výrobku.</figcaption>
+      </figure>
+      <h4>Čtyři katalogová zvýšení na stejné modelové míse</h4>
+      <p>Pokud je výchozí okraj mísy ve výšce 40 cm a všechny čtyři příklady by skutečně zvyšovaly sed od tohoto okraje, aritmeticky vychází u Ashby 63122 výška 45 cm, u A&amp;E 575 B/DELUXE 50 cm, u BESCO BS15 51,5 cm a u UNIZDRAV P2868 55 cm. Jde pouze o výpočet ze zveřejněných katalogových hodnot. Výrobky mohou mít odlišnou montážní geometrii; výsledek proto není ověřeným rozměrem sestavy ani doporučením pro člověka. Před objednáním požadujte údaj od stejné výchozí roviny.</p>
+      <p>Proč na tom záleží i při porovnávání ceny? Levnější nástavec, který přidává jinou výšku nebo nemá potřebné opory, není rovnocennou náhradou. Pokud člověk potřebuje oporu rukou, ověřte, zda konkrétní madla skutečně poskytují potřebnou oporu při jeho způsobu přesunu. Madla sama neřeší špatné uchycení nástavce. Pokud chybí bezpečné místo pro uchopení nebo jsou chodidla bez stabilní opory, nákup pozastavte, i když výrobek rozměrově pasuje na keramiku.</p>
+      <h3 id="poptavka-nastavce-wc">Čtyři otázky pro prodejce před objednáním</h3>
       <ul class="zp-checklist">
         <li>Jaký je přesný objednací kód, návod a povolený tvar a rozsah rozměrů mísy?</li>
         <li>Musí se původní prkénko demontovat a od které plochy se měří výsledné zvýšení?</li>
         <li>Jaké jsou celkové rozměry s madly, prostor nutný k montáži a limit zatížení přesného modelu?</li>
         <li>Jaké jsou podmínky vrácení hygienického výrobku, pokud po kontrole bez použití zjistíte nekompatibilitu?</li>
       </ul>
+      <details class="zp-panel">
+        <summary><strong>Vzor zprávy pro ověření konkrétního nástavce</strong></summary>
+        <p>Dobrý den, zvažuji model ______. Výška okraje mísy je ______ cm, současný sed s prkénkem ______ cm. Tvar mísy a rozměry horního okraje jsou ______. Prosím o potvrzení kompatibility, montážní postup, výslednou výšku sedu od okraje mísy, celkovou šířku včetně případných madel, potřebný montážní prostor, nosnost a úplnou cenu s dopravou. Jaké jsou podmínky výměny či vrácení při zjištění nekompatibility bez použití? Děkuji.</p>
+        <p class="zp-muted-copy">Text si můžete zkopírovat do vlastního e-mailu nebo opsat. Neuvádějte diagnózu ani jiné zdravotní údaje. Zápraží tuto zprávu nikam neodesílá. Odpověď prodejce potvrzuje technickou kompatibilitu jen v rozsahu doložených údajů, nikoli individuální bezpečnost.</p>
+      </details>
       <p>Podmínky vrácení si vyjasněte před rozbalením a použitím. Pokud potřebujete úhradu, nejprve prověřte přesný kód prostředku a aktuální předpis; katalogové označení ani podobný výrobek úhradu nezaručují.</p>
       <div class="zp-hero-actions">
         <a class="zp-btn" href="#poradce-nastavec-wc">Ověřit vhodný typ v poradci</a>

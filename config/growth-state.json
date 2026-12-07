@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "metrics": {
-    "organic_clicks_28d": 22,
-    "organic_impressions_28d": 1896,
+    "organic_clicks_28d": 23,
+    "organic_impressions_28d": 2432,
     "advisor_starts_28d": 5,
     "advisor_completes_28d": 5,
     "merchant_clicks_28d": 1,
@@ -13,8 +13,8 @@
     "organic_unassigned_sessions_28d": 2
   },
   "metricSources": {
-    "organic_clicks_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/45954642166",
-    "organic_impressions_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/45954642166",
+    "organic_clicks_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018",
+    "organic_impressions_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018",
     "advisor_starts_28d": "https://github.com/Rastty/zaprazi-2/blob/main/docs/MEASUREMENT_BASELINE_2026-11-20.md",
     "advisor_completes_28d": "https://github.com/Rastty/zaprazi-2/blob/main/docs/MEASUREMENT_BASELINE_2026-11-20.md",
     "merchant_clicks_28d": "https://github.com/Rastty/zaprazi-2/blob/main/docs/MEASUREMENT_BASELINE_2026-11-20.md",
@@ -24,8 +24,8 @@
     "organic_unassigned_sessions_28d": "https://github.com/Rastty/zaprazi-2/issues/401"
   },
   "metricAsOf": {
-    "organic_clicks_28d": "2026-11-24",
-    "organic_impressions_28d": "2026-11-24",
+    "organic_clicks_28d": "2026-12-03",
+    "organic_impressions_28d": "2026-12-03",
     "advisor_starts_28d": "2026-11-20",
     "advisor_completes_28d": "2026-11-20",
     "merchant_clicks_28d": "2026-11-20",
@@ -37,8 +37,8 @@
   "nodes": {
     "safety_qa": {
       "status": "verified",
-      "verifiedRelease": "0.8.264",
-      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/47683438526"
+      "verifiedRelease": "0.8.265",
+      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/47827072019"
     },
     "affiliate_audit": {
       "status": "in_progress",
@@ -50,11 +50,11 @@
     },
     "technical_search": {
       "status": "in_progress",
-      "evidenceUrl": "https://github.com/Rastty/prometheus-growth-os/actions/runs/45004223794"
+      "evidenceUrl": "https://github.com/Rastty/zaprazi-2/actions/runs/47827072105"
     },
     "intent_evidence": {
       "status": "in_progress",
-      "evidenceUrl": "https://github.com/Rastty/prometheus-growth-os/actions/runs/44882541314"
+      "evidenceUrl": "https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018"
     }
   }
 }

@@ -1,11 +1,11 @@
 <?php
-/* ZP_RELEASE_0_8_265 */
+/* ZP_RELEASE_0_8_266 */
 /*
 Template Name: Zápraží — Senior odmítá chodítko
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-family-editorial" tabindex="-1">
   <section class="zp-hero zp-illustrated-hero">
     <div class="zp-wrap zp-hero-layout">
       <div class="zp-hero-copy">

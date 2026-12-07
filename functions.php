@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.265' );
+  define( 'ZAPRAZI_RELEASE', '0.8.266' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => '66f29e63b7e6449eaa5e365b706bf6aebdc3a4e4',
-    'src/mobility/offer-fit-gate.js' => '51cc97d9b81fced72b0c3fc584a1273e1755a206',
+    'src/mobility/engine.js' => 'e3fd57a4ba50ec8a6f15c03c7eaf2b5037b022b1',
+    'src/mobility/offer-fit-gate.js' => '122043fec1c845be351a9b22e00beebb1e591555',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );
@@ -3103,7 +3103,7 @@ function zaprazi_2_resource_description( $description ) {
   if ( is_page( 'jak-vybrat-pecovatelskou-sluzbu' ) ) return 'Jak vybrat pečovatelskou službu: ověřte registr MPSV, dostupnost v obci, skutečnou kapacitu, cenu a smlouvu. Sedm kroků a osm otázek pro rodinu.';
   if ( zaprazi_2_is_low_fluid_intake_page() ) return 'Senior málo pije? Čtyři možné důvody, varovné příznaky, 7 bezpečných kroků, 8 kontrol pro rodinu a rady k pomůckám na pití.';
   if ( zaprazi_2_is_hygiene_reluctance_page() ) return 'Senior nechce do sprchy? Stud, zima, bolest a strach z pádu: 7 kroků pro rodinu, bezpečné alternativy koupání a kdy požádat o pomoc.';
-  if ( zaprazi_2_is_walker_reluctance_page() ) return 'Senior nechce chodítko? Sedm kroků bez nátlaku a praktický postup, když už chodítko máte: servis, rozměry, nastavení, výměna či půjčení.';
+  if ( zaprazi_2_is_walker_reluctance_page() ) return 'Senior nechce chodítko? Tři příklady rozhovorů, sedm kroků bez nátlaku a praktické řešení závady, rozměrů, nastavení nebo půjčení.';
   if ( zaprazi_2_is_senior_sos_page() ) return 'Senior sám doma: jak bezpečně přivolat pomoc? Srovnejte SOS tlačítko, tísňovou péči, detekci pádu, dosah, dispečink a 9 kontrol před výběrem.';
   if ( zaprazi_2_is_senior_car_access_page() ) return 'Jak senior bezpečně nastoupí a vystoupí z auta: otočný sedák, madlo, pomůcka pro nohy, 7 kontrol a kdy je potřeba pomoc terapeuta.';
   if ( zaprazi_2_is_bedbound_hygiene_page() ) return 'Hygiena ležícího seniora doma: jak na bezpečné mytí na lůžku, péči o kůži, inkontinenci, pomůcky a kdy požádat o pomoc.';

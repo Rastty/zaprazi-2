@@ -3,7 +3,7 @@ Theme Name: ZaPrazi 2.0 RC
 Theme URI: https://zaprazi.cz/
 Author: ZaPrazi
 Description: Decision engine pro bezpečný a samostatný život doma.
-Version: 0.8.265
+Version: 0.8.266
 Text Domain: zaprazi-2
 */
 
@@ -375,7 +375,7 @@ a{color:inherit}
 .zp-reimbursement-evidence dd{margin:0;text-align:right;font-weight:800}
 @media(max-width:560px){.zp-reimbursement-evidence dl>div{display:block}.zp-reimbursement-evidence dd{text-align:left;margin-top:2px}}
 
-/* ZP_RELEASE_0_8_265 */
+/* ZP_RELEASE_0_8_266 */
 
 
 .zp-affiliate-policy {
@@ -816,3 +816,7 @@ a{color:inherit}
 /* Bathroom editorial guides: give long decision headings room, not oversized display blocks. */
 .zp-bathroom-editorial .zp-section-title{max-width:29ch;font-size:clamp(1.85rem,3.2vw,3rem);line-height:1.12}
 @media(max-width:600px){.zp-bathroom-editorial .zp-section-title{max-width:100%;font-size:clamp(1.7rem,6.8vw,2.1rem);line-height:1.16}}
+
+/* Family decision guide: compact long headings without changing the general theme. */
+.zp-family-editorial .zp-section-title{max-width:31ch;font-size:clamp(1.85rem,3.2vw,3rem);line-height:1.12}
+@media(max-width:600px){.zp-family-editorial .zp-section-title{max-width:100%;font-size:clamp(1.7rem,6.8vw,2.1rem);line-height:1.16}}

@@ -358,16 +358,16 @@ get_header();
           <desc id="zp-payment-diagram-desc">Při modelové úhradě 3000 korun je u ceny 3000 korun doplatek nula a u ceny 3800 korun doplatek 800 korun.</desc>
           <rect x="1" y="1" width="638" height="288" rx="18" fill="#fffdf8" stroke="#d9ddd6"/>
           <g font-family="system-ui,sans-serif" fill="#20251f" font-size="21">
-            <text x="32" y="42" font-weight="700">Výdejna A · 3 000 Kč</text>
+            <text x="32" y="42" font-weight="700">Modelová cena A · 3 000 Kč</text>
             <rect x="32" y="60" width="420" height="46" rx="8" fill="#355d4b"/>
             <text x="48" y="90" fill="#ffffff" font-size="19">Modelová úhrada 3 000 Kč</text>
-            <text x="32" y="133" font-size="19">Doplatek 0 Kč</text>
-            <text x="32" y="178" font-weight="700">Výdejna B · 3 800 Kč</text>
+            <text x="32" y="133" font-size="19">Model A: pacient platí 0 Kč</text>
+            <text x="32" y="178" font-weight="700">Modelová cena B · 3 800 Kč</text>
             <rect x="32" y="195" width="420" height="46" rx="8" fill="#355d4b"/>
             <rect x="452" y="195" width="112" height="46" rx="8" fill="#b96537"/>
             <text x="48" y="225" fill="#ffffff" font-size="19">Modelová úhrada 3 000 Kč</text>
             <text x="508" y="225" text-anchor="middle" fill="#ffffff" font-size="18">800 Kč</text>
-            <text x="32" y="268" font-size="19">Doplatek 800 Kč</text>
+            <text x="32" y="268" font-size="19">Model B: pacient platí 800 Kč</text>
           </g>
         </svg>
         <figcaption>Vymyšlené ceny a úhrada pouze pro vysvětlení výpočtu. Nejde o aktuální ceník, skutečný poukaz ani údaje k modelu MEYRA.</figcaption>

@@ -85,3 +85,5 @@ jobs:
         if: always()
         run: |
           echo "Read-only candidate preflight only. No deploy request, credential check, authorization, or production acceptance."
+
+# Read-only observation of synchronized release 0.8.265; never merge this trigger.

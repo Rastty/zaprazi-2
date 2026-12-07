@@ -5,7 +5,7 @@ Template Name: Zápraží — Nastupování seniora do auta
 */
 get_header();
 ?>
-<main id="main-content" class="zp-family-editorial" tabindex="-1">
+<main id="main-content" class="zp-family-editorial zp-editorial-long-hero" tabindex="-1">
   <section class="zp-hero"><div class="zp-wrap">
     <p class="zp-kicker">Zápraží · Cesta autem · Bezpečný přesun</p>
     <h1>Jak pomoci seniorovi nastoupit a vystoupit z auta? Co opravdu pomůže</h1>

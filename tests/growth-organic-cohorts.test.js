@@ -11,12 +11,12 @@ const date=new Date(snapshot.asOf+"T12:00:00Z");
 
 test("newest finalized 28-day GSC sitewide snapshot retains exact source and date",()=>{
   const p=planGrowth(graph,snapshot,date);
-  assert.equal(p.metrics.organic_clicks_28d,22);
-  assert.equal(p.metrics.organic_impressions_28d,1896);
+  assert.equal(p.metrics.organic_clicks_28d,23);
+  assert.equal(p.metrics.organic_impressions_28d,2432);
   for(const key of ["organic_clicks_28d","organic_impressions_28d"]){
-    assert.equal(p.metricAsOf[key],"2026-11-24");
+    assert.equal(p.metricAsOf[key],"2026-12-03");
     assert.equal(snapshot.metricSources[key],
-      "https://github.com/Rastty/prometheus-growth-os/actions/runs/45954642166");
+      "https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018");
   }
   // GSC pages and GA4 Organic Search sessions have different reporting
   // universes; no retired-archive inference from sitewide totals.
@@ -44,18 +44,18 @@ test("real, dated GA4 organic cohort evidence is not counted as 19 decision visi
   assert.match(rendered,/Retired archive je členství ve starém manifestu/);
   assert.match(rendered,/GSC, GA4/);
   assert.equal(p.metrics.approved_affiliate_commission_28d,null);
-  // 0.8.264 is verified only by its exact independent postdeploy acceptance.
+  // 0.8.265 is verified only by its exact independent postdeploy acceptance.
   // Future or older source versions must never inherit the current QA.
-  assert.equal(snapshot.nodes.safety_qa.verifiedRelease,"0.8.264");
+  assert.equal(snapshot.nodes.safety_qa.verifiedRelease,"0.8.265");
   assert.equal(snapshot.nodes.safety_qa.evidenceUrl,
-    "https://github.com/Rastty/zaprazi-2/actions/runs/47683438526");
+    "https://github.com/Rastty/zaprazi-2/actions/runs/47827072019");
   assert.equal(p.tasks.find(t=>t.id==="safety_qa").status,
-    p.sourceRelease==="0.8.264"?"verified":"needs_revalidation",
+    p.sourceRelease==="0.8.265"?"verified":"needs_revalidation",
     "Production acceptance is version-scoped");
-  assert.equal(planGrowth(graph,snapshot,date,"0.8.264").tasks.find(t=>t.id==="safety_qa").status,
-    "verified","Exact accepted source release is independently verified");
   assert.equal(planGrowth(graph,snapshot,date,"0.8.265").tasks.find(t=>t.id==="safety_qa").status,
-    "needs_revalidation","A future release must never inherit 0.8.264 live QA");
+    "verified","Exact accepted source release is independently verified");
+  assert.equal(planGrowth(graph,snapshot,date,"0.8.266").tasks.find(t=>t.id==="safety_qa").status,
+    "needs_revalidation","A future release must never inherit 0.8.265 live QA");
   assert.throws(()=>planGrowth(graph,snapshot,date,"0.8.256"),
     /Safety QA cannot certify a future source release/,
     "A newer live acceptance must not be backdated to an older source release");

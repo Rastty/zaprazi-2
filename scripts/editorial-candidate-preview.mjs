@@ -12,7 +12,7 @@ const bathroomPages={
 };
 const familyPages={"senior-odmita-choditko":["tri-pribehy-choditko","dohoda-rodiny-choditko","choditko-uz-mame"]};
 const carPages={"nastupovani-seniora-do-auta":["modely-pomucek-auto","geometrie-nastupu-auto","poptavka-pomucky-auto"]};
-const insurancePages={"choditko-na-pojistovnu":["doplatek-choditka","zmena-modelu-epoukaz","zp-overit-mesicni-seznam"]};
+const insurancePages={"choditko-na-pojistovnu":["doplatek-choditka","zmena-modelu-epoukaz","zp-overit-mesicni-seznam"],"invalidni-vozik-na-pojistovnu":["priprava-zadosti-vozik","tri-situace-vozik","pred-prevzetim-vozik"]};
 const pages=process.argv.includes("--insurance")?insurancePages:process.argv.includes("--car")?carPages:process.argv.includes("--family")?familyPages:process.argv.includes("--bathroom")?bathroomPages:{
  "choditka-pro-seniory":["ceny-choditek"],
  "pujceni-choditka":["modelovy-rozpocet-choditka","pujcovna-choditek-ustecky-kraj"],

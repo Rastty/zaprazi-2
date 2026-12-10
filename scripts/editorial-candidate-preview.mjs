@@ -13,7 +13,9 @@ const bathroomPages={
 const familyPages={"senior-odmita-choditko":["tri-pribehy-choditko","dohoda-rodiny-choditko","choditko-uz-mame"]};
 const carPages={"nastupovani-seniora-do-auta":["modely-pomucek-auto","geometrie-nastupu-auto","poptavka-pomucky-auto"]};
 const insurancePages={"choditko-na-pojistovnu":["doplatek-choditka","zmena-modelu-epoukaz","zp-overit-mesicni-seznam"],"invalidni-vozik-na-pojistovnu":["priprava-zadosti-vozik","tri-situace-vozik","pred-prevzetim-vozik"]};
-const pages=process.argv.includes("--insurance")?insurancePages:process.argv.includes("--car")?carPages:process.argv.includes("--family")?familyPages:process.argv.includes("--bathroom")?bathroomPages:{
+const hairPages={"myti-vlasu-na-luzku":["modely-vlasove-hygieny","schema-pripravy-vlasy","rozpocet-vlasove-hygieny"]};
+const bathingPages={"senior-odmita-koupani":["mapa-prekazek-hygieny","dohoda-o-hygiene"]};
+const pages=process.argv.includes("--bathing")?bathingPages:process.argv.includes("--hair")?hairPages:process.argv.includes("--insurance")?insurancePages:process.argv.includes("--car")?carPages:process.argv.includes("--family")?familyPages:process.argv.includes("--bathroom")?bathroomPages:{
  "choditka-pro-seniory":["ceny-choditek"],
  "pujceni-choditka":["modelovy-rozpocet-choditka","pujcovna-choditek-ustecky-kraj"],
  "prahy-pro-choditko-a-vozik":["schema-mereni-prahu","nabidka-upravy-prahu"],
@@ -57,7 +59,7 @@ try{
     }
     return {viewport,documentWidth:document.documentElement.scrollWidth,problems:[...new Set(problems)],cssLoaded:!!document.querySelector("link[rel=stylesheet]").sheet};
    },sections);
-   if((Object.hasOwn(bathroomPages,slug)||Object.hasOwn(familyPages,slug)||Object.hasOwn(carPages,slug)||Object.hasOwn(insurancePages,slug))&&width===1440){
+   if((Object.hasOwn(bathroomPages,slug)||Object.hasOwn(familyPages,slug)||Object.hasOwn(carPages,slug)||Object.hasOwn(insurancePages,slug)||Object.hasOwn(hairPages,slug)||Object.hasOwn(bathingPages,slug))&&width===1440){
     const editorial=await page.evaluate(()=>{
      const exclude=".zp-advisor-section,.zp-hero-actions,.zp-paper-checklist,form,[role=form],fieldset,nav,aside,footer,svg,script,style,[hidden],[aria-hidden=true]";
      const root=document.querySelector("main");
@@ -75,7 +77,7 @@ try{
      return {initialCount,readerAccessibleCount,minimum:1800,h1:root.querySelectorAll("h1").length,duplicateIds:ids.filter((id,i)=>ids.indexOf(id)!==i),missingAnchors:[...root.querySelectorAll('a[href^="#"]')].map(el=>el.getAttribute("href").slice(1)).filter(id=>id&&!document.getElementById(id))};
     });
     data.editorial=editorial;
-    console.log((Object.hasOwn(insurancePages,slug)?"ZP_INSURANCE_EDITORIAL_COUNT ":Object.hasOwn(carPages,slug)?"ZP_CAR_EDITORIAL_COUNT ":Object.hasOwn(familyPages,slug)?"ZP_FAMILY_EDITORIAL_COUNT ":"ZP_BATHROOM_EDITORIAL_COUNT ")+JSON.stringify({slug,...editorial}));
+    console.log((Object.hasOwn(bathingPages,slug)?"ZP_BATHING_EDITORIAL_COUNT ":Object.hasOwn(hairPages,slug)?"ZP_HAIR_EDITORIAL_COUNT ":Object.hasOwn(insurancePages,slug)?"ZP_INSURANCE_EDITORIAL_COUNT ":Object.hasOwn(carPages,slug)?"ZP_CAR_EDITORIAL_COUNT ":Object.hasOwn(familyPages,slug)?"ZP_FAMILY_EDITORIAL_COUNT ":"ZP_BATHROOM_EDITORIAL_COUNT ")+JSON.stringify({slug,...editorial}));
     if(editorial.initialCount<1800||editorial.readerAccessibleCount<1800||editorial.h1!==1||editorial.duplicateIds.length||editorial.missingAnchors.length)data.problems.push("editorial count or structural gate");
    }
    results.push({slug,width,...data});console.log("ZP_EDITORIAL_LAYOUT "+JSON.stringify(results.at(-1)));

@@ -1,6 +1,6 @@
 # Zápraží 2.0 — PROJECT_STATE
 
-**10. 12. 2026:** produkce naposledy ověřena jako **0.8.267**. **0.8.268** sloučeno do `main=dev` (`85f4852`), **WORDPRESS DEPLOY / POSTDEPLOY QA ČEKÁ**.
+**10. 12. 2026:** produkce naposledy ověřena jako **0.8.267**. **0.8.268** sloučeno do `main` a synchronizováno do `dev` ([release #1022](https://github.com/Rastty/zaprazi-2/pull/1022)), **WORDPRESS DEPLOY / POSTDEPLOY QA ČEKÁ**.
 
 ## CÍL
 Bezpečně a samostatně doma: problém → poradce → vhodné řešení → koupit / půjčit / ověřit úhradu → bezpečný další krok. Obchodní milník = **skutečně schválená affiliate provize** (UNKNOWN). Pořadí pomůcek nikdy neurčuje provize.
@@ -24,6 +24,6 @@ Bezpečně a samostatně doma: problém → poradce → vhodné řešení → ko
 - **Git merge / synchronizace není WordPress deploy.** Jediný ověřený nasazovací proces: majitelův **Deployer for Git Pull + Deploy** z `dev`; WPVibe nepoužívat. Žádné hromadné 301/noindex/mazání historických URL bez evidence [#461](https://github.com/Rastty/zaprazi-2/issues/461).
 
 ## DALŠÍ PRIORITA
-1. **Majitel:** provést WordPress Deployer for Git **Pull + Deploy** z `dev` (`85f4852`). Poté samostatně ověřit LIVE přesnou 0.8.268, integrity ok, 25/25 affiliate pozic a všech 14 poradců v ne-PR Chrome QA. Do té doby neprohlašovat vydání za nasazené. [Obsahový draft #1019](https://github.com/Rastty/zaprazi-2/pull/1019) po akceptaci neduplikovat.
+1. **Majitel:** provést WordPress Deployer for Git **Pull + Deploy** z aktuální větve `dev` (obsahuje release #1022). Poté samostatně ověřit LIVE přesnou 0.8.268, integrity ok, 25/25 affiliate pozic a všech 14 poradců v ne-PR Chrome QA. Do té doby neprohlašovat vydání za nasazené. [Obsahový draft #1019](https://github.com/Rastty/zaprazi-2/pull/1019) po akceptaci neduplikovat.
 2. Získat ověřenou publisher identitu a schválené provize CJ/eHUB; navazující přímý program [Zdravotníček #1002](https://github.com/Rastty/zaprazi-2/issues/1002) čeká na aktivaci. Bez syntetických kliků a osobních zdravotních odpovědí.
 3. Pokračovat GSC page+query a consented GA4 měřením: kvalifikovaný vstup → poradce → merchant click → **approved commission**; nepřepisovat čerstvě změněné články bez nových dat. Redakční gate pro velké revize: ≥1 800 unikátních viditelných slov, zdroje, SEO, UX a bezpečná monetizace.

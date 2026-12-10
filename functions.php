@@ -3158,7 +3158,7 @@ function zaprazi_2_resource_description( $description ) {
   }
 
   if ( zaprazi_2_is_wheelchair_acquisition_page() ) {
-    return 'Invalidní vozík na pojišťovnu: předpis a schválení, čtyři půjčovny s kontakty, vratná kauce a příklad nákladů na 3, 6 či 12 měsíců.';
+    return 'Invalidní vozík na pojišťovnu 2026: ePoukaz, zaměření a schválení, cirkulace, čtyři půjčovny a náklady při půjčení či koupi.';
   }
 
   return $description;

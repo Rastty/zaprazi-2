@@ -17,6 +17,10 @@ import {assertMonthlySuklEvidence} from "./audit-live-mobility-acquisition-184.m
 const ORIGIN="https://zaprazi.cz";
 const READINESS=ORIGIN+"/wp-json/zaprazi/v1/affiliate-readiness";
 const INSURANCE_PATH="/choditko-na-pojistovnu/";
+const WHEELCHAIR_268_PATH="/invalidni-vozik-na-pojistovnu/";
+const WHEELCHAIR_268_RELEASE="0.8.268";
+const VZP_WHEELCHAIR_2026="https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/uhrada-invalidniho-voziku";
+const SUKL_EPOUKAZ_2026="https://sukl.gov.cz/media/tiskove-zpravy/poukaz-na-zdravotnicke-prostredky-od-1-ledna-2026-uz-jen-elektronicky/";
 const INSURANCE_FIRST_RELEASE="0.8.199";
 const MOBILITY_HANDOFF_RELEASE="0.8.200";
 const INSURANCE_SEARCH_RELEASE="0.8.210";
@@ -50,6 +54,7 @@ function publicSummary(status,sourceRelease,liveRelease=null){
 async function getPublic(url,accept,fetchImpl){
   if(url!==READINESS&&url!==ORIGIN+INSURANCE_PATH&&url!==ORIGIN+WALKER_HUB_PATH&&
     url!==ORIGIN+INDOOR_WALKER_PATH&&url!==ORIGIN+CHAIR_PATH&&
+    url!==ORIGIN+WHEELCHAIR_268_PATH&&
     url!==ORIGIN+TRANSPORT_PATH&&url!==ORIGIN+STAIRS_PATH&&
     !RELEASE_CHECK_PATHS.some(path=>url===ORIGIN+path))
     throw new Error("Unexpected public probe URL");
@@ -266,6 +271,49 @@ export function verifyStairsContextualJourneys(pages,expected){
   return true;
 }
 
+/**
+ * Source-locked proof of the substantive 0.8.268 reimbursement update.
+ * Exact release markers alone cannot prove the public guide was updated.
+ * GET-only: no answers, affiliate redirects, orders or WordPress writes.
+ */
+export function verifyWheelchairReimbursement268(html,expected){
+  if(!atLeast(expected,WHEELCHAIR_268_RELEASE))
+    throw Error("Wheelchair content probe requires 0.8.268+");
+  if(typeof html!=="string"||html.length>1_500_000||
+     readReleaseMarkers(html).release!==expected)
+    throw Error("Wheelchair guide is not on the expected release");
+  const clean=html.replace(/<!--[\s\S]*?-->/g,"")
+    .replace(/<(?:script|style|template|noscript)\b[^>]*>[\s\S]*?<\/(?:script|style|template|noscript)\s*>/gi,"");
+  const heading="Nový postup VZP z prosince 2026: na co se předem zeptat?";
+  const blocks=[...clean.matchAll(/<div\s+class=["']zp-decision-card["']\s*>\s*<h3>([^<]*)<\/h3>([\s\S]*?)<\/div>/gi)]
+    .filter(x=>x[1]===heading);
+  if(blocks.length!==1)throw Error("Missing or repeated December 2026 wheelchair evidence card");
+  const card=blocks[0][2];
+  const visible=card.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+  for(const phrase of [
+    "7. 12. 2026","elektronicky přes ePoukaz","zaměřovací protokol",
+    "podepsaný pojištěncem a technikem dodavatele",
+    "Příslušenství nad základní výbavu",
+    "Zápraží tyto osobní podklady nesbírá ani nepředává",
+    "To není běžný komerční pronájem",
+    "Samotný ePoukaz nezaručuje schválení úhrady"
+  ]) if(!visible.includes(phrase))throw Error("Wheelchair reimbursement evidence is incomplete");
+  if(/<form\b|<input\b|data-zp-offer|data-zp-merchant-link|data-zp-affiliate-target|affiliateMap/i.test(card))
+    throw Error("Reimbursement evidence bypasses the safe acquisition route");
+
+  // Sources must immediately follow this card; an unrelated footer link is not proof.
+  const sourceTail=clean.slice(blocks[0].index+blocks[0][0].length);
+  const note=sourceTail.match(/^\s*<p\s+class=["']zp-section-note["']\s*>([\s\S]*?)<\/p>/i)?.[1];
+  if(!note)throw Error("Missing current official reimbursement references");
+  const links=[...note.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>/gi)].map(x=>x[1]);
+  if(links.filter(x=>x===VZP_WHEELCHAIR_2026).length!==1||
+     links.filter(x=>x===SUKL_EPOUKAZ_2026).length!==1||
+     links.some(x=>!x.startsWith("https://www.vzp.cz/")&&!x.startsWith("https://sukl.gov.cz/"))||
+     /data-zp-merchant-link|data-zp-affiliate-target|\brel=["'][^"']*sponsored/i.test(note))
+    throw Error("Wheelchair reference destinations are incomplete or not official");
+  return true;
+}
+
 export function inspectPendingReadiness(data,expected){
   if(!data||typeof data!=="object"||Array.isArray(data)||!VERSION.test(data.release))
     return publicSummary("blocked_invalid_readiness",expected);
@@ -315,6 +363,11 @@ export async function observePublicDeploy(fetchImpl=fetch,expected=SOURCE_THEME_
   const stairsHtml=atLeast(expected,TRANSPORT_MOBILITY_RELEASE)
     ?await (await getPublic(ORIGIN+STAIRS_PATH,"text/html",fetchImpl)).text()
     :null;
+  // Probe this material update only after exact public readiness. Never
+  // inspect new content on an older live WordPress release.
+  const wheelchair268Html=atLeast(expected,WHEELCHAIR_268_RELEASE)
+    ?await (await getPublic(ORIGIN+WHEELCHAIR_268_PATH,"text/html",fetchImpl)).text()
+    :null;
   const after=await (await getPublic(READINESS,"application/json",fetchImpl)).json();
   try {
     const proof=verifyReleaseCoherence({before,after,pages,expected});
@@ -326,6 +379,7 @@ export async function observePublicDeploy(fetchImpl=fetch,expected=SOURCE_THEME_
     if(chairHtml!==null)verifyChairMobilityHandoff(chairHtml,expected);
     if(atLeast(expected,STAIRS_ENTRY_RELEASE))verifyStairsContextualJourneys(pages,expected);
     if(transportHtml!==null)verifyTransportMobility248({transport:transportHtml,stairs:stairsHtml},expected);
+    if(wheelchair268Html!==null)verifyWheelchairReimbursement268(wheelchair268Html,expected);
     if(atLeast(expected,HOME_ADVISOR_ENTRY_RELEASE))
       assertLiveHomeAdvisorEntry(pages.find(page=>page.path==="/")?.html,expected);
     let monthlyEvidence=null;
@@ -334,7 +388,7 @@ export async function observePublicDeploy(fetchImpl=fetch,expected=SOURCE_THEME_
       monthlyEvidence=assertMonthlySuklEvidence(featureHtml,monthlyDay,expected).status;
     }
     return {...publicSummary("ready_for_full_qa",expected,expected),
-      pages:proof.pages+(featureHtml!==null?1:0)+(hubHtml!==null?2:0)+(chairHtml!==null?1:0)+(transportHtml!==null?2:0),
+      pages:proof.pages+(featureHtml!==null?1:0)+(hubHtml!==null?2:0)+(chairHtml!==null?1:0)+(transportHtml!==null?2:0)+(wheelchair268Html!==null?1:0),
       ...(featureHtml!==null?{insurance_first_answer:"verified"}:{}),
       ...(featureHtml!==null&&atLeast(expected,INSURANCE_SEARCH_RELEASE)?
         {insurance_search_hero:"verified"}:{}),
@@ -342,6 +396,7 @@ export async function observePublicDeploy(fetchImpl=fetch,expected=SOURCE_THEME_
       ...(chairHtml!==null?{chair_mobility_handoff:"verified"}:{}),
       ...(atLeast(expected,STAIRS_ENTRY_RELEASE)?{stairs_contextual_journeys:"verified"}:{}),
       ...(transportHtml!==null?{transport_mobility_journeys:"verified"}:{}),
+      ...(wheelchair268Html!==null?{wheelchair_reimbursement_2026:"verified"}:{}),
       ...(atLeast(expected,HOME_ADVISOR_ENTRY_RELEASE)?{home_advisor_entry:"verified"}:{}),
       ...(monthlyEvidence!==null?{sukl_monthly_evidence:monthlyEvidence}:{}),
       affiliate_slots:proof.affiliate_slots,readiness_checks:proof.readiness_checks};

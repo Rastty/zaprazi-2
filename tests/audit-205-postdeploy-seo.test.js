@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_262_MATERIAL_DATES,PREDEPLOY_263_MATERIAL_DATES,PREDEPLOY_264_MATERIAL_DATES,PREDEPLOY_265_MATERIAL_DATES,PREDEPLOY_266_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
+import {assertHomepageCards,assertMaterialLastmod,assertBedFirstAnswer,materialLastmodDates,SOURCE_DATES,PREDEPLOY_BASELINE_DATES,PREDEPLOY_216_MATERIAL_DATES,PREDEPLOY_220_MATERIAL_DATES,PREDEPLOY_233_MATERIAL_DATES,PREDEPLOY_236_MATERIAL_DATES,PREDEPLOY_249_MATERIAL_DATES,PREDEPLOY_256_MATERIAL_DATES,PREDEPLOY_257_MATERIAL_DATES,PREDEPLOY_258_MATERIAL_DATES,PREDEPLOY_262_MATERIAL_DATES,PREDEPLOY_263_MATERIAL_DATES,PREDEPLOY_264_MATERIAL_DATES,PREDEPLOY_265_MATERIAL_DATES,PREDEPLOY_266_MATERIAL_DATES,PREDEPLOY_267_MATERIAL_DATES,selectLiveSitemapScope} from "../scripts/audit-205-postdeploy-seo.mjs";
 
 const html=String.raw`<html><main>
 <article class="zp-decision-card"><h3>Chůze a opora</h3>
@@ -27,19 +27,19 @@ test("Exact visible homepage decision cards link to matching useful guides",()=>
   assert.throws(()=>assertHomepageCards(html.replace("/co-zmerit-pred-vyberem-choditka/","/co-zmerit-pred-vyberem-choditka/?symptom=x")),
     /MISSING_CONTEXTUAL_HOME_LINK/);
 });
-test("All 27 source-declared material changes have bounded real sitemap dates",()=>{
-  const v=assertMaterialLastmod(xml,"2026-12-07");
-  assert.equal(v.lastmodsVerified,27);
+test("All 28 source-declared material changes have bounded real sitemap dates",()=>{
+  const v=assertMaterialLastmod(xml,"2026-12-10");
+  assert.equal(v.lastmodsVerified,28);
   assert.deepEqual(v.pages.map(x=>x.path),Object.keys(SOURCE_DATES));
-  assert.throws(()=>assertMaterialLastmod(xml.replaceAll("<lastmod>","<lastmid>"),"2026-12-07"),
+  assert.throws(()=>assertMaterialLastmod(xml.replaceAll("<lastmod>","<lastmid>"),"2026-12-10"),
     /SITEMAP_LASTMOD_UNVERIFIED/);
-  assert.throws(()=>assertMaterialLastmod(xml.replace("2026-11-09T00","2026-10-09T00"),"2026-12-07"),
+  assert.throws(()=>assertMaterialLastmod(xml.replace("2026-11-09T00","2026-10-09T00"),"2026-12-10"),
     /SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
-  assert.throws(()=>assertMaterialLastmod(xml.replace("2026-11-09T00","2026-12-09T00"),"2026-12-07"),
+  assert.throws(()=>assertMaterialLastmod(xml.replace("2026-11-09T00","2026-12-11T00"),"2026-12-10"),
     /SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
-  assert.throws(()=>assertMaterialLastmod(xml+xml,"2026-12-07"),
+  assert.throws(()=>assertMaterialLastmod(xml+xml,"2026-12-10"),
     /SITEMAP_MISSING_OR_DUPLICATE_PAGE/);
-  assert.throws(()=>assertMaterialLastmod(xml.replace("https://zaprazi.cz/pujceni-choditka/","https://other.example/pujceni-choditka/"),"2026-12-07"),
+  assert.throws(()=>assertMaterialLastmod(xml.replace("https://zaprazi.cz/pujceni-choditka/","https://other.example/pujceni-choditka/"),"2026-12-10"),
     /SITEMAP_MISSING_OR_DUPLICATE_PAGE/);
 });
 
@@ -64,7 +64,7 @@ test("Only prior four changed pages are asserted before 0.8.209 deploy; full six
   assert.throws(()=>selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.216",liveRelease:"0.8.214",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
   const post=selectLiveSitemapScope({event:"schedule",sourceRelease:"0.8.215",liveRelease:"0.8.215",integrity:"ok"});
   assert.equal(post.mode,"postdeploy_exact_release");
-  assert.equal(assertMaterialLastmod(xml,"2026-12-07",post.dates).lastmodsVerified,27);
+  assert.equal(assertMaterialLastmod(xml,"2026-12-10",post.dates).lastmodsVerified,28);
   const pre220=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.221",liveRelease:"0.8.220",integrity:"ok"});
   assert.equal(pre220.mode,"predeploy_verified_220_dates_only");
   assert.equal(pre220.dates["/choditka-pro-seniory/"],"2026-11-10");
@@ -160,19 +160,19 @@ test("0.8.211 actual first-screen safety answer and repeated safe navigation pas
   ])assert.throws(()=>assertBedFirstAnswer(v,"0.8.211"));
 });
 test("0.8.211's dated bed page must appear once, with actual verified date",()=>{
-  assert.equal(Object.keys(SOURCE_DATES).length,27);
+  assert.equal(Object.keys(SOURCE_DATES).length,28);
   assert.equal(PREDEPLOY_258_MATERIAL_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-09");
   assert.equal(SOURCE_DATES["/senior-nemuze-vstat-z-postele/"],"2026-11-29");
   const missing=xml.replace(/<url><loc>https:\/\/zaprazi\.cz\/senior-nemuze-vstat-z-postele\/<\/loc>[\s\S]*?<\/url>/,"");
-  assert.throws(()=>assertMaterialLastmod(missing,"2026-11-18"),/SITEMAP_MISSING_OR_DUPLICATE_PAGE/);
+  assert.throws(()=>assertMaterialLastmod(missing,"2026-12-10"),/SITEMAP_MISSING_OR_DUPLICATE_PAGE/);
   const invalid=xml.replace('<loc>https://zaprazi.cz/senior-nemuze-vstat-z-postele/</loc><lastmod>2026-11-29',
     '<loc>https://zaprazi.cz/senior-nemuze-vstat-z-postele/</loc><lastmod>2026-10-09');
-  assert.throws(()=>assertMaterialLastmod(invalid,"2026-12-07"),/SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
+  assert.throws(()=>assertMaterialLastmod(invalid,"2026-12-10"),/SITEMAP_LASTMOD_OUTSIDE_MATERIAL_WINDOW/);
 });
 
 
-test("all 27 source material lastmods are captured; no hardcoded ten-page blind spot",()=>{
-  assert.equal(Object.keys(SOURCE_DATES).length,27);
+test("all 28 source material lastmods are captured; no hardcoded ten-page blind spot",()=>{
+  assert.equal(Object.keys(SOURCE_DATES).length,28);
   assert.equal(SOURCE_DATES["/senior-malo-pije/"],"2026-11-18");
   assert.equal(SOURCE_DATES["/choditko-na-pojistovnu/"],"2026-12-07");
   assert.equal(SOURCE_DATES["/rollator-pro-seniory/"],"2026-12-06");
@@ -296,7 +296,25 @@ test("0.8.266 PR retains exactly the accepted 0.8.265 material dates",()=>{
  assert.equal(pre.dates["/choditko-na-pojistovnu/"],"2026-11-27");
  assert.equal(pre.dates["/nastupovani-seniora-do-auta/"],undefined);
  for(const path of ["/choditko-na-pojistovnu/","/nastupovani-seniora-do-auta/"])assert.equal(SOURCE_DATES[path],"2026-12-07");
- assert.deepEqual(Object.entries(SOURCE_DATES).filter(([path,date])=>date!==pre.dates[path]).map(([path])=>path),["/choditko-na-pojistovnu/","/nastupovani-seniora-do-auta/"]);
+ assert.deepEqual(Object.entries(PREDEPLOY_267_MATERIAL_DATES).filter(([path,date])=>date!==pre.dates[path]).map(([path])=>path),["/choditko-na-pojistovnu/","/nastupovani-seniora-do-auta/"]);
  assert.throws(()=>selectLiveSitemapScope({event:"push",sourceRelease:"0.8.267",liveRelease:"0.8.266",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
  assert.throws(()=>selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.267",liveRelease:"0.8.265",integrity:"ok"}),/SITEMAP_LIVE_RELEASE_MISMATCH/);
  });
+
+test("0.8.268 PR validates only independently accepted live 0.8.267 sitemap dates",()=>{
+  const pre=selectLiveSitemapScope({event:"pull_request",sourceRelease:"0.8.268",liveRelease:"0.8.267",integrity:"ok"});
+  assert.equal(pre.mode,"predeploy_verified_267_dates_only");
+  assert.deepEqual(pre.dates,PREDEPLOY_267_MATERIAL_DATES);
+  assert.equal(Object.keys(pre.dates).length,27);
+  assert.equal(pre.dates["/invalidni-vozik-na-pojistovnu/"],undefined);
+  assert.equal(SOURCE_DATES["/invalidni-vozik-na-pojistovnu/"],"2026-12-10");
+  assert.throws(()=>assertMaterialLastmod(
+    '<urlset>'+Object.entries(pre.dates).map(([path,date])=>'<url><loc>https://zaprazi.cz'+path+'</loc><lastmod>'+date+'T00:00:00+00:00</lastmod></url>').join('')+'</urlset>',
+    "2026-12-10",SOURCE_DATES),/SITEMAP_MISSING_OR_DUPLICATE_PAGE/);
+  for(const opts of [
+    {event:"push",sourceRelease:"0.8.268",liveRelease:"0.8.267",integrity:"ok"},
+    {event:"schedule",sourceRelease:"0.8.268",liveRelease:"0.8.267",integrity:"ok"},
+    {event:"pull_request",sourceRelease:"0.8.268",liveRelease:"0.8.266",integrity:"ok"},
+    {event:"pull_request",sourceRelease:"0.8.268",liveRelease:"0.8.267",integrity:"partial"}
+  ]) assert.throws(()=>selectLiveSitemapScope(opts),/SITEMAP_LIVE_/);
+});

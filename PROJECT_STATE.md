@@ -1,6 +1,6 @@
 # Zápraží 2.0 — PROJECT_STATE
 
-**7. 12. 2026: 0.8.267 LIVE a plně akceptováno.**
+**10. 12. 2026: 0.8.267 LIVE, plně akceptováno; link-health audit opraven a ověřen v PR.**
 
 ## CÍL
 Bezpečně a samostatně doma: problém → poradce → řešení → koupit / půjčit / prověřit úhradu → bezpečný další krok. Obchodní milník = připsaná **schválená affiliate provize** (UNKNOWN).
@@ -12,6 +12,7 @@ Bezpečně a samostatně doma: problém → poradce → řešení → koupit / p
 
 
 ## OVĚŘENO
+- **Interní odkazy 10. 12. [PR #1021](https://github.com/Rastty/zaprazi-2/pull/1021):** [read-only QA](https://github.com/Rastty/zaprazi-2/actions/runs/48496919656) PASS nad živým 0.8.267: 53 veřejných zdrojových stránek, 1 541 odkazů, 54/54 bezpečných HTML URL, 248/248 fragmentů, 0 chybějících ID, 0 slabých kontextových vstupů. Původní limit 240 blokoval QA, nové hranice 1 024 fragmentů/120 různých cest zůstávají konečné. Není to test všech historických postů ani potvrzení indexace. WP runtime bez změny.
 - Poslední přijaté produkční vydání **0.8.267**: [Chrome 9/9](https://github.com/Rastty/zaprazi-2/actions/runs/47907272716), 14 poradců, 27 schema dateModified, integrity ok, 25/25 affiliate pozic; [SEO](https://github.com/Rastty/zaprazi-2/actions/runs/47907272695) 27 lastmods, 5 technických URL. Parita destinací 0.8.262 [47629835869](https://github.com/Rastty/zaprazi-2/actions/runs/47629835869); ownership/atribuce/provize UNKNOWN.
 - **GSC final 28d 6. 11.–3. 12.: 23 kliků / 2 432 impresí**, [Core 6. 12.](https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018), 31/53 URL, CTR 0,95 %, pozice 11,26. Starší překrývající se okno 22/1 896 (28. 10.–24. 11.), nikoli kauzální uplift. Index Inspection 13/15: homepage indexed (crawl 5. 12.), bytové chodítko discovered-not-indexed, sprchovací židle other coverage. 41 historických slugů 1 209/4; top 12 HTTP 404, žádné hromadné 301. Převoz 283/4, ePoukaz 74/1, schody 70/1; jediná bezpečná query skupina ePoukaz reimbursement 13 impresí, 0 kliků. Přednost měřit záměr u ePoukazu, již aktualizované stránky nepřepisovat bez nového důkazu.
 - **GA4 27d 25. 10.–20. 11.:** 18 Organic sessions / 7 engaged; **GA4 28d 24. 10.–20. 11.:** 19 Organic sessions / 8 engaged; 5 startů, 5 dokončení a 1 merchant click bez Organic atribuce. [Měřicí baseline](docs/MEASUREMENT_BASELINE_2026-11-20.md). Uplift i příjem neověřeny.

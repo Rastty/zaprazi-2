@@ -765,7 +765,8 @@ test("0.8.268 auto-monitor confirms the changed public guide before full QA disp
     calls.push({url,options});
     const page=url===origin+"/"?home:
       url===origin+"/navrat-z-nemocnice/"?stairsReturn(release):
-      url===origin+"/choditko-na-pojistovnu/"?insuranceSearchPage(release)+dec:
+      url===origin+"/choditko-na-pojistovnu/"?insuranceSearchPage(release)+dec+
+        '<a href="https://sukl.gov.cz/faq/ovlivni-povinny-epoukaz-svobodny-vyber-vydejny-pacientem/">Výdejna</a>':
       url===origin+"/choditka-pro-seniory/"?walkerHubPage(release):
       url===origin+"/choditko-do-bytu-pro-seniory/"?indoorPage(release):
       url===origin+"/vstavani-z-kresla-pro-seniora/"?chairPage(release):

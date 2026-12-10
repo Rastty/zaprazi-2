@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {SOURCE_THEME_RELEASE} from "../scripts/lib/live-release.mjs";
 import {RELEASE_CHECK_PATHS} from "../scripts/audit-live-release-coherence.mjs";
 import {inspectPendingReadiness,observePublicDeploy,verifyInsuranceFirstAnswer,verifyInsuranceSearchHero,verifyMobilityGuideHandoffs,decideDispatch,
-  dispatchWhenReady,verifyChairMobilityHandoff,verifyStairsContextualJourneys} from "../scripts/auto-postdeploy-qa.mjs";
+  dispatchWhenReady,verifyChairMobilityHandoff,verifyStairsContextualJourneys,verifyWheelchairReimbursement268} from "../scripts/auto-postdeploy-qa.mjs";
 import {auditLiveChairHandoff} from "../scripts/audit-live-chair-handoff-245.mjs";
 
 const origin="https://zaprazi.cz";
@@ -706,4 +706,108 @@ test("25/25 headline cannot trigger QA if affiliate group totals are inconsisten
     assert.equal(calls,1);
     assert.equal(await dispatchWhenReady(result,{}),"no_dispatch_unverified_public_release");
   }
+});
+
+
+const wheelchair268=(release="0.8.268")=>html(release)+
+  '<section id="priprava-zadosti-vozik"><div class="zp-wrap">'+
+  '<div class="zp-decision-card">'+
+  '<h3>Nový postup VZP z prosince 2026: na co se předem zeptat?</h3>'+
+  '<p>VZP ve vysvětlení z 7. 12. 2026 upřesňuje, že žádost se podává '+
+    'elektronicky přes ePoukaz. U většiny žádostí je potřeba zaměřovací protokol, '+
+    'podepsaný pojištěncem a technikem dodavatele.</p>'+
+  '<p>Příslušenství nad základní výbavu může vyžadovat samostatný ePoukaz. '+
+    'Zápraží tyto osobní podklady nesbírá ani nepředává.</p>'+
+  '<p>Pozor na rozdíl mezi půjčovnou a cirkulací. '+
+    'To není běžný komerční pronájem. '+
+    'Samotný ePoukaz nezaručuje schválení úhrady.</p></div>'+
+  '<p class="zp-section-note">Aktuální podklad: '+
+  '<a href="https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/uhrada-invalidniho-voziku">VZP</a> '+
+  '<a href="https://sukl.gov.cz/media/tiskove-zpravy/poukaz-na-zdravotnicke-prostredky-od-1-ledna-2026-uz-jen-elektronicky/">SÚKL</a></p>'+
+  '</div></section>';
+
+test("0.8.268 real wheelchair reimbursement evidence must be source-backed and safe",()=>{
+  const valid=wheelchair268();
+  assert.equal(verifyWheelchairReimbursement268(valid,"0.8.268"),true);
+  assert.throws(()=>verifyWheelchairReimbursement268(valid,"0.8.267"));
+  for(const broken of [
+    wheelchair268("0.8.267"),
+    valid.replace("Nový postup VZP z prosince 2026: na co se předem zeptat?","Archivní postup"),
+    valid+valid,
+    "<!--"+valid+"-->",
+    valid.replace("7. 12. 2026","2020"),
+    valid.replace("elektronicky přes ePoukaz","papírovou žádostí"),
+    valid.replace("zaměřovací protokol",""),
+    valid.replace("Příslušenství nad základní výbavu",""),
+    valid.replace("Zápraží tyto osobní podklady nesbírá ani nepředává",""),
+    valid.replace("Samotný ePoukaz nezaručuje schválení úhrady","Úhrada je zaručena"),
+    valid.replace("To není běžný komerční pronájem",""),
+    valid.replace("https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/uhrada-invalidniho-voziku","https://other.invalid/source"),
+    valid.replace("https://sukl.gov.cz/media/tiskove-zpravy/poukaz-na-zdravotnicke-prostredky-od-1-ledna-2026-uz-jen-elektronicky/","https://other.invalid/"),
+    valid.replace('<p class="zp-section-note">','<p class="zp-section-note"><a data-zp-merchant-link href="https://seller.example/">Koupit</a>'),
+    valid.replace('</h3>','</h3><form><input name="answers"></form>'),
+    valid.replace('class="zp-decision-card"','class="hidden-copy"')
+  ]) assert.throws(()=>verifyWheelchairReimbursement268(broken,"0.8.268"));
+});
+
+test("0.8.268 auto-monitor confirms the changed public guide before full QA dispatch",async()=>{
+  const release="0.8.268",calls=[];
+  const homeHero='<section class="zp-hero zp-home-hero"><div class="zp-hero-actions">'+
+    '<a href="https://zaprazi.cz/senior-spadl-doma/#prvni-krok-pad">Pád</a>'+
+    '<a href="https://zaprazi.cz/navrat-z-nemocnice/">Návrat</a>'+
+    '<a data-zp-journey="advisor" href="#poradce">Poradce</a></div></section>'+
+    '<section id="co-resite"></section><section id="poradce" tabindex="-1"><div id="zp-mobility-advisor"></div></section>';
+  const home=stairsHome(release).replace("<main>","<main>"+homeHero);
+  const pdf="https://eud.sukl.gov.cz/pub/deska/40000001/athena/26V01BJW@SUKLAA/26D0VOL8@SUKLAA/ZPSCAU_20261201.pdf";
+  const dec='<h2>Prosinec 2026: úhrada 3 408 Kč.</h2><p>IDEAL ROLLATOR 3061982, kód 5005963</p>'+
+    '<p>Úhrada v aktuálním prosincovém seznamu</p><p>sukl343339/2026</p><a href="'+pdf+'">PDF</a>';
+  const valid=async(url,options)=>{
+    calls.push({url,options});
+    const page=url===origin+"/"?home:
+      url===origin+"/navrat-z-nemocnice/"?stairsReturn(release):
+      url===origin+"/choditko-na-pojistovnu/"?insuranceSearchPage(release)+dec+
+        '<a href="https://sukl.gov.cz/faq/ovlivni-povinny-epoukaz-svobodny-vyber-vydejny-pacientem/">Výdejna</a>':
+      url===origin+"/choditka-pro-seniory/"?walkerHubPage(release):
+      url===origin+"/choditko-do-bytu-pro-seniory/"?indoorPage(release):
+      url===origin+"/vstavani-z-kresla-pro-seniora/"?chairPage(release):
+      url===origin+"/prevoz-seniora-k-lekari/"?transport248(release):
+      url===origin+"/schody-pro-seniora-doma/"?stairs248(release):
+      url===origin+"/invalidni-vozik-na-pojistovnu/"?wheelchair268(release):html(release);
+    return {status:200,url,json:async()=>readiness(release),text:async()=>page};
+  };
+  const time=()=>new Date("2026-12-10T09:00:00Z");
+  const ready=await observePublicDeploy(valid,release,time);
+  assert.equal(ready.status,"ready_for_full_qa");
+  assert.equal(ready.wheelchair_reimbursement_2026,"verified");
+  assert.equal(ready.pages,11);
+  assert.equal(calls.length,2+RELEASE_CHECK_PATHS.length+7);
+  assert.deepEqual(calls.slice(-2).map(x=>x.url),[
+    origin+"/invalidni-vozik-na-pojistovnu/",readinessUrl
+  ]);
+  assert.ok(calls.every(({url,options})=>url.startsWith(origin)&&
+    !url.includes("?")&&options.method==="GET"&&options.redirect==="error"));
+
+  for(const changed of [
+    wheelchair268().replace("Samotný ePoukaz nezaručuje schválení úhrady",""),
+    wheelchair268("0.8.267"),
+    wheelchair268().replace("href=\"https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/uhrada-invalidniho-voziku\"",
+      "href=\"https://untrusted.example/\"")
+  ]){
+    const state=await observePublicDeploy(async(url,options)=>{
+      const original=await valid(url,options);
+      return url===origin+"/invalidni-vozik-na-pojistovnu/"?
+        {...original,text:async()=>changed}:original;
+    },release,time);
+    assert.equal(state.status,"blocked_mixed_or_incomplete_live_release");
+    assert.equal(await dispatchWhenReady(state,{}),"no_dispatch_unverified_public_release");
+    assert.equal(state.wheelchair_reimbursement_2026,undefined);
+  }
+
+  calls.length=0;
+  const pending=await observePublicDeploy(async(url,options)=>{
+    calls.push({url,options});
+    return {status:200,url,json:async()=>readiness("0.8.267")};
+  },release,time);
+  assert.equal(pending.status,"pending_wp_pull_and_deploy");
+  assert.deepEqual(calls.map(x=>x.url),[readinessUrl]);
 });

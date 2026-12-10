@@ -165,6 +165,10 @@ export function selectIndexWatchScope(event,sourceRelease,readiness){
     return {release:"0.8.265",mode:"predeploy_verified_265_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.267"&&readiness.release==="0.8.266")
     return {release:"0.8.266",mode:"predeploy_verified_266_only"};
+  // Wheelchair editorial revision is outside the five fixed index-watch pages.
+  // Read only exact accepted production 0.8.267 in a PR, not as postdeploy QA.
+  if(event==="pull_request"&&sourceRelease==="0.8.268"&&readiness.release==="0.8.267")
+    return {release:"0.8.267",mode:"predeploy_verified_267_only"};
   throw Error("INDEX_LIVE_RELEASE_INTEGRITY_MISMATCH");
 }
 async function fetchReadiness(fetcher){

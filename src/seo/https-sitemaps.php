@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_267 */
+/* ZP_RELEASE_0_8_268 */
 if ( ! defined( 'ABSPATH' ) ) {
   exit;
 }
@@ -104,6 +104,7 @@ add_filter( 'wpseo_sitemap_index_links', 'zaprazi_2_https_sitemap_index_links', 
  */
 function zaprazi_2_material_sitemap_page_dates() {
   return array(
+    'invalidni-vozik-na-pojistovnu' => '2026-12-10T00:00:00+00:00',
     'senior-odmita-choditko' => '2026-12-07T00:00:00+00:00',
     'najezdova-rampa-na-jeden-schod' => '2026-12-06T00:00:00+00:00',
     'prahy-pro-choditko-a-vozik' => '2026-12-06T00:00:00+00:00',

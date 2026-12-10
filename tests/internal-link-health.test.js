@@ -233,7 +233,21 @@ test("fragment audit never assumes missing DOM data means anchor success",()=>{
   assert.equal(report.broken.length,0);
   assert.deepEqual(report.unchecked.map(x=>x.path),["/other/"]);
   assert.throws(()=>prepareInternalFragments([],"https://other.example"),/exact production/);
-  assert.throws(()=>auditInternalFragments(Array(241).fill(targets[0]),new Map()),/unbounded/);
+  // A real editorial site can have >240 unique same-page anchors.
+  // This remains an in-memory check; no extra network requests are created.
+  const dense = prepareInternalFragments([{path:"/",links:
+    Array.from({length:241},(_,i)=>"#section-"+i)}]);
+  assert.equal(dense.length,241);
+  const knownIds = new Set(dense.map(t=>t.fragment));
+  const checked = auditInternalFragments(dense,new Map([["/",knownIds]]));
+  assert.equal(checked.checked,241);
+  assert.deepEqual(checked.broken,[]);
+  // Growth must remain strictly bounded by both anchors and distinct paths.
+  assert.throws(()=>prepareInternalFragments([{path:"/",links:
+    Array.from({length:1025},(_,i)=>"#section-"+i)}]),/unbounded/);
+  assert.throws(()=>auditInternalFragments(Array(1025).fill(targets[0]),new Map()),/unbounded/);
+  assert.throws(()=>prepareInternalFragments([{path:"/",links:
+    Array.from({length:121},(_,i)=>"/page-"+i+"/#section")}]),/unbounded/);
 });
 
 

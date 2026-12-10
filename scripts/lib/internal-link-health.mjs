@@ -194,6 +194,13 @@ export async function auditInternalTargets(targets,fetcher=fetch,origin="https:/
  * Only curated public page links are inspected; no commerce routes, queries,
  * cross-origin URLs or user-provided answer payloads are requested or logged.
  */
+// Fragment checks compare in-memory IDs; the number of network page paths is
+// separately bounded. A growing catalogue exceeded the original 240 unique
+// anchor limit, hiding all link-health results despite safe source pages.
+// Keep a finite ceiling and fail closed on unexpected page proliferation.
+const MAX_FRAGMENT_TARGETS = 1024;
+const MAX_FRAGMENT_PATHS = 120;
+
 export function prepareInternalFragments(sourcePages,origin="https://zaprazi.cz") {
   if (origin!=="https://zaprazi.cz") throw new Error("Only exact production origin is allowed");
   const targets=new Map();
@@ -213,14 +220,16 @@ export function prepareInternalFragments(sourcePages,origin="https://zaprazi.cz"
       targets.get(key).sources.add(page.path);
     }
   }
-  if(targets.size>240)throw new Error("Refusing unbounded fragment scan");
+  if(targets.size>MAX_FRAGMENT_TARGETS || new Set([...targets.values()].map(t=>t.path)).size>MAX_FRAGMENT_PATHS)
+    throw new Error("Refusing unbounded fragment scan");
   return [...targets.values()].map(t=>({
     path:t.path,fragment:t.fragment,sources:[...t.sources].sort()
   }));
 }
 
 export function auditInternalFragments(targets,idsByPath) {
-  if(targets.length>240)throw new Error("Refusing unbounded fragment scan");
+  if(targets.length>MAX_FRAGMENT_TARGETS || new Set(targets.map(t=>t.path)).size>MAX_FRAGMENT_PATHS)
+    throw new Error("Refusing unbounded fragment scan");
   assertSafeAuditSources(targets);
   const broken=[],unchecked=[];
   for(const target of targets){

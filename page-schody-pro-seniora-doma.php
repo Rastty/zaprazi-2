@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_267 */
+/* ZP_RELEASE_0_8_268 */
 /*
 Template Name: Zápraží — Schody pro seniora doma
 */

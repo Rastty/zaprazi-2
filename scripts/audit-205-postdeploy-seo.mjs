@@ -40,8 +40,13 @@ export function materialLastmodDates(source) {
 export const SOURCE_DATES=materialLastmodDates(
   readFileSync(new URL("../src/seo/https-sitemaps.php",import.meta.url),"utf8")
 );
+// The new wheelchair reimbursement article revision is NOT deployed in 0.8.267.
+// Keep its new material date out of EVERY independently accepted historical map.
+export const PREDEPLOY_267_MATERIAL_DATES=Object.freeze(Object.fromEntries(
+  Object.entries(SOURCE_DATES).filter(([path])=>path!=="/invalidni-vozik-na-pojistovnu/")
+));
 // Exact accepted 0.8.266 dates before car and ePoukaz editorial changes.
-export const PREDEPLOY_266_MATERIAL_DATES=Object.freeze(Object.fromEntries(Object.entries(SOURCE_DATES).filter(([path])=>path!=="/nastupovani-seniora-do-auta/").map(([path,date])=>[path,path==="/choditko-na-pojistovnu/"?"2026-11-27":date])));
+export const PREDEPLOY_266_MATERIAL_DATES=Object.freeze(Object.fromEntries(Object.entries(PREDEPLOY_267_MATERIAL_DATES).filter(([path])=>path!=="/nastupovani-seniora-do-auta/").map(([path,date])=>[path,path==="/choditko-na-pojistovnu/"?"2026-11-27":date])));
 // Exact accepted 0.8.265 dates before the family walker-refusal revision.
 export const PREDEPLOY_265_MATERIAL_DATES=Object.freeze({...PREDEPLOY_266_MATERIAL_DATES,"/senior-odmita-choditko/":"2026-11-30"});
 // Exact accepted 0.8.264 dates before five bathroom editorial revisions.
@@ -285,6 +290,9 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
     return {dates:PREDEPLOY_265_MATERIAL_DATES,mode:"predeploy_verified_265_dates_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.267"&&liveRelease==="0.8.266")
     return {dates:PREDEPLOY_266_MATERIAL_DATES,mode:"predeploy_verified_266_dates_only"};
+  // PR-only predecessor readback; never certify 28 newly dated pages on live 0.8.267.
+  if(event==="pull_request"&&sourceRelease==="0.8.268"&&liveRelease==="0.8.267")
+    return {dates:PREDEPLOY_267_MATERIAL_DATES,mode:"predeploy_verified_267_dates_only"};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

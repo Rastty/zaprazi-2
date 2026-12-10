@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_267 */
+/* ZP_RELEASE_0_8_268 */
 /*
 Template Name: Zápraží — Invalidní vozík na pojišťovnu
 */
@@ -13,9 +13,12 @@ get_header();
       <p class="zp-kicker">Zápraží · Invalidní vozík · Jak ho získat</p>
       <h1>Invalidní vozík na pojišťovnu 2026: půjčit, koupit, nebo řešit úhradu?</h1>
       <p class="zp-lead">U invalidního vozíku jsou tři různé cesty: zdravotní pojišťovna, místní půjčovna a přímý nákup. Nejdřív ale musí sedět typ vozíku, šířka sedu, průchody a způsob pohonu.</p>
+      <p class="zp-guide-quick-answer"><strong>Rychlá odpověď:</strong> možnost úhrady závisí na konkrétním prostředku, splnění podmínek a postupu předepsání či schválení. Před nákupem si ji potvrďte s oprávněným lékařem a pojišťovnou. U dočasné potřeby má smysl prověřit vhodnou půjčovnu; samotné zapůjčení či koupě ale bezpečnost nezaručuje.</p>
       <div class="zp-hero-actions">
         <a class="zp-btn" href="<?php echo esc_url( home_url( '/invalidni-vozik/#poradce-vozik' ) ); ?>">Nejdřív vybrat vhodný typ vozíku</a>
         <a class="zp-text-link" href="#rychle-rozhodnuti">Pojišťovna vs. půjčení vs. koupě</a>
+        <a class="zp-text-link" href="#priprava-zadosti-vozik">Příprava žádosti</a>
+        <a class="zp-text-link" href="#pred-prevzetim-vozik">Kontrolní seznam</a>
         <a class="zp-text-link" href="#pujcovny-invalidnich-voziku">Půjčovny a ceny</a>
         <a class="zp-text-link" href="#naklady-vozik">Porovnat náklady</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/kompenzacni-pomucky-pro-seniory/#pojistovna' ) ); ?>">Všechny pomůcky na pojišťovnu</a>
@@ -93,6 +96,99 @@ get_header();
 
       <p class="zp-disclaimer">Pokud člověk elektrický vozík bezpečně neovládá nebo potřebuje složitější nastavení, Zápraží nedává automatické produktové doporučení a směřuje k odbornému výběru.</p>
       <a class="zp-text-link" href="https://www.vzp.cz/poskytovatele/informace-pro-praxi/poradna/nejcastejsi-nedostatky-zadosti-o-uhradu-zdravotnickych-prostredku-pro-zajisteni-pohybu-pacienta" target="_blank" rel="noopener">VZP: časté chyby žádostí včetně elektrických vozíků</a>
+    </div>
+  </section>
+
+  <section id="priprava-zadosti-vozik" class="zp-section zp-section-soft" aria-labelledby="zp-wheelchair-application-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Praktická příprava · bez slibu úhrady</p>
+      <h2 id="zp-wheelchair-application-title" class="zp-section-title">Co si připravit před žádostí o invalidní vozík na pojišťovnu?</h2>
+      <p>Nezačínejte hledáním nejlevnějšího vozíku. Cílem první konzultace je ujasnit si, pro jaké každodenní situace bude vozík sloužit a jaký postup získání připadá v úvahu. Rodina může předem připravit popis domácího prostředí, seznam otázek a údaje o dosavadní pomůcce. Lékař a odborník na zaměření pak řeší zdravotní indikaci a konkrétní sestavu. Rozdělení práce šetří čas a brání tomu, aby se rodina snažila odhadnout odborné parametry podle fotografie v obchodě.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>1. Popište běžný den, ne jen nejužší dveře</h3>
+          <p>Rozlišujte cestu z ložnice na toaletu, přesun ke stolu, výjezd před dům a případnou návštěvu ordinace. Je třeba vozík při každé cestě skládat? Kdo jej bude přenášet, tlačit nebo nakládat? Může člověk zůstat sedět během běžné činnosti, nebo musí často přesedat? Nejde o domácí posouzení zdravotní vhodnosti, nýbrž o podklady pro rozhovor. Je užitečné označit nejasné situace, místo aby je rodina zkoušela překonat silou.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>2. Připravte rozměry prostředí</h3>
+          <p>U dveří si poznamenejte skutečný volný otvor, ne šířku z katalogu dveří. Zaznamenejte také délku místa před dveřmi, směr jejich otevírání, výtah, prahy a nejužší místo trasy. Šířka sedu není celková šířka vozíku; kola, obruče či další příslušenství zabírají prostor navíc. Přesnou šířku sedu, jeho hloubku, nastavení opěr a způsob používání nechte potvrdit odborníkem. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/invalidni-vozik/#poradce-vozik' ) ); ?>">Poradce pro orientaci v technických parametrech</a> není náhradou individuálního zaměření.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>3. Přineste informace o dosavadní pomůcce</h3>
+          <p>Pokud již vozík používáte, poznamenejte si jeho přesné označení, kdo jej poskytl, jaké má příslušenství a co v běžném provozu přestalo vyhovovat. U zapůjčeného prostředku se před jakoukoli změnou poraďte s poskytovatelem. Neprodávejte ani nevyhazujte pomůcku, dokud není jasné, komu patří a jak se má vrátit. Pokud se řeší výměna, může být potřebná evidence kontroly či vrácení předchozího prostředku.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>4. Ujasněte si další odpovědnost</h3>
+          <p>Zeptejte se, který oprávněný lékař bude žádost řešit, kdo doplní podklady, jak proběhne zaměření a kdy dostanete informaci o výsledku. VZP ve své poradně upozorňuje na neúplné zdůvodnění, chybějící tělesné rozměry, kontaktní údaje a neúplné formuláře. Tyto podklady patří do komunikace s lékařem, pojišťovnou a oprávněným dodavatelem, nikoli do online komentářů nebo Zápraží.</p>
+        </article>
+      </div>
+      <figure class="zp-decision-card">
+        <svg viewBox="0 0 320 208" width="100%" role="img" aria-labelledby="zp-vozik-schema-title zp-vozik-schema-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="zp-vozik-schema-title">Schéma čtyř navazujících kroků</title>
+          <desc id="zp-vozik-schema-desc">Potřeba a prostředí, odborné posouzení a zaměření, ověření úhrady nebo půjčovny, předání a servis.</desc>
+          <rect x="8" y="6" width="304" height="39" rx="8" fill="#eaf3ef" stroke="#275b48"/>
+          <rect x="8" y="58" width="304" height="39" rx="8" fill="#eaf3ef" stroke="#275b48"/>
+          <rect x="8" y="110" width="304" height="39" rx="8" fill="#eaf3ef" stroke="#275b48"/>
+          <rect x="8" y="162" width="304" height="39" rx="8" fill="#eaf3ef" stroke="#275b48"/>
+          <g fill="#17392c" font-size="12" font-weight="600" text-anchor="middle" font-family="system-ui,sans-serif">
+            <text x="160" y="30">1 · Potřeba a domácí prostředí</text>
+            <text x="160" y="82">2 · Odborné posouzení a zaměření</text>
+            <text x="160" y="134">3 · Úhrada / půjčení / nákup</text>
+            <text x="160" y="186">4 · Předání, servis, vrácení</text>
+          </g>
+          <g stroke="#275b48" stroke-width="2" fill="none"><path d="M160 45v10m-4-4 4 4 4-4M160 97v10m-4-4 4 4 4-4M160 149v10m-4-4 4 4 4-4"/></g>
+        </svg>
+        <figcaption>Čtyři kroky rozhodování: u každého musí být jasné, kdo ho potvrdí. Schéma nevyjadřuje automatický nárok na úhradu.</figcaption>
+      </figure>
+      <div class="zp-decision-card">
+        <h3>Nový postup VZP z prosince 2026: na co se předem zeptat?</h3>
+        <p>VZP ve vysvětlení z 7. 12. 2026 upřesňuje, že žádost o úhradu mechanického vozíku se podává elektronicky přes ePoukaz. Rodina ale nezačíná vyplňováním žádosti sama. Předepisující lékař posuzuje zdravotní důvody a odborný dodavatel pomáhá s konkrétním provedením. U řady žádostí je potřeba zaměřovací protokol z praktického vyzkoušení vozíku, podepsaný pojištěncem a technikem dodavatele. Nepřeskočte tedy z úvodní konzultace rovnou do objednávky.</p>
+        <p>Do žádosti podle VZP patří také správné rozměry a zdůvodnění zvolené sestavy. Příslušenství nad základní výbavu může vyžadovat samostatný ePoukaz a vlastní medicínské odůvodnění. Pokud již člověk používá starší vozík z úhradového systému, zeptejte se, zda je k výměně potřeba posouzení jeho technického stavu dodavatelem. Zápraží tyto osobní podklady nesbírá ani nepředává; řeší je výhradně oprávněná zdravotnická pracoviště a pojišťovna.</p>
+        <p><strong>Pozor na rozdíl mezi půjčovnou a cirkulací:</strong> VZP uvádí, že některé hrazené mechanické vozíky zůstávají ve vlastnictví pojišťovny a mohou být předány v repasovaném, odborně posouzeném provedení. To není běžný komerční pronájem. Před převzetím ověřte, kdo zajišťuje servis, komu pomůcka patří a jak se postupuje při její výměně nebo vrácení. Samotný ePoukaz nezaručuje schválení úhrady; konkrétní podmínky potvrzuje příslušná pojišťovna.</p>
+      </div>
+      <p class="zp-section-note">Aktuální podklad: <a class="zp-text-link" href="https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/uhrada-invalidniho-voziku" target="_blank" rel="noopener noreferrer">VZP – Úhrada invalidního vozíku (7. 12. 2026)</a> a <a class="zp-text-link" href="https://sukl.gov.cz/media/tiskove-zpravy/poukaz-na-zdravotnicke-prostredky-od-1-ledna-2026-uz-jen-elektronicky/" target="_blank" rel="noopener noreferrer">SÚKL – ePoukaz od ledna 2026</a>. Historický kontext: <a class="zp-text-link" href="https://www.vzp.cz/poskytovatele/informace-pro-praxi/poradna/nejcastejsi-nedostatky-zadosti-o-uhradu-zdravotnickych-prostredku-pro-zajisteni-pohybu-pacienta" target="_blank" rel="noopener noreferrer">VZP – časté nedostatky žádostí (2020)</a>. Konkrétní aktuální požadavky vždy potvrďte u oprávněného lékaře a vlastní pojišťovny.</p>
+    </div>
+  </section>
+
+  <section id="tri-situace-vozik" class="zp-section" aria-labelledby="zp-wheelchair-situations-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Modelové příběhy · rozhodnutí rodiny</p>
+      <h2 id="zp-wheelchair-situations-title" class="zp-section-title">Tři různé situace, tři odlišné otázky před pořízením</h2>
+      <p>Příklady jsou ilustrativní, ne popis konkrétních pacientů ani doporučení typu pro jednotlivce. Ukazují, proč stejný rozpočet nebo stejný termín ještě neznamená stejné řešení.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card">
+          <h3>Návrat domů za několik dní</h3>
+          <p>Rodina potřebuje plán ještě před propuštěním. Nejdříve se domluví s ošetřujícím týmem, jak bude člověk bezpečně přesedat a zda vozík vůbec umožní zamýšlený způsob přesunu. Pokud je potřeba dočasné vybavení, zjistí u půjčovny termín dostupnosti, vhodnou sestavu, dovoz a předvedení. Současně si ověří, kdo případně zahájí úhradovou cestu. Nevhodný vozík pořízený ve spěchu může znamenat dva zbytečné nákupy a nový problém u dveří koupelny. Termín propouštění sám o sobě neospravedlňuje improvizaci při přesunu.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>Dlouhodobá potřeba a nejistý doplatek</h3>
+          <p>Rodina zná prostředí, ale neví, jaká sestava bude odborně doporučena ani zda bude hrazená. Namísto objednávky v e-shopu si nechá vysvětlit, kdo určuje potřebné provedení, které příslušenství je zahrnuto a jak bude konkrétní úhrada potvrzena. Po odborném výběru si vyžádá písemný přehled předpokládaných nákladů od výdejce. Neporovnává cenu jiného modelu s doplatkem za schválenou sestavu, protože nemusí řešit stejnou potřebu. Jestliže zatím žádost není vyřízena, řeší s poskytovatelem bezpečnou přechodnou variantu.</p>
+        </article>
+        <article class="zp-decision-card">
+          <h3>Vozík je hlavně potřeba při návštěvě lékaře</h3>
+          <p>Nejdřív se řeší celá trasa od bytu přes chodbu a výtah až do ordinace. Rodina si ujasní, zda člověk potřebuje přepravu na vozíku, nebo zda je po odborném posouzení možný bezpečný přesun na sedadlo. Ne každý dopravce umí zajistit asistenci a ne každý vozík je určen k přepravě obsazený. Cena skládacího vozíku tedy není první rozhodovací údaj. Vhodný způsob plánovaného transportu je potřeba domluvit předem. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/prevoz-seniora-k-lekari/' ) ); ?>">Průvodce převozem k lékaři</a> pomůže oddělit běžnou dopravu od zdravotnické přepravy.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pred-prevzetim-vozik" class="zp-section zp-section-soft" aria-labelledby="zp-wheelchair-handoff-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Kontrolní seznam · náklady a předání</p>
+      <h2 id="zp-wheelchair-handoff-title" class="zp-section-title">Osm otázek, které se vyplatí vyjasnit před převzetím vozíku</h2>
+      <p>Stejný seznam použijete při rozhovoru s půjčovnou nebo výdejcem. Není třeba nám posílat odpovědi. Můžete si je zapsat pro vlastní konzultaci a nechat nejasné body otevřené, dokud je poskytovatel nepotvrdí.</p>
+      <ol class="zp-guide-steps">
+        <li><strong>Co přesně dostanu?</strong> Zjistěte označení výrobce, konkrétní model, velikost a obsah sestavy. Podobný obchodní název nestačí k potvrzení stejného provedení.</li>
+        <li><strong>Kdo potvrdí rozměry a nastavení?</strong> Domluvte odborné zaměření sedu i opěr a ověření kompatibility s běžnými činnostmi. Fotografie a nosnost v katalogu nejsou dostatečnou zkouškou.</li>
+        <li><strong>Jak se pomůcka dostane domů?</strong> Domluvte termín, dopravu, případné sestavení a předvedení. Zeptejte se, zda je cena dopravy za jednu cestu nebo zahrnuje i odvoz.</li>
+        <li><strong>Kdo je vlastníkem a jak dlouho ji mohu používat?</strong> U půjčení nebo cirkulovaného prostředku si nechte vysvětlit podmínky používání, prodloužení a vrácení. U nákupu se ptejte na záruku a servis.</li>
+        <li><strong>Jaká částka se platí při předání?</strong> Rozlišujte doplatek, nájem, nevratné poplatky a vratnou kauci. U hrazené sestavy chtějte vysvětlení případného doplatku ještě před převzetím.</li>
+        <li><strong>Kdo řeší poruchu nebo nevhodné nastavení?</strong> Mějte kontakt na poskytovatele a postup, pokud pomůcka přestane fungovat či se změní potřeby člověka. Nepouštějte se do neověřených konstrukčních úprav.</li>
+        <li><strong>Jaké příslušenství je v ceně?</strong> Ptejte se na konkrétní součásti sestavy, jejich kompatibilitu a případné další náklady. Dokoupená součást nesmí narušit bezpečné používání.</li>
+        <li><strong>Co se stane, když se situace změní?</strong> Ověřte možnost výměny, předčasného vrácení či odborné nové konzultace. Předem rozlišujte povinnosti z nájemní smlouvy a podmínky hrazeného prostředku.</li>
+      </ol>
+      <p>Vedle ceny je důležitá i dostupnost pomoci, když pomůcka nevyhovuje. Při srovnání nabídek proto zahrňte podmínky předání, servisní kontakt a možnost nápravy. Neberte jako jistotu dostupnost nebo sazbu jen proto, že ji vidíte ve veřejném ceníku.</p>
+      <p><a class="zp-text-link" href="#pujcovny-invalidnich-voziku">Přejít na příklady půjčoven</a> nebo <a class="zp-text-link" href="#naklady-vozik">porovnat modelové náklady</a>.</p>
     </div>
   </section>
 

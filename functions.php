@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.267' );
+  define( 'ZAPRAZI_RELEASE', '0.8.268' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => '4f07f3687d0538bf7ac4ca14ac0cbdc7944e2656',
-    'src/mobility/offer-fit-gate.js' => '6eb42c5efd148673c5664132745374c6e6c04d27',
+    'src/mobility/engine.js' => 'a984f601e37866c2e7f60016c6e4a7b0ef6bafeb',
+    'src/mobility/offer-fit-gate.js' => 'ee8682d2d306fdd261df62cdc5bc9f54a4ae0f6c',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
   ) );
@@ -3158,7 +3158,7 @@ function zaprazi_2_resource_description( $description ) {
   }
 
   if ( zaprazi_2_is_wheelchair_acquisition_page() ) {
-    return 'Invalidní vozík na pojišťovnu: předpis a schválení, čtyři půjčovny s kontakty, vratná kauce a příklad nákladů na 3, 6 či 12 měsíců.';
+    return 'Invalidní vozík na pojišťovnu 2026: ePoukaz, zaměření a schválení, cirkulace, čtyři půjčovny a náklady při půjčení či koupi.';
   }
 
   return $description;

@@ -11,12 +11,12 @@ const date=new Date(snapshot.asOf+"T12:00:00Z");
 
 test("newest finalized 28-day GSC sitewide snapshot retains exact source and date",()=>{
   const p=planGrowth(graph,snapshot,date);
-  assert.equal(p.metrics.organic_clicks_28d,23);
-  assert.equal(p.metrics.organic_impressions_28d,2432);
+  assert.equal(p.metrics.organic_clicks_28d,26);
+  assert.equal(p.metrics.organic_impressions_28d,2571);
   for(const key of ["organic_clicks_28d","organic_impressions_28d"]){
-    assert.equal(p.metricAsOf[key],"2026-12-03");
+    assert.equal(p.metricAsOf[key],"2026-12-06");
     assert.equal(snapshot.metricSources[key],
-      "https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018");
+      "https://github.com/Rastty/prometheus-growth-os/actions/runs/48413009413");
   }
   // GSC pages and GA4 Organic Search sessions have different reporting
   // universes; no retired-archive inference from sitewide totals.

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-10",
   "metrics": {
-    "organic_clicks_28d": 23,
-    "organic_impressions_28d": 2432,
+    "organic_clicks_28d": 26,
+    "organic_impressions_28d": 2571,
     "advisor_starts_28d": 5,
     "advisor_completes_28d": 5,
     "merchant_clicks_28d": 1,
@@ -13,8 +13,8 @@
     "organic_unassigned_sessions_28d": 2
   },
   "metricSources": {
-    "organic_clicks_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018",
-    "organic_impressions_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/47670167018",
+    "organic_clicks_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/48413009413",
+    "organic_impressions_28d": "https://github.com/Rastty/prometheus-growth-os/actions/runs/48413009413",
     "advisor_starts_28d": "https://github.com/Rastty/zaprazi-2/blob/main/docs/MEASUREMENT_BASELINE_2026-11-20.md",
     "advisor_completes_28d": "https://github.com/Rastty/zaprazi-2/blob/main/docs/MEASUREMENT_BASELINE_2026-11-20.md",
     "merchant_clicks_28d": "https://github.com/Rastty/zaprazi-2/blob/main/docs/MEASUREMENT_BASELINE_2026-11-20.md",
@@ -24,8 +24,8 @@
     "organic_unassigned_sessions_28d": "https://github.com/Rastty/zaprazi-2/issues/401"
   },
   "metricAsOf": {
-    "organic_clicks_28d": "2026-12-03",
-    "organic_impressions_28d": "2026-12-03",
+    "organic_clicks_28d": "2026-12-06",
+    "organic_impressions_28d": "2026-12-06",
     "advisor_starts_28d": "2026-11-20",
     "advisor_completes_28d": "2026-11-20",
     "merchant_clicks_28d": "2026-11-20",

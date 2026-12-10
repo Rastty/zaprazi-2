@@ -1,12 +1,12 @@
 # Zápraží 2.0 — PROJECT_STATE
 
-**10. 12. 2026:** produkce **0.8.267** plně akceptována. **0.8.268** je kandidát v [PR #1022](https://github.com/Rastty/zaprazi-2/pull/1022), **NENASAZENO**.
+**10. 12. 2026:** produkce naposledy ověřena jako **0.8.267**. **0.8.268** sloučeno do `main=dev` (`85f4852`), **WORDPRESS DEPLOY / POSTDEPLOY QA ČEKÁ**.
 
 ## CÍL
 Bezpečně a samostatně doma: problém → poradce → vhodné řešení → koupit / půjčit / ověřit úhradu → bezpečný další krok. Obchodní milník = **skutečně schválená affiliate provize** (UNKNOWN). Pořadí pomůcek nikdy neurčuje provize.
 
 ## HOTOVO / PŘIPRAVENO
-- **0.8.268, [PR #1022](https://github.com/Rastty/zaprazi-2/pull/1022):** aktualizace existujícího `/invalidni-vozik-na-pojistovnu/`, VZP 7. 12. 2026 (ePoukaz, zaměření, příslušenství, cirkulace), 4kroková grafika, bezpečný handoff k poradci. [Náhled](https://github.com/Rastty/zaprazi-2/actions/runs/48498159967): 1 993 viditelných redakčních slov, 390/1440 bez overflow, 1 H1, 0 chybějících kotvicích ID. Změněn SEO popis a material date pouze této stránky, release integrita 100 souborů + PHP SHA pins. Žádné nové nabídky ani affiliate CTA. Latest-head CI/predeploy je nutný před merge, majitelův deploy je samostatný krok.
+- **0.8.268 sloučeno, [PR #1022](https://github.com/Rastty/zaprazi-2/pull/1022):** aktualizace existujícího `/invalidni-vozik-na-pojistovnu/`, VZP 7. 12. 2026 (ePoukaz, zaměření, příslušenství, cirkulace), 4kroková grafika, bezpečný handoff k poradci. [Náhled](https://github.com/Rastty/zaprazi-2/actions/runs/48498159967): 1 993 viditelných redakčních slov, 390/1440 bez overflow, 1 H1, 0 chybějících kotvicích ID. Změněn SEO popis a material date pouze této stránky, release integrita 100 souborů + PHP SHA pins. Žádné nové nabídky ani affiliate CTA. [PR QA](https://github.com/Rastty/zaprazi-2/actions/runs/48500353306), [postmerge CI](https://github.com/Rastty/zaprazi-2/actions/runs/48501131751) a [ref preflight](https://github.com/Rastty/zaprazi-2/actions/runs/48501157974) PASS; čeká výhradně majitelův WordPress Pull+Deploy a nezávislá postdeploy QA.
 - **0.8.267:** [#1015](https://github.com/Rastty/zaprazi-2/pull/1015) vydání, [#1020](https://github.com/Rastty/zaprazi-2/pull/1020) úplná produkční akceptace. V produkci, žádné další Pull+Deploy pro tuto verzi.
 - **0.8.250:** časově omezený prosincový SÚKL údaj IDEAL ROLLATOR pouze 1.–31. 12. 2026, leden UNKNOWN; [#941](https://github.com/Rastty/zaprazi-2/pull/941), [#944](https://github.com/Rastty/zaprazi-2/pull/944).
 - **25/25 affiliate pozic není důkaz nákupu ani provize.**
@@ -24,6 +24,6 @@ Bezpečně a samostatně doma: problém → poradce → vhodné řešení → ko
 - **Git merge / synchronizace není WordPress deploy.** Jediný ověřený nasazovací proces: majitelův **Deployer for Git Pull + Deploy** z `dev`; WPVibe nepoužívat. Žádné hromadné 301/noindex/mazání historických URL bez evidence [#461](https://github.com/Rastty/zaprazi-2/issues/461).
 
 ## DALŠÍ PRIORITA
-1. Dokončit QA PR #1022 (aktuální CI + editoriální a legacy gate), merge se SHA ochranou, synchronizovat `main=dev`; po majitelově Pull+Deploy samostatně ověřit produkční 0.8.268 a všech 14 poradců. [Obsahový draft #1019](https://github.com/Rastty/zaprazi-2/pull/1019) po akceptaci neduplikovat.
+1. **Majitel:** provést WordPress Deployer for Git **Pull + Deploy** z `dev` (`85f4852`). Poté samostatně ověřit LIVE přesnou 0.8.268, integrity ok, 25/25 affiliate pozic a všech 14 poradců v ne-PR Chrome QA. Do té doby neprohlašovat vydání za nasazené. [Obsahový draft #1019](https://github.com/Rastty/zaprazi-2/pull/1019) po akceptaci neduplikovat.
 2. Získat ověřenou publisher identitu a schválené provize CJ/eHUB; navazující přímý program [Zdravotníček #1002](https://github.com/Rastty/zaprazi-2/issues/1002) čeká na aktivaci. Bez syntetických kliků a osobních zdravotních odpovědí.
 3. Pokračovat GSC page+query a consented GA4 měřením: kvalifikovaný vstup → poradce → merchant click → **approved commission**; nepřepisovat čerstvě změněné články bez nových dat. Redakční gate pro velké revize: ≥1 800 unikátních viditelných slov, zdroje, SEO, UX a bezpečná monetizace.

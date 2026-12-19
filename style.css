@@ -3,7 +3,7 @@ Theme Name: ZaPrazi 2.0 RC
 Theme URI: https://zaprazi.cz/
 Author: ZaPrazi
 Description: Decision engine pro bezpečný a samostatný život doma.
-Version: 0.8.268
+Version: 0.8.269
 Text Domain: zaprazi-2
 */
 
@@ -44,6 +44,7 @@ a{color:inherit}
 .zp-core-nav{display:flex;align-items:center;gap:4px;grid-column:1/-1;grid-row:2;min-width:0;max-width:100%;width:100%;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;padding-bottom:4px}
 .zp-core-nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 11px;border-radius:10px;text-decoration:none;font-size:.92rem;font-weight:750;white-space:nowrap}
 .zp-core-nav a:hover{background:var(--zp-accent-2)}
+.zp-core-nav a:focus-visible{outline-offset:-4px}
 .zp-tagline{grid-column:2;grid-row:1;justify-self:end;color:var(--zp-muted);font-size:.86rem;white-space:nowrap}
 .zp-hero{padding:76px 0 64px}
 .zp-kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:800;color:var(--zp-accent)}
@@ -375,7 +376,7 @@ a{color:inherit}
 .zp-reimbursement-evidence dd{margin:0;text-align:right;font-weight:800}
 @media(max-width:560px){.zp-reimbursement-evidence dl>div{display:block}.zp-reimbursement-evidence dd{text-align:left;margin-top:2px}}
 
-/* ZP_RELEASE_0_8_268 */
+/* ZP_RELEASE_0_8_269 */
 
 
 .zp-affiliate-policy {

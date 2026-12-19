@@ -42,3 +42,21 @@
     <?php endif; ?>
   </div>
 </header>
+<script>
+(() => {
+  const nav = document.querySelector('.zp-core-nav');
+  if (!nav) return;
+  nav.addEventListener('focusin', (event) => {
+    const link = event.target;
+    if (!(link instanceof HTMLAnchorElement) || !link.matches(':focus-visible')) return;
+    requestAnimationFrame(() => {
+      if (document.activeElement !== link) return;
+      const item = link.getBoundingClientRect();
+      const viewport = nav.getBoundingClientRect();
+      // Reveal keyboard focus inside this row, without moving the page.
+      if (item.left < viewport.left) nav.scrollLeft += item.left - viewport.left;
+      else if (item.right > viewport.right) nav.scrollLeft += item.right - viewport.right;
+    });
+  });
+})();
+</script>

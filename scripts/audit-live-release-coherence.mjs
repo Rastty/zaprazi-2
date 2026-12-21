@@ -14,7 +14,18 @@ export const RELEASE_CHECK_PATHS=Object.freeze([
 ]);
 const ORIGIN="https://zaprazi.cz";
 const RELEASE_PATTERN=/^\d+\.\d+\.\d+$/;
-const fail=(message)=>{throw new Error(message);};
+// Only locally constructed categories may reach the CLI. Never log response
+// values, URLs, exception messages or other server-controlled data.
+const READINESS_PATH="/wp-json/zaprazi/v1/affiliate-readiness";
+class CoherenceFailure extends Error {}
+const fail=(message)=>{throw new CoherenceFailure(message);};
+function contextualize(phase,path,error){
+  const reason=error instanceof CoherenceFailure?error.message:"Unexpected check failure";
+  return new CoherenceFailure("phase="+phase+" path="+path+" reason="+reason);
+}
+function checked(phase,path,check){
+  try{return check();}catch(error){throw contextualize(phase,path,error);}
+}
 
 function getMeta(html,name){
   if(typeof html!=="string")fail("Invalid page response");
@@ -75,7 +86,7 @@ function verifyReadiness(data,expected){
 export function verifyReleaseCoherence({before,after,pages,expected}){
   if(typeof expected!=="string"||!RELEASE_PATTERN.test(expected))
     fail("Invalid expected release");
-  verifyReadiness(before,expected);
+  checked("before",READINESS_PATH,()=>verifyReadiness(before,expected));
   if(!Array.isArray(pages)||pages.length!==RELEASE_CHECK_PATHS.length)
     fail("Incomplete release page sample");
   const seen=new Set();
@@ -83,33 +94,52 @@ export function verifyReleaseCoherence({before,after,pages,expected}){
     if(!entry||!RELEASE_CHECK_PATHS.includes(entry.path)||seen.has(entry.path))
       fail("Invalid or duplicate release sample path");
     seen.add(entry.path);
-    const markers=readReleaseMarkers(entry.html);
-    if(markers.release!==expected)
-      fail("Mixed release: public page differs from readiness/source");
+    checked("page",entry.path,()=>{
+      const markers=readReleaseMarkers(entry.html);
+      if(markers.release!==expected)
+        fail("Mixed release: public page differs from readiness/source");
+    });
   }
-  verifyReadiness(after,expected);
+  checked("after",READINESS_PATH,()=>verifyReadiness(after,expected));
   return {release:expected,integrity:"ok",pages:seen.size,
     affiliate_slots:after.configured_total,readiness_checks:2};
 }
 
-async function get(url,accept){
-  const response=await fetchPublicWithNetworkRetry(fetch,url,{
-    method:"GET",redirect:"error",cache:"no-store",
-    headers:{Accept:accept,"Cache-Control":"no-cache"}
-  });
-  if(response.status!==200)fail("Production preflight HTTP status is not 200");
-  return response;
+async function get(path,phase,accept){
+  const url=ORIGIN+path;
+  let response;
+  try{
+    response=await fetchPublicWithNetworkRetry(fetch,url,{
+      method:"GET",redirect:"error",cache:"no-store",
+      headers:{Accept:accept,"Cache-Control":"no-cache"}
+    });
+  }catch{
+    throw contextualize(phase,path,new CoherenceFailure("Transport or refused redirect"));
+  }
+  if(response?.status!==200){
+    const status=response?.status;
+    const valid=Number.isInteger(status)&&status>=100&&status<=599;
+    throw contextualize(phase,path,new CoherenceFailure(
+      "Production preflight HTTP status is not 200"+(valid?": HTTP "+status:"")));
+  }
+  if(response.url&&response.url!==url)
+    throw contextualize(phase,path,new CoherenceFailure("Unexpected response URL"));
+  try{
+    return accept==="application/json"?await response.json():await response.text();
+  }catch{
+    throw contextualize(phase,path,new CoherenceFailure(
+      accept==="application/json"?"Invalid readiness JSON":"Unreadable page response"));
+  }
 }
 
 export async function auditLiveReleaseCoherence(){
-  const readinessUrl=ORIGIN+"/wp-json/zaprazi/v1/affiliate-readiness";
-  const before=await (await get(readinessUrl,"application/json")).json();
+  const before=await get(READINESS_PATH,"before","application/json");
   const pages=[];
   for(const path of RELEASE_CHECK_PATHS){
-    const html=await (await get(ORIGIN+path,"text/html")).text();
+    const html=await get(path,"page","text/html");
     pages.push({path,html});
   }
-  const after=await (await get(readinessUrl,"application/json")).json();
+  const after=await get(READINESS_PATH,"after","application/json");
   return verifyReleaseCoherence({before,after,pages,expected:EXPECTED_LIVE_RELEASE});
 }
 
@@ -117,9 +147,10 @@ if(process.argv[1]&&fileURLToPath(import.meta.url)===resolve(process.argv[1])){
   try{
     const result=await auditLiveReleaseCoherence();
     process.stdout.write("LIVE_RELEASE_COHERENCE "+JSON.stringify(result)+"\n");
-  }catch{
-    // Never echo untrusted page bodies, URLs, query strings or API responses.
-    process.stderr.write("LIVE_RELEASE_COHERENCE_FAILED: public release, integrity or readiness is inconsistent; STOP deploy acceptance and recheck WordPress Pull + Deploy.\n");
+  }catch(error){
+    // Only fixed internal diagnostics are allowed; all unknown errors stay generic.
+    const detail=error instanceof CoherenceFailure?error.message:"Unexpected check failure";
+    process.stderr.write("LIVE_RELEASE_COHERENCE_FAILED: "+detail+"; STOP deploy acceptance.\n");
     process.exitCode=1;
   }
 }

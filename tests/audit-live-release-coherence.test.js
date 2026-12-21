@@ -123,3 +123,47 @@ test("rejects nominal 25/25 when group counts do not reconcile",()=>{
     }
   }
 });
+
+test("public readiness 429 identifies phase and path without reading its body",async t=>{
+  let count=0;
+  t.mock.method(globalThis,"fetch",async ()=>{
+    count++;
+    return {status:429,json(){assert.fail("blocked body must not be read");}};
+  });
+  await assert.rejects(auditLiveReleaseCoherence(),/phase=before path=\/wp-json\/zaprazi\/v1\/affiliate-readiness reason=.*HTTP 429/);
+  assert.equal(count,1);
+});
+
+test("public page 401 identifies exact sample path without retry or body access",async t=>{
+  const reached=[];
+  t.mock.method(globalThis,"fetch",async url=>{
+    reached.push(url);
+    if(url.endsWith("/affiliate-readiness"))
+      return new Response(JSON.stringify(readiness(EXPECTED_LIVE_RELEASE)),{status:200});
+    if(url.endsWith("/navrat-z-nemocnice/"))
+      return {status:401,text(){assert.fail("blocked body must not be read");}};
+    return new Response(html(EXPECTED_LIVE_RELEASE),{status:200});
+  });
+  await assert.rejects(auditLiveReleaseCoherence(),/phase=page path=\/navrat-z-nemocnice\/ reason=.*HTTP 401/);
+  assert.equal(reached.length,4);
+});
+
+test("content failure identifies exact sample or readiness phase without reflecting values",()=>{
+  const s=snapshot();s.pages[2].html=html("0.8.184");
+  assert.throws(()=>verifyReleaseCoherence(s),/phase=page path=\/navrat-z-nemocnice\/ reason=Mixed release/);
+  const a=snapshot();a.after.integrity="secret-value";
+  assert.throws(()=>verifyReleaseCoherence(a),e=>{
+    assert.match(e.message,/phase=after path=\/wp-json\/zaprazi\/v1\/affiliate-readiness reason=Readiness integrity/);
+    assert.ok(!e.message.includes("secret-value"));
+    return true;
+  });
+});
+
+test("invalid readiness JSON does not expose parser error or response body",async t=>{
+  t.mock.method(globalThis,"fetch",async()=>new Response("private-canary-value",{status:200}));
+  await assert.rejects(auditLiveReleaseCoherence(),e=>{
+    assert.match(e.message,/phase=before .*Invalid readiness JSON/);
+    assert.ok(!e.message.includes("private-canary-value"));
+    return true;
+  });
+});

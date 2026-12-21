@@ -132,6 +132,33 @@ test("partial, misconfigured, duplicate or mixed release never unlocks a QA requ
   assert.equal(changing.status,"blocked_mixed_or_incomplete_live_release");
 });
 
+test("failed public probe reports its fixed path and status without logging server data",async()=>{
+  const path="/choditka-pro-seniory/";
+  const denied={
+    status:401,url:origin+path+"?server-secret=not-for-logs",
+    json(){assert.fail("must not read the denied response body");},
+    text(){assert.fail("must not read the denied response body");}
+  };
+  const reached=[];
+  await assert.rejects(observePublicDeploy(async(url,opts)=>{
+    reached.push(url);
+    assert.equal(opts.redirect,"error");
+    assert.equal(opts.method,"GET");
+    assert.equal(opts.headers.Authorization,undefined);
+    if(url===readinessUrl)return {status:200,url,json:async()=>readiness("0.8.268")};
+    if(url===origin+path)return denied;
+    return {status:200,url,text:async()=>html("0.8.268")};
+  },"0.8.268"),{message:"Public probe failed for "+path+": HTTP 401"});
+  assert.equal(reached.at(-1),origin+path);
+
+  await assert.rejects(observePublicDeploy(async()=>{
+    throw new Error("transport-secret=not-for-logs");
+  }),{message:"Public probe failed for /wp-json/zaprazi/v1/affiliate-readiness: transport or refused redirect"});
+  await assert.rejects(observePublicDeploy(async()=>({
+    status:200,url:"https://other.invalid/?token=not-for-logs"
+  })),{message:"Public probe failed for /wp-json/zaprazi/v1/affiliate-readiness: unexpected response URL"});
+});
+
 test("public probes reject redirects and HTTP errors instead of trusting HTML",async()=>{
   for(const response of [{status:302},{status:500},
     {status:200,url:"https://untrusted.example/redirect",json:async()=>readiness()}]) {

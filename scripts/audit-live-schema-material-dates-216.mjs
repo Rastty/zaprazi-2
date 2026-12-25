@@ -11,10 +11,12 @@ import {pathToFileURL} from "node:url";
 import {resolve} from "node:path";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";
 import {SOURCE_DATES} from "./audit-205-postdeploy-seo.mjs";
+import {createAdvisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 import {fetchPublicWithNetworkRetry} from "./lib/public-readonly-retry.mjs";
 
 const ORIGIN="https://zaprazi.cz";
 const READINESS=ORIGIN+"/wp-json/zaprazi/v1/affiliate-readiness";
+const schemaMonitorGet=createAdvisorMonitorGet({extraPaths:Object.keys(SOURCE_DATES)});
 function atLeast(a,b){
   if(!/^\d+\.\d+\.\d+$/.test(a)||!/^\d+\.\d+\.\d+$/.test(b))return false;
   const av=a.split(".").map(Number),bv=b.split(".").map(Number);
@@ -63,7 +65,7 @@ export function assertMaterialWebpageSchema(html,path,minDate,release,now=new Da
 async function publicGet(url,accept){
   if(url!==READINESS&&!Object.keys(SOURCE_DATES).some(path=>url===ORIGIN+path))
     throw Error("SCHEMA_UNEXPECTED_HOST_OR_URL");
-  const res=await fetchPublicWithNetworkRetry(fetch,url,{method:"GET",redirect:"error",cache:"no-store",
+  const res=await fetchPublicWithNetworkRetry(schemaMonitorGet,url,{method:"GET",redirect:"error",cache:"no-store",
     headers:{Accept:accept,"Cache-Control":"no-cache"}});
   if(res.status!==200||(res.url&&res.url!==url))throw Error("SCHEMA_PUBLIC_GET_FAILED");
   const body=await res.text();

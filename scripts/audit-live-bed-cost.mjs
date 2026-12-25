@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only active-theme acceptance: real optional rent-vs-buy calculation, no
  * WP writes, no form transmission, no invented pricing or merchant click.
@@ -9,7 +10,7 @@ import { EXPECTED_LIVE_RELEASE } from "./lib/live-release.mjs";
 const origin="https://zaprazi.cz",version=EXPECTED_LIVE_RELEASE;
 const acquisition="/polohovaci-postel-na-pojistovnu/";
 const advisor="/polohovaci-postel/";
-const readyResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const readyResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(30000)
 });
 assert.equal(readyResponse.status,200,"Readiness route is unavailable");

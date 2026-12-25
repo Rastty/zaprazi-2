@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only DOM acceptance for dated source transparency (0.8.152).
  * On predeploy PR checks with an earlier live release, explicitly skip.
@@ -14,7 +15,7 @@ const atLeast=(a,b)=>{
  return true;
 };
 const origin="https://zaprazi.cz";
-const readyResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
+const readyResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
 assert.equal(readyResponse.status,200);
 const ready=await readyResponse.json();
 assert.equal(ready.release,EXPECTED_LIVE_RELEASE,"Live release differs from QA target");

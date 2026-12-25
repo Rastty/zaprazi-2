@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-release read-only live Chrome acceptance for moving the optional
  * consent adapter from <head> to wp_footer() in 0.8.195.
@@ -22,7 +23,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,"0.8.195");
 
 const origin="https://zaprazi.cz";
 const readinessUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const fetched=await fetch(readinessUrl,{redirect:"error",
+const fetched=await advisorMonitorGet(readinessUrl,{redirect:"error",
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(20000)});
 assert.equal(fetched.status,200,"Readiness JSON unavailable");
 assert.equal(fetched.url,readinessUrl,"Redirected readiness");

@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Release 0.8.190 read-only Chrome acceptance: indoor walker narrow doorway.
  * Checks human-facing copy and safe links, not medical fit or merchant purchases.
@@ -14,7 +15,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.190") {
 }
 assert.equal(EXPECTED_LIVE_RELEASE,"0.8.190");
 const origin="https://zaprazi.cz";
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   redirect:"error",headers:{Accept:"application/json"},signal:AbortSignal.timeout(25000)
 });
 assert.equal(response.status,200,"Readiness endpoint unavailable");

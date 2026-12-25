@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only Chrome acceptance of six editorial-to-Advisor CTAs in 0.8.188.
  * Synthetic anonymous browsing only. Never submit any answers, merchant
@@ -15,7 +16,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.188"){
 }
 assert.equal(EXPECTED_LIVE_RELEASE,SOURCE_THEME_RELEASE,"Exact source version required");
 const origin="https://zaprazi.cz";
-const readyRes=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
+const readyRes=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
 assert.equal(readyRes.status,200,"Public readiness API");
 const ready=await readyRes.json();
 assert.equal(ready.release,"0.8.188","Current WordPress theme must be deployed");

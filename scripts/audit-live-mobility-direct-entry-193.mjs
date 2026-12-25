@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-release Chrome acceptance for 0.8.193's two Mobility acquisition CTAs.
  * Strict read-only browser: same-origin GET only, no forms, offers, user answers,
@@ -20,7 +21,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,"0.8.193");
 
 const origin="https://zaprazi.cz";
 const readinessUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const res=await fetch(readinessUrl,{redirect:"error",headers:{Accept:"application/json"},
+const res=await advisorMonitorGet(readinessUrl,{redirect:"error",headers:{Accept:"application/json"},
   signal:AbortSignal.timeout(25000)});
 assert.equal(res.status,200,"Live release readiness unavailable");
 assert.equal(res.url,readinessUrl,"Readiness redirected");

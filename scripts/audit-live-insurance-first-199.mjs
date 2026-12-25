@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact 0.8.199 postdeploy read-only Chrome acceptance of first-screen
  * ePoukaz guidance. No purchases, no diagnoses, no form submissions.
@@ -17,7 +18,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.199"){
 assert.equal(EXPECTED_LIVE_RELEASE,"0.8.199","Exact source release required");
 const origin="https://zaprazi.cz";
 const readinessUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const response=await fetch(readinessUrl,{
+const response=await advisorMonitorGet(readinessUrl,{
   method:"GET",redirect:"error",headers:{Accept:"application/json"},
   signal:AbortSignal.timeout(20000)
 });

@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only walker hub integration: live problem-to-advisor paths,
  * safe next steps, real anchor targets, no merchant requests or user answers.
@@ -20,7 +21,7 @@ const endpoints={
   comparison:origin+paths.hub+"#vyber-typu",
   saferoute:origin+"/#poradce"
 };
-const req=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const req=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   signal:AbortSignal.timeout(30000),headers:{Accept:"application/json"}
 });
 assert.equal(req.status,200,"No public affiliate/readiness endpoint");

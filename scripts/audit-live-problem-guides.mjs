@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 import assert from "node:assert/strict";
 import {accessSync, constants} from "node:fs";
 import puppeteer from "puppeteer-core";
@@ -12,7 +13,8 @@ const chrome = [process.env.CHROME_BIN, "/usr/bin/google-chrome",
 });
 assert.ok(chrome, "Browser executable unavailable");
 
-const response = await fetch(origin + "/wp-json/zaprazi/v1/affiliate-readiness",
+const publicFetch=origin==="https://zaprazi.cz"?advisorMonitorGet:fetch;
+const response = await publicFetch(origin + "/wp-json/zaprazi/v1/affiliate-readiness",
   {headers: {Accept: "application/json"}});
 assert.equal(response.status, 200, "Live release readiness not available");
 const readiness = await response.json();

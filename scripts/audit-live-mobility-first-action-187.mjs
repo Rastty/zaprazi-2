@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * 0.8.187 production-only browser acceptance: practical next action after
  * mobility decisions. Synthetic answers only; no merchant clicks, no writes,
@@ -14,7 +15,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.187"){
 }
 assert.equal(EXPECTED_LIVE_RELEASE,SOURCE_THEME_RELEASE);
 const origin="https://zaprazi.cz";
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
 assert.equal(response.status,200);
 const readiness=await response.json();
 assert.equal(readiness.release,"0.8.187","Exact production version required");

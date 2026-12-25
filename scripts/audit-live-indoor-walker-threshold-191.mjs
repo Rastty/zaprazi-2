@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-source 0.8.191 postdeploy Chrome acceptance: indoor walker to threshold guide.
  * Read-only: no form submissions, merchant clicks, analytics or answer payloads.
@@ -18,7 +19,7 @@ assert.equal(EXPECTED_LIVE_RELEASE, "0.8.191");
 const origin = "https://zaprazi.cz";
 const target = origin + "/prahy-pro-choditko-a-vozik/#mereni-prahu";
 const readinessUrl = origin + "/wp-json/zaprazi/v1/affiliate-readiness";
-const response = await fetch(readinessUrl, {
+const response = await advisorMonitorGet(readinessUrl, {
   redirect: "error",
   headers: { Accept: "application/json" },
   signal: AbortSignal.timeout(25000)

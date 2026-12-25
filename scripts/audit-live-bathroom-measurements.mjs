@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Production acceptance of educational bathroom measuring page.
  * Read-only; no user personal or health data; never initiates affiliate clicks.
@@ -28,7 +29,7 @@ const expectedOutbound=[
   "/pomucky-do-koupelny-na-pojistovnu/"
 ];
 
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(30000)
 });
 assert.equal(response.status,200,"Readiness endpoint is unavailable");

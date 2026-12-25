@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact 0.8.197 postdeploy Chrome acceptance for two walker hub safety changes.
  * Read-only: same-origin GET only, no merchant visits, no advisor answers,
@@ -19,7 +20,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,"0.8.197","Postdeploy must use source release
 
 const origin="https://zaprazi.cz";
 const endpoint=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const readinessResponse=await fetch(endpoint,{
+const readinessResponse=await advisorMonitorGet(endpoint,{
   redirect:"error",signal:AbortSignal.timeout(20000),headers:{Accept:"application/json"}
 });
 assert.equal(readinessResponse.status,200,"Readiness endpoint must be available");

@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Postdeploy read-only acceptance for reimbursement guidance. Every approved
  * bathroom result must open the public reimbursement article in a second tab
@@ -31,7 +32,7 @@ const isDeployed=(current,minimum)=>{
  for(let i=0;i<3;i++)if(a[i]!==b[i])return a[i]>b[i];
  return true;
 };
-const readinessResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(30000)});
+const readinessResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(30000)});
 assert.equal(readinessResponse.status,200);
 const live=await readinessResponse.json();
 assert.equal(live.release,EXPECTED_LIVE_RELEASE,"Live WordPress release does not match QA target");

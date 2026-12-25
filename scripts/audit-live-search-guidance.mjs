@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Production browser acceptance for 0.8.146–0.8.148 search rescue.
  * Read-only GET; no form submission, merchant navigation or health answers.
@@ -64,7 +65,7 @@ const checks=[
   ]},
   {query:"fotovoltaika",links:[],expectNoLegacy:true}
 ];
-const readinessResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const readinessResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(30000)});
 assert.equal(readinessResponse.status,200,"Production readiness endpoint unavailable");
 const readiness=await readinessResponse.json();

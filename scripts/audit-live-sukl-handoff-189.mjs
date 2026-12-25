@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only Chrome acceptance for the 0.8.189 monthly SÚKL source handoff.
  * No Advisor answers, form submissions, merchant clicks, login, or WP writes.
@@ -14,7 +15,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.189"){
 }
 assert.equal(EXPECTED_LIVE_RELEASE,SOURCE_THEME_RELEASE);
 const origin="https://zaprazi.cz";
-const readinessResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const readinessResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   redirect:"error",signal:AbortSignal.timeout(25000)
 });
 assert.equal(readinessResponse.status,200,"Readiness API must respond HTTP 200");

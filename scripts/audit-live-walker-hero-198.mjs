@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * 0.8.198 strict read-only production Chrome test for the walker hub's
  * two direct first-screen journeys. No form submission or merchant visits.
@@ -19,7 +20,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,"0.8.198","Exact source/live QA required");
 
 const origin="https://zaprazi.cz";
 const readinessUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const readinessResponse=await fetch(readinessUrl,{
+const readinessResponse=await advisorMonitorGet(readinessUrl,{
   redirect:"error",headers:{Accept:"application/json"},signal:AbortSignal.timeout(20000)
 });
 assert.equal(readinessResponse.status,200,"Release readiness endpoint unavailable");

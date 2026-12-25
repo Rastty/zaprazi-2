@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only, postdeploy browser contract for the specific night WC problem.
  * Must not create analytic events, submit advisor answers or follow a merchant.
@@ -14,7 +15,7 @@ const riserTarget=origin+riser+"#poradce-nastavec-wc";
 const supportTarget=origin+support+"#poradce-opora-wc";
 const fallback=origin+"/koupelna-a-wc/";
 const expectedHome=origin+night;
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(30000)});
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(30000)});
 assert.equal(response.status,200,"Release readiness endpoint unavailable");
 const ready=await response.json();
 assert.equal(ready.release,expectedVersion,"Version not yet deployed");

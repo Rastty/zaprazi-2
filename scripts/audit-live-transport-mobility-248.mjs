@@ -2,6 +2,7 @@
 /** Exact 0.8.248+ WordPress read-only acceptance of two safe contextual journeys. */
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";
 import {readReleaseMarkers} from "./audit-live-release-coherence.mjs";
 const ORIGIN="https://zaprazi.cz";
@@ -60,7 +61,7 @@ export function verifyTransportMobility248({transport,stairs},expected){
     transport_to_walker:"verified",stairs_to_transport:"verified",
     get_requests:2,merchant_requests:0,posts:0,wordpress_writes:0};
 }
-export async function auditLiveTransportMobility248(fetchImpl=fetch,expected=SOURCE_THEME_RELEASE){
+export async function auditLiveTransportMobility248(fetchImpl=advisorMonitorGet,expected=SOURCE_THEME_RELEASE){
   if(!versionGte(expected,"0.8.248"))
     return {status:"not_applicable",source_release:expected,wordpress_writes:0};
   const pages=[];

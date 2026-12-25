@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only production acceptance of the new bathroom decision-result handoff.
  *
@@ -43,7 +44,7 @@ const cases=[
   }
 ];
 
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   signal:AbortSignal.timeout(30000)
 });
 assert.equal(response.status,200,"Affiliate readiness unavailable");

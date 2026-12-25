@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only real Chrome acceptance of the 0.8.200 Mobility editorial handoffs.
  * Postdeploy only. No Advisor answers, analytics opt-in, affiliate requests or
@@ -26,7 +27,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,SOURCE_THEME_RELEASE,"Only exact checked-out 
 
 const origin="https://zaprazi.cz";
 const readyUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const readyResponse=await fetch(readyUrl,{
+const readyResponse=await advisorMonitorGet(readyUrl,{
   method:"GET",redirect:"error",cache:"no-store",
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(20000)
 });

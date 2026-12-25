@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact 0.8.213+ live acceptance for 60 cm doorway and MEYRA model identity.
  * Same-origin GET-only Chromium, no merchant click, form or health data.
@@ -122,7 +123,7 @@ try{
 }finally{await browser.close();}
 
 // Exact public Yoast <lastmod>; legitimate theme edits do not change WP post_modified.
-const childrenResponse=await fetch(ORIGIN+"/sitemap_index.xml",{redirect:"error"});
+const childrenResponse=await advisorMonitorGet(ORIGIN+"/sitemap_index.xml",{redirect:"error"});
 assert.equal(childrenResponse.status,200,"Yoast index missing");
 const children=[...(await childrenResponse.text()).matchAll(
   /<loc>\s*https:\/\/zaprazi\.cz\/(page-sitemap\d*\.xml)\s*<\/loc>/gi
@@ -130,7 +131,7 @@ const children=[...(await childrenResponse.text()).matchAll(
 assert.ok(children.length>0&&children.length<=10,"Unexpected page sitemap inventory");
 const dates=new Map([[rollator,0],[hub,0],[insurance,0]]);
 for(const child of children){
-  const r=await fetch(ORIGIN+"/"+child,{redirect:"error"});
+  const r=await advisorMonitorGet(ORIGIN+"/"+child,{redirect:"error"});
   assert.equal(r.status,200,"Public page sitemap missing");
   const xml=await r.text();
   assert.match(xml,/<urlset\b/i,"Invalid Yoast page sitemap");

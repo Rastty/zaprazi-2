@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only exact-release production Chrome QA: reimbursement code must not
  * be presented as an interchangeable exact MEYRA model identity.
@@ -18,7 +19,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.196"){
 assert.equal(EXPECTED_LIVE_RELEASE,"0.8.196");
 const origin="https://zaprazi.cz";
 const readinessURL=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const r=await fetch(readinessURL,{redirect:"error",signal:AbortSignal.timeout(20000)});
+const r=await advisorMonitorGet(readinessURL,{redirect:"error",signal:AbortSignal.timeout(20000)});
 assert.equal(r.status,200,"Expected exact live Zápraží readiness");
 assert.equal(r.url,readinessURL,"Unexpected readiness redirect");
 const readiness=await r.json();

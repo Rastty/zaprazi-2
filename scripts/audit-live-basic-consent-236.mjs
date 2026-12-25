@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only 0.8.236+ postdeploy Basic Consent Mode acceptance in real Chrome.
  * Fresh browser contexts; no POST, affiliate clicks, questionnaire input, or
@@ -28,7 +29,7 @@ assert.ok(major>0||(minor===8&&patch>=236)||(minor>8),
   "Basic Consent Mode was introduced in theme 0.8.236");
 
 async function inspectReadiness(){
-  const response=await fetch(ORIGIN+"/wp-json/zaprazi/v1/affiliate-readiness",{
+  const response=await advisorMonitorGet(ORIGIN+"/wp-json/zaprazi/v1/affiliate-readiness",{
     method:"GET",redirect:"error",signal:AbortSignal.timeout(20000),
     headers:{Accept:"application/json"}
   });

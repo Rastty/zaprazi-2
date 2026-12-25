@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Postdeploy read-only acceptance: measuring instructions opened from an
  * unresolved bathroom result must never discard the original questionnaire.
@@ -32,7 +33,7 @@ const atLeast=(value,minimum)=>{
  for(let i=0;i<3;i++)if(a[i]!==b[i])return a[i]>b[i];
  return true;
 };
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
  signal:AbortSignal.timeout(30000)
 });
 assert.equal(response.status,200);

@@ -1,3 +1,4 @@
+import {advisorMonitorGet,createAdvisorMonitorGet} from "../scripts/lib/advisor-monitor-get.mjs";
 import assert from "node:assert/strict";
 import { accessSync, constants, readFileSync } from "node:fs";
 import puppeteer from "puppeteer-core";
@@ -5,6 +6,8 @@ import { requestContainsAdvisorAnswer, persistentStorageContainsAdvisorAnswer } 
 import { auditPublicSitemap, requiredDecisionPaths } from "../scripts/audit-public-sitemap.mjs";
 
 const base = process.env.ZP_LIVE_ORIGIN || "https://zaprazi.cz";
+const publicFetch=base==="https://zaprazi.cz"?advisorMonitorGet:fetch;
+const iconFetch=base==="https://zaprazi.cz"?createAdvisorMonitorGet({favicon:true}):fetch;
 const sourceRelease = readFileSync(new URL("../style.css", import.meta.url), "utf8").match(/^Version:\s*([\d.]+)\s*$/m)?.[1];
 const requiredVersion = process.env.ZP_RELEASE || sourceRelease;
 assert.ok(requiredVersion, "Release missing in theme style.css");
@@ -39,7 +42,7 @@ const advisors = [
 
 // Read-only affiliate readiness: configured slots are necessary, but not
 // proof of an actual tracked conversion. Never follow merchant click links.
-const readinessResponse = await fetch(base + "/wp-json/zaprazi/v1/affiliate-readiness", {
+const readinessResponse = await publicFetch(base + "/wp-json/zaprazi/v1/affiliate-readiness", {
   headers: { Accept: "application/json" }
 });
 assert.equal(readinessResponse.status, 200, "Public affiliate readiness endpoint unavailable");
@@ -259,7 +262,7 @@ try {
         assert.ok(!/cropped-fl1|\/2016\/04\//i.test(url.pathname),
           "Legacy 2016 favicon must not override new brand");
       }
-      const iconResponse = await fetch(brand.icons[0].href);
+      const iconResponse = await iconFetch(brand.icons[0].href);
       assert.equal(iconResponse.status, 200, "WordPress favicon media is not publicly accessible");
       assert.match(iconResponse.headers.get("content-type") || "", /image\/png/,
         "Favicon media should be delivered as PNG");
@@ -1678,7 +1681,7 @@ try {
     // response alone; XML/robots publication and Search Console are distinct.
     for (const path of ["/robots.txt", "/sitemap_index.xml", "/wp-sitemap.xml"]) {
       try {
-        const response = await fetch(base + path, {
+        const response = await publicFetch(base + path, {
           signal: AbortSignal.timeout(12000),
           headers: { Accept: "text/plain, application/xml, text/xml, */*" }
         });
@@ -1707,7 +1710,7 @@ try {
   // canonical is not enough: both robots and the Yoast leaf URLs must be secure.
   if (releaseAtLeast("0.8.109")) {
     for (const path of ["/robots.txt", "/sitemap_index.xml", "/page-sitemap.xml"]) {
-      const response = await fetch(base + path, {signal: AbortSignal.timeout(16000)});
+      const response = await publicFetch(base + path, {signal: AbortSignal.timeout(16000)});
       assert.equal(response.status, 200, "SEO endpoint must be public: " + path);
       const body = await response.text();
       if (path === "/robots.txt") {
@@ -1740,7 +1743,7 @@ try {
   // this checks every advertised leaf sitemap and all critical page paths.
   // It is read-only and never treats XML inclusion as Google indexation.
   if (releaseAtLeast("0.8.109")) {
-    const sitemap = await auditPublicSitemap();
+    const sitemap = await auditPublicSitemap(createAdvisorMonitorGet({xmlLeaf:true}));
     assert.ok(sitemap.index.total >= 1,
       "Critical modern Pages sitemap disappeared after legacy cleanup");
     assert.ok(sitemap.leaf_sitemaps.some(leaf => leaf.name === "page-sitemap.xml"),
@@ -2504,7 +2507,7 @@ try {
   // historical *article fidelity* checks are obsolete. In their place,
   // verify that old off-topic URLs actually return 404/410. This probe tests
   // live state instead of assuming the currently deployed release version.
-  const retiredProbe = await fetch(base +
+  const retiredProbe = await publicFetch(base +
     "/solarni-panely-a-jejich-prinos-pro-ekologickou-dopravu/", {
       headers: { Accept: "text/html" }, redirect: "follow",
       signal: AbortSignal.timeout(18000)
@@ -2515,7 +2518,7 @@ try {
       "/solarni-panely-v-praxi-inspirace-pro-zemedelce/",
       "/retencni-nadrze-na-destovou-vodu-ekonomicke-vyhody-a-uspory-pro-domacnosti/"
     ]) {
-      const retired = await fetch(base + url, {
+      const retired = await publicFetch(base + url, {
         headers: { Accept: "text/html" }, redirect: "follow",
         signal: AbortSignal.timeout(18000)
       });
@@ -2532,7 +2535,7 @@ try {
       "/solarni-panely-a-jejich-prinos-pro-ekologickou-dopravu/",
       "/solarni-panely-v-praxi-inspirace-pro-zemedelce/"
     ]) {
-      const response = await fetch(base + path, {headers:{Accept:"text/html"}});
+      const response = await publicFetch(base + path, {headers:{Accept:"text/html"}});
       assert.equal(response.status, 200, "Canary post not HTTP 200: " + path);
       const html = await response.text();
       const start = html.indexOf('<div class="zp-legacy-body">');
@@ -2559,7 +2562,7 @@ try {
       {id:8105,path:"/solarni-panely-v-praxi-inspirace-pro-zemedelce/"},
       {id:8106,path:"/solarni-panely-a-jejich-prinos-pro-ekologickou-dopravu/"}
     ]) {
-      const response = await fetch(base + "/wp-json/wp/v2/posts/" + entry.id +
+      const response = await publicFetch(base + "/wp-json/wp/v2/posts/" + entry.id +
         "?_fields=id,content", {headers:{Accept:"application/json"}});
       assert.equal(response.status,200,"Live full-body REST source absent: "+entry.id);
       const rest = await response.json();
@@ -2594,14 +2597,14 @@ try {
   // published REST content vs actual rendered DOM: fail on truncated text,
   // lost links/media or a broken page. This does not alter WordPress.
   if (releaseAtLeast("0.8.135") && !legacyPostsRetired) {
-    const response = await fetch(base + "/wp-json/wp/v2/posts?status=publish&per_page=100&page=1&_fields=id,slug,content",
+    const response = await publicFetch(base + "/wp-json/wp/v2/posts?status=publish&per_page=100&page=1&_fields=id,slug,content",
       {headers:{Accept:"application/json"}});
     assert.equal(response.status, 200, "Public recent-posts API unavailable");
     const posts = await response.json();
     const cohort = posts.filter(p => p.id > 0 && p.id % 8 === 0 &&
       typeof p.slug === "string" && typeof p.content?.rendered === "string").slice(0, 8);
     assert.ok(cohort.length >= 6, "Expected a reproducible cohort sample");
-    const special = await fetch(base + "/wp-json/wp/v2/posts/6801?_fields=id,slug,content",
+    const special = await publicFetch(base + "/wp-json/wp/v2/posts/6801?_fields=id,slug,content",
       {headers:{Accept:"application/json"}});
     assert.equal(special.status, 200);
     const fixed = await special.json();

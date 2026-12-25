@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Production-only acceptance for checked-out wheelchair doorway guide.
  * No CMS writes, product purchase, affiliate click or personal-data upload.
@@ -7,7 +9,7 @@ import puppeteer from "puppeteer-core";
 import { EXPECTED_LIVE_RELEASE } from "./lib/live-release.mjs";
 const origin="https://zaprazi.cz",version=EXPECTED_LIVE_RELEASE;
 const article="/projede-invalidni-vozik-dvermi/",advisor="/invalidni-vozik/";
-const readiness=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const readiness=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(30000)
 });
 assert.equal(readiness.status,200,"Affiliate readiness route not accessible");
@@ -27,12 +29,13 @@ async function pageAt(path,js=true){
   await page.setRequestInterception(true);
   page.on("pageerror",e=>errors.push(e.message));
   page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
     const url=request.url(),method=request.method();
     interactions.push({url,method});
     if(!url.startsWith(origin+"/")||method!=="GET")return request.abort();
     request.continue();
   });
-  const response=await page.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+  const response=await guardedBrowserGoto503(page,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+path,options));
   assert.equal(response?.status(),200,"Live page unavailable: "+path);
   const meta=await page.evaluate(()=>({
     release:document.querySelector('meta[name="zaprazi-release"]')?.content,

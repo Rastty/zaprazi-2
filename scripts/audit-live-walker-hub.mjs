@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only walker hub integration: live problem-to-advisor paths,
  * safe next steps, real anchor targets, no merchant requests or user answers.
@@ -20,7 +22,7 @@ const endpoints={
   comparison:origin+paths.hub+"#vyber-typu",
   saferoute:origin+"/#poradce"
 };
-const req=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const req=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   signal:AbortSignal.timeout(30000),headers:{Accept:"application/json"}
 });
 assert.equal(req.status,200,"No public affiliate/readiness endpoint");
@@ -37,10 +39,12 @@ async function inspect(path){
   try{
     await p.setJavaScriptEnabled(false);
     await p.setRequestInterception(true);
-    p.on("request",request=>
-      request.isNavigationRequest()&&request.url()===origin+path
-       ?request.continue():request.abort());
-    const response=await p.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+    p.on("request",request=>{
+      if(!allowGuarded503Request(p,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
+      return request.isNavigationRequest()&&request.url()===origin+path
+       ?request.continue():request.abort();
+    });
+    const response=await guardedBrowserGoto503(p,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await p.goto(origin+path,options));
     assert.equal(response?.status(),200,"Cannot open published "+path);
     const data=await p.evaluate(()=>({
       release:document.querySelector('meta[name="zaprazi-release"]')?.content,

@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Production acceptance of educational bathroom measuring page.
  * Read-only; no user personal or health data; never initiates affiliate clicks.
@@ -28,7 +30,7 @@ const expectedOutbound=[
   "/pomucky-do-koupelny-na-pojistovnu/"
 ];
 
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(30000)
 });
 assert.equal(response.status,200,"Readiness endpoint is unavailable");
@@ -49,11 +51,12 @@ async function openPage(path){
   await page.setRequestInterception(true);
   page.on("pageerror",e=>jsErrors.push(e.message));
   page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
     methods.push(req.method());
     if(!req.url().startsWith(origin+"/")||req.method()!=="GET")req.abort();
     else req.continue();
   });
-  const result=await page.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+  const result=await guardedBrowserGoto503(page,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+path,options));
   assert.equal(result?.status(),200,"No valid page at "+path);
   const meta=await page.evaluate(()=>({
     release:document.querySelector('meta[name="zaprazi-release"]')?.content,

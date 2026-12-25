@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 /**
  * Exact-release, read-only Chrome QA for the two specialist Mobility Advisors.
  * Browser-side comparison keeps publisher affiliate destinations out of logs.
@@ -108,6 +109,7 @@ export async function auditLiveMobilitySpecialists() {
         page.setDefaultTimeout(15000);
         await page.setRequestInterception(true);
         page.on("request", request => {
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
           let allowed = false;
           try {
             const u = new URL(request.url());
@@ -120,8 +122,7 @@ export async function auditLiveMobilitySpecialists() {
           if (request.method() !== "GET") nonGet++;
           void (allowed ? request.continue() : request.abort("blockedbyclient")).catch(() => {});
         });
-        const response = await page.goto(ORIGIN + spec.path,
-          { waitUntil: "networkidle2", timeout: 35000 });
+        const response = await guardedBrowserGoto503(page,ORIGIN + spec.path,{ waitUntil: "networkidle2", timeout: 35000 },async options=>await page.goto(ORIGIN + spec.path,options));
         assert.equal(response?.status(), 200, `${spec.id}: HTTP 200 required`);
         assert.equal(page.url(), ORIGIN + spec.path, `${spec.id}: no redirect or query`);
         const meta = await page.evaluate(() => ({

@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Postdeploy read-only acceptance: measuring instructions opened from an
  * unresolved bathroom result must never discard the original questionnaire.
@@ -32,7 +34,7 @@ const atLeast=(value,minimum)=>{
  for(let i=0;i<3;i++)if(a[i]!==b[i])return a[i]>b[i];
  return true;
 };
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
  signal:AbortSignal.timeout(30000)
 });
 assert.equal(response.status,200);
@@ -59,11 +61,12 @@ try{
    await page.setRequestInterception(true);
    page.on("pageerror",error=>errors.push(spec.key+": "+error.message));
    page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
     requests.push(req.method());
     if(req.method()!=="GET"||!req.url().startsWith(origin+"/"))req.abort();
     else req.continue();
    });
-   const res=await page.goto(origin+spec.path,{waitUntil:"networkidle2",timeout:35000});
+   const res=await guardedBrowserGoto503(page,origin+spec.path,{waitUntil:"networkidle2",timeout:35000},async options=>await page.goto(origin+spec.path,options));
    assert.equal(res?.status(),200);
    const metadata=await page.evaluate(()=>({
     version:document.querySelector('meta[name="zaprazi-release"]')?.content,

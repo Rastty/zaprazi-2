@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 /**
  * Read-only Chrome acceptance of the three launch-critical Mobility product
  * paths. All product and network URLs are compared INSIDE the browser; no
@@ -127,6 +128,7 @@ export async function runBrowserAcceptance(){
         page.setDefaultTimeout(12000);
         await page.setRequestInterception(true);
         page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
           let permit=false;
           try{
             const u=new URL(request.url());
@@ -141,7 +143,7 @@ export async function runBrowserAcceptance(){
           return (permit?request.continue():request.abort("blockedbyclient")).catch(()=>{});
         });
 
-        const response=await page.goto(ORIGIN+"/",{waitUntil:"networkidle2",timeout:35000});
+        const response=await guardedBrowserGoto503(page,ORIGIN+"/",{waitUntil:"networkidle2",timeout:35000},async options=>await page.goto(ORIGIN+"/",options));
         assert.equal(response?.status(),200,"Homepage must serve HTTP 200");
         const meta=await page.evaluate(()=>({
           release:document.querySelector('meta[name="zaprazi-release"]')?.content,
@@ -185,12 +187,13 @@ export async function runBrowserAcceptance(){
     try{
       await page.setRequestInterception(true);
       page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
         let permitted=false;
         try{const u=new URL(req.url());permitted=u.origin===ORIGIN&&req.method()==="GET";}catch{}
         if(req.method()!=="GET")blockedNonGet++;
         void (permitted?req.continue():req.abort("blockedbyclient")).catch(()=>{});
       });
-      await page.goto(ORIGIN+"/",{waitUntil:"networkidle2",timeout:35000});
+      await guardedBrowserGoto503(page,ORIGIN+"/",{waitUntil:"networkidle2",timeout:35000},async options=>await page.goto(ORIGIN+"/",options));
       await choose(page,"environment","outdoor");
       await choose(page,"supportNeed","steady");
       await choose(page,"handBrakes","unknown");

@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * 0.8.187 production-only browser acceptance: practical next action after
  * mobility decisions. Synthetic answers only; no merchant clicks, no writes,
@@ -14,7 +16,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.187"){
 }
 assert.equal(EXPECTED_LIVE_RELEASE,SOURCE_THEME_RELEASE);
 const origin="https://zaprazi.cz";
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
 assert.equal(response.status,200);
 const readiness=await response.json();
 assert.equal(readiness.release,"0.8.187","Exact production version required");
@@ -29,6 +31,7 @@ async function scenario(values){
   await page.setViewport({width:390,height:844,deviceScaleFactor:1});
   await page.setRequestInterception(true);
   page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
     if(request.method()!=="GET" || !request.url().startsWith(origin+"/")){
       rejected.push({method:request.method(),type:request.resourceType()});
       return request.abort();
@@ -36,7 +39,7 @@ async function scenario(values){
     request.continue();
   });
   page.on("pageerror",error=>errors.push(String(error?.message||error)));
-  const res=await page.goto(origin+"/",{waitUntil:"domcontentloaded",timeout:30000});
+  const res=await guardedBrowserGoto503(page,origin+"/",{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+"/",options));
   assert.equal(res.status(),200);
   const meta=await page.evaluate(()=>({
     version:document.querySelector('meta[name="zaprazi-release"]')?.content,

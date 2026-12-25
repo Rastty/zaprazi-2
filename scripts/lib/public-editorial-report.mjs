@@ -37,3 +37,23 @@ export function publicEditorialReport(report) {
     }))
   };
 }
+
+// Keep diagnostics fixed and bounded, separately from the acceptance decision.
+// Browser exception text can contain private URLs: classify only known tokens.
+export function publicEditorialBrowserFailure({path,httpStatus,stage,error}) {
+  const validStatus=Number.isInteger(httpStatus)&&httpStatus>=100&&httpStatus<=599;
+  let code="BROWSER_FAILURE";
+  if(validStatus&&httpStatus!==200)code="HTTP_NOT_200";
+  else if(stage==="validate_response")code=validStatus?"UNEXPECTED_RESPONSE_URL":"NO_HTTP_RESPONSE";
+  else if(stage==="render")code="RENDER_FAILURE";
+  else if(stage==="setup")code="BROWSER_SETUP_FAILURE";
+  else if(stage==="navigation"){
+    const message=typeof error?.message==="string"?error.message:"";
+    if(error?.name==="TimeoutError"||message.includes("net::ERR_TIMED_OUT"))code="NAVIGATION_TIMEOUT";
+    else if(message.includes("net::ERR_BLOCKED_BY_CLIENT"))code="NAVIGATION_BLOCKED";
+    else if(message.includes("net::ERR_ABORTED"))code="NAVIGATION_ABORTED";
+    else if(message.includes("net::ERR_CONNECTION_RESET")||message.includes("net::ERR_CONNECTION_CLOSED"))code="NAVIGATION_CONNECTION_FAILURE";
+    else code="NAVIGATION_FAILURE";
+  }
+  return {path:safePath(path),status:validStatus?httpStatus:"unknown",code};
+}

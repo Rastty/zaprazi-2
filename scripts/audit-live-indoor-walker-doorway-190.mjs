@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Release 0.8.190 read-only Chrome acceptance: indoor walker narrow doorway.
  * Checks human-facing copy and safe links, not medical fit or merchant purchases.
@@ -14,7 +16,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.190") {
 }
 assert.equal(EXPECTED_LIVE_RELEASE,"0.8.190");
 const origin="https://zaprazi.cz";
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   redirect:"error",headers:{Accept:"application/json"},signal:AbortSignal.timeout(25000)
 });
 assert.equal(response.status,200,"Readiness endpoint unavailable");
@@ -33,13 +35,14 @@ try {
   await page.setViewport({width:390,height:844,deviceScaleFactor:1});
   await page.setRequestInterception(true);
   page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
     // The audit must not submit, track a merchant click, or send answers.
     if(request.method()!=="GET")return request.abort();
     request.continue();
   });
-  const result=await page.goto(origin+"/choditko-do-bytu-pro-seniory/",{
+  const result=await guardedBrowserGoto503(page,origin+"/choditko-do-bytu-pro-seniory/",{
     waitUntil:"domcontentloaded",timeout:30000
-  });
+  },async options=>await page.goto(origin+"/choditko-do-bytu-pro-seniory/",options));
   assert.equal(result.status(),200,"Indoor walker page not HTTP 200");
   const actual=await page.evaluate(()=>{
     const id="zp-pruchod-choditko-byt";

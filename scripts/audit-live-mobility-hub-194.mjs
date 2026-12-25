@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-version read-only Chrome postdeploy acceptance for 0.8.194 Mobility hub.
  * Only safe same-origin GET requests; no offers, forms, tracking or user answers.
@@ -19,7 +21,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,"0.8.194","Exact production version required"
 
 const origin="https://zaprazi.cz";
 const readinessUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const response=await fetch(readinessUrl,{redirect:"error",
+const response=await advisorMonitorGet(readinessUrl,{redirect:"error",
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(25000)});
 assert.equal(response.status,200);
 assert.equal(response.url,readinessUrl);
@@ -40,6 +42,7 @@ try{
     await page.setRequestInterception(true);
     let blocked=0;
     page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
       let permitted=false;
       try{
         const url=new URL(req.url());
@@ -48,8 +51,7 @@ try{
       if(!permitted){blocked++;return req.abort().catch(()=>{});}
       return req.continue().catch(()=>{});
     });
-    const live=await page.goto(origin+"/choditka-pro-seniory/",
-      {waitUntil:"domcontentloaded",timeout:30000});
+    const live=await guardedBrowserGoto503(page,origin+"/choditka-pro-seniory/",{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+"/choditka-pro-seniory/",options));
     assert.equal(live.status(),200,"Mobility hub missing");
 
     const hero=await page.evaluate(()=>{

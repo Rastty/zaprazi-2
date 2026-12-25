@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only exact-release production Chrome QA: reimbursement code must not
  * be presented as an interchangeable exact MEYRA model identity.
@@ -18,7 +20,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.196"){
 assert.equal(EXPECTED_LIVE_RELEASE,"0.8.196");
 const origin="https://zaprazi.cz";
 const readinessURL=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const r=await fetch(readinessURL,{redirect:"error",signal:AbortSignal.timeout(20000)});
+const r=await advisorMonitorGet(readinessURL,{redirect:"error",signal:AbortSignal.timeout(20000)});
 assert.equal(r.status,200,"Expected exact live Zápraží readiness");
 assert.equal(r.url,readinessURL,"Unexpected readiness redirect");
 const readiness=await r.json();
@@ -36,6 +38,7 @@ try{
   await page.setViewport({width:390,height:844,deviceScaleFactor:1});
   await page.setRequestInterception(true);
   page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
     const url=req.url();
     let local=false;
     try{
@@ -51,8 +54,7 @@ try{
     (req.method()==="GET"&&local?req.continue():req.abort("blockedbyclient")).catch(()=>{});
   });
   try{
-    const response=await page.goto(origin+"/choditko-na-pojistovnu/",
-      {waitUntil:"domcontentloaded",timeout:30000});
+    const response=await guardedBrowserGoto503(page,origin+"/choditko-na-pojistovnu/",{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+"/choditko-na-pojistovnu/",options));
     assert.equal(response?.status(),200);
     assert.equal(page.url(),origin+"/choditko-na-pojistovnu/");
     const data=await page.evaluate(()=>{

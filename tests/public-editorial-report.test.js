@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-import {publicEditorialReport} from "../scripts/lib/public-editorial-report.mjs";
+import {publicEditorialReport,publicEditorialBrowserFailure} from "../scripts/lib/public-editorial-report.mjs";
 
 test("public editorial CI output never serializes untrusted URL, schema or metadata values",()=>{
   const secret="HEALTH_ANSWER_DO_NOT_LOG_20261101";
@@ -59,4 +59,14 @@ test("live SEO audit logs only sanitized public report and fixed browser failure
   assert.doesNotMatch(runner,/description:result\.description\.length,canonical:result\.canonical/);
   assert.doesNotMatch(runner,/PAGE_AUDIT_FAILURE",path,String\(error\)/);
   assert.doesNotMatch(runner,/JSON\.stringify\(summary\)|JSON\.stringify\(pages\)/);
+});
+
+test("browser failures output exact bounded status and fixed code, never exception or response URL",()=>{
+  const secret="PRIVATE_ANSWER_TOKEN";
+  assert.deepEqual(publicEditorialBrowserFailure({path:"/",httpStatus:401,stage:"navigation",error:new Error(secret)}),{path:"/",status:401,code:"HTTP_NOT_200"});
+  assert.deepEqual(publicEditorialBrowserFailure({path:"/choditka-pro-seniory/",httpStatus:200,stage:"validate_response",error:new Error(secret)}),{path:"/choditka-pro-seniory/",status:200,code:"UNEXPECTED_RESPONSE_URL"});
+  assert.deepEqual(publicEditorialBrowserFailure({path:"/guide/",httpStatus:null,stage:"navigation",error:new Error("net::ERR_BLOCKED_BY_CLIENT "+secret)}),{path:"/guide/",status:"unknown",code:"NAVIGATION_BLOCKED"});
+  assert.deepEqual(publicEditorialBrowserFailure({path:"/guide/?secret="+secret,httpStatus:999,stage:"navigation",error:{name:"TimeoutError",message:secret}}),{path:"unlisted_path",status:"unknown",code:"NAVIGATION_TIMEOUT"});
+  assert.deepEqual(publicEditorialBrowserFailure({path:"/guide/",httpStatus:200,stage:"render",error:new Error(secret)}),{path:"/guide/",status:200,code:"RENDER_FAILURE"});
+  assert.ok(!JSON.stringify(publicEditorialBrowserFailure({path:"/guide/?"+secret,httpStatus:"401",stage:secret,error:new Error(secret)})).includes(secret));
 });

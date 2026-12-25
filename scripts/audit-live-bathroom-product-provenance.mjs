@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only DOM acceptance for dated source transparency (0.8.152).
  * On predeploy PR checks with an earlier live release, explicitly skip.
@@ -14,7 +16,7 @@ const atLeast=(a,b)=>{
  return true;
 };
 const origin="https://zaprazi.cz";
-const readyResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
+const readyResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness");
 assert.equal(readyResponse.status,200);
 const ready=await readyResponse.json();
 assert.equal(ready.release,EXPECTED_LIVE_RELEASE,"Live release differs from QA target");
@@ -53,10 +55,11 @@ try{
    await page.setRequestInterception(true);
    page.on("pageerror",e=>failures.push(scenario.key+": "+e.message));
    page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
     if(req.method()!=="GET"||!req.url().startsWith(origin+"/"))req.abort();
     else req.continue();
    });
-   const response=await page.goto(origin+scenario.path,{waitUntil:"networkidle2",timeout:35000});
+   const response=await guardedBrowserGoto503(page,origin+scenario.path,{waitUntil:"networkidle2",timeout:35000},async options=>await page.goto(origin+scenario.path,options));
    assert.equal(response?.status(),200);
    const id="#zp-"+scenario.key;
    const choose=async(name,value)=>{

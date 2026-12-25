@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only predeployment batch probe. It does NOT change WP or require
  * released theme 0.8.135: it applies the new PHP pure formatter offline and
@@ -7,7 +8,7 @@ import { spawnSync } from "node:child_process";
 import puppeteer from "puppeteer-core";
 const base="https://zaprazi.cz";
 const url=base+"/wp-json/wp/v2/posts?status=publish&per_page=100&page=1&_fields=id,slug,content";
-const response=await fetch(url,{signal:AbortSignal.timeout(30000)});
+const response=await advisorMonitorGet(url,{signal:AbortSignal.timeout(30000)});
 if(response.status!==200)throw new Error("Published source API failed: "+response.status);
 const list=await response.json();
 if(!Array.isArray(list))throw new Error("Malformed WP REST corpus");
@@ -16,11 +17,11 @@ if(list.length<80){
   // legacy cohort is intentionally gone. Confirm tombstone and modern site
   // health instead of expecting and reprocessing discarded technical posts.
   if(list.length>1)throw new Error("Unexpected legacy articles still public: "+list.length);
-  const old=await fetch(base+"/?p=6801",{signal:AbortSignal.timeout(25000),redirect:"follow"});
+  const old=await advisorMonitorGet(base+"/?p=6801",{signal:AbortSignal.timeout(25000),redirect:"follow"});
   if(old.status!==404&&old.status!==410)throw new Error("Old post 6801 unexpectedly accessible: "+old.status);
   const [r,p]=await Promise.all([
-    fetch(base+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(25000)}),
-    fetch(base+"/wp-json/wp/v2/pages?per_page=1",{signal:AbortSignal.timeout(25000)})
+    advisorMonitorGet(base+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(25000)}),
+    advisorMonitorGet(base+"/wp-json/wp/v2/pages?per_page=1",{signal:AbortSignal.timeout(25000)})
   ]);
   if(r.status!==200||p.status!==200)throw new Error("Modern site audit endpoint failure");
   const data=await r.json(),pageCount=Number(p.headers.get("x-wp-total"));
@@ -40,7 +41,7 @@ if(list.length<80){
   process.exit(0);
 }
 const chosen=list.filter(p=>p.id>0 && p.id%8===0 && typeof p.content?.rendered==="string");
-const special=await fetch(base+"/wp-json/wp/v2/posts/6801?_fields=id,slug,content",
+const special=await advisorMonitorGet(base+"/wp-json/wp/v2/posts/6801?_fields=id,slug,content",
   {signal:AbortSignal.timeout(25000)});
 if(special.status!==200)throw new Error("Known severe control 6801 unavailable");
 chosen.unshift(await special.json());

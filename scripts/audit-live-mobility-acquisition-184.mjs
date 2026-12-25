@@ -1,3 +1,4 @@
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Strict, read-only post-deploy acceptance for Mobility acquisition UX #541/#543/#545.
  * Never submits Advisor answers, clicks merchants or writes to WordPress.
@@ -344,7 +345,7 @@ export async function assertMobility185PrintAssetLoaded(html,fetcher=fetch,relea
 async function get(path){
   assert.ok(Object.values(paths).includes(path)||path==="/wp-json/zaprazi/v1/affiliate-readiness");
   const url=origin+path;
-  const response=await fetch(url,{redirect:"manual",
+  const response=await advisorMonitorGet(url,{redirect:"manual",
     headers:{Accept:path.startsWith("/wp-json/")?"application/json":"text/html"},
     signal:AbortSignal.timeout(25000)});
   assert.equal(response.status,200,"Public GET failed: "+path+" ("+response.status+")");

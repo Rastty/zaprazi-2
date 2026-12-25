@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 /**
  * Strict postdeploy 0.8.203 consent-only acquisition event acceptance.
  * Chrome blocks ALL external requests: not one GA/merchant tracking payload is
@@ -39,6 +40,7 @@ try{
       },consent);
       await page.setRequestInterception(true);
       page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
         let allowed=false;
         try{
           const u=new URL(request.url());
@@ -49,9 +51,9 @@ try{
         if(request.method()!=="GET")nonGet++;
         void (allowed?request.continue():request.abort("blockedbyclient")).catch(()=>{});
       });
-      const res=await page.goto(ORIGIN+"/co-zmerit-pred-vyberem-choditka/",{
+      const res=await guardedBrowserGoto503(page,ORIGIN+"/co-zmerit-pred-vyberem-choditka/",{
         waitUntil:"networkidle2",timeout:40000
-      });
+      },async options=>await page.goto(ORIGIN+"/co-zmerit-pred-vyberem-choditka/",options));
       assert.equal(res?.status(),200);
       const result=await page.evaluate(()=>{
         const release=document.querySelector('meta[name="zaprazi-release"]')?.content;
@@ -97,9 +99,9 @@ try{
         // Since the older 0.8.202-only checker is release-guarded, preserve
         // its real destination-anchor acceptance for the 0.8.203 release.
         for(const destination of DESTINATIONS){
-          const targetResponse=await page.goto(ORIGIN+destination.path,{
+          const targetResponse=await guardedBrowserGoto503(page,ORIGIN+destination.path,{
             waitUntil:"networkidle2",timeout:40000
-          });
+          },async options=>await page.goto(ORIGIN+destination.path,options));
           assert.equal(targetResponse?.status(),200,"Destination must return HTTP 200");
           const evidence=await page.evaluate(anchorId=>({
             release:document.querySelector('meta[name="zaprazi-release"]')?.content,

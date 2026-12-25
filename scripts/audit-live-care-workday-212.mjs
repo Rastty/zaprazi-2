@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * 0.8.212+ postdeploy acceptance of the existing care-service SEO guide.
  * Read-only Chrome, same-origin GETs, no merchant clicks, forms or user answers.
@@ -40,6 +42,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let allow=false;
       try{
         const target=new URL(request.url());
@@ -53,9 +56,9 @@ try{
     });
 
     async function visit(path){
-      const response=await page.goto(ORIGIN+path,{
+      const response=await guardedBrowserGoto503(page,ORIGIN+path,{
         waitUntil:"domcontentloaded",timeout:35000
-      });
+      },async options=>await page.goto(ORIGIN+path,options));
       assert.equal(response?.status(),200,"Care route must return HTTP 200: "+path);
       const result=await page.evaluate(()=>({
         path:location.pathname,
@@ -136,7 +139,7 @@ try{
 // materially changed canonical pages advertise their real update date in the
 // PUBLIC Yoast XML. This does not claim Google indexed or reranked either page.
 async function verifyPublicSitemapDates(){
-  const indexResponse=await fetch(ORIGIN+"/sitemap_index.xml",{redirect:"error"});
+  const indexResponse=await advisorMonitorGet(ORIGIN+"/sitemap_index.xml",{redirect:"error"});
   assert.equal(indexResponse.status,200,"Public sitemap index not available");
   const index=await indexResponse.text();
   const children=[...index.matchAll(/<loc>\s*https:\/\/zaprazi\.cz\/(page-sitemap\d*\.xml)\s*<\/loc>/gi)]
@@ -146,7 +149,7 @@ async function verifyPublicSitemapDates(){
     [carePath,0],[returnPath,0]
   ]);
   for(const child of children){
-    const response=await fetch(ORIGIN+"/"+child,{redirect:"error"});
+    const response=await advisorMonitorGet(ORIGIN+"/"+child,{redirect:"error"});
     assert.equal(response.status,200,"Page sitemap not available");
     const xml=await response.text();
     assert.match(xml,/<urlset\b/i,"Not a Yoast page URL set");

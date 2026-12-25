@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {recoverPublicGet503} from "./lib/public-origin-503.mjs";
 /**
  * Observe a manually deployed WordPress release and, only after strict public
  * integrity checks, request the existing full read-only Production Advisor QA.
@@ -51,6 +52,14 @@ function publicSummary(status,sourceRelease,liveRelease=null){
   return v;
 }
 
+class PublicProbeFailure extends Error {
+  constructor(url, reason) {
+    // Constructed only after getPublic's exact URL allowlist. Neither a server
+    // response URL nor an underlying exception can enter this diagnostic.
+    super("Public probe failed for "+url.slice(ORIGIN.length)+": "+reason);
+  }
+}
+
 async function getPublic(url,accept,fetchImpl){
   if(url!==READINESS&&url!==ORIGIN+INSURANCE_PATH&&url!==ORIGIN+WALKER_HUB_PATH&&
     url!==ORIGIN+INDOOR_WALKER_PATH&&url!==ORIGIN+CHAIR_PATH&&
@@ -58,13 +67,25 @@ async function getPublic(url,accept,fetchImpl){
     url!==ORIGIN+TRANSPORT_PATH&&url!==ORIGIN+STAIRS_PATH&&
     !RELEASE_CHECK_PATHS.some(path=>url===ORIGIN+path))
     throw new Error("Unexpected public probe URL");
-  const response=await fetchImpl(url,{
-    method:"GET",redirect:"error",cache:"no-store",
-    headers:{Accept:accept,"Cache-Control":"no-cache"},
-    signal:AbortSignal.timeout(20000)
-  });
-  if(response?.status!==200||response.url&&response.url!==url)
-    throw new Error("Public probe failed");
+  let response;
+  try {
+    const init={
+      method:"GET",redirect:"error",cache:"no-store",
+      headers:{Accept:accept,"Cache-Control":"no-cache","User-Agent":"zaprazimonitor/1.0"},
+      signal:AbortSignal.timeout(20000)
+    };
+    const first=await fetchImpl(url,init);
+    response=await recoverPublicGet503(first,url,init,fetchImpl);
+  } catch {
+    throw new PublicProbeFailure(url,"transport or refused redirect");
+  }
+  if(response?.status!==200){
+    const status=response?.status;
+    const validStatus=Number.isInteger(status)&&status>=100&&status<=599;
+    throw new PublicProbeFailure(url,validStatus?"HTTP "+status:"invalid HTTP response");
+  }
+  if(response.url&&response.url!==url)
+    throw new PublicProbeFailure(url,"unexpected response URL");
   return response;
 }
 
@@ -483,9 +504,12 @@ export async function main(){
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){
-  main().catch(()=>{
-    // Generic error only: no API payload or secret ever enters Actions logs.
-    process.stderr.write("ZP_DEPLOY_MONITOR_FAILED: read-only verification or guarded QA request failed.\n");
+  main().catch((error)=>{
+    // Only the allowlisted public probe path and fixed reason may appear.
+    // Keep unexpected and GitHub API errors generic.
+    const detail=error instanceof PublicProbeFailure ? error.message :
+      "read-only verification or guarded QA request failed.";
+    process.stderr.write("ZP_DEPLOY_MONITOR_FAILED: "+detail+"\n");
     process.exitCode=1;
   });
 }

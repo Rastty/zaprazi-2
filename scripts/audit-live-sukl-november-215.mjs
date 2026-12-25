@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 /**
  * 0.8.215 exact-live SÚKL 5005963 November 2026 acceptance.
  * Browser is a same-origin GET-only witness; never click offers,
@@ -44,6 +45,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
       let allowed=false;
       try{
         const u=new URL(req.url());
@@ -52,7 +54,7 @@ try{
       }catch{}
       void(allowed?req.continue():req.abort("blockedbyclient")).catch(()=>{});
     });
-    const res=await page.goto(ORIGIN+PATH,{waitUntil:"domcontentloaded",timeout:35000});
+    const res=await guardedBrowserGoto503(page,ORIGIN+PATH,{waitUntil:"domcontentloaded",timeout:35000},async options=>await page.goto(ORIGIN+PATH,options));
     assert.equal(res?.status(),200);
     const observed=await page.evaluate(()=>{
       const summary=[...document.querySelectorAll(".zp-resource-summary .zp-card")].find(x=>x.textContent?.includes("Ověřený příklad"));

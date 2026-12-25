@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only, postdeploy browser contract for the specific night WC problem.
  * Must not create analytic events, submit advisor answers or follow a merchant.
@@ -14,7 +16,7 @@ const riserTarget=origin+riser+"#poradce-nastavec-wc";
 const supportTarget=origin+support+"#poradce-opora-wc";
 const fallback=origin+"/koupelna-a-wc/";
 const expectedHome=origin+night;
-const response=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(30000)});
+const response=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{signal:AbortSignal.timeout(30000)});
 assert.equal(response.status,200,"Release readiness endpoint unavailable");
 const ready=await response.json();
 assert.equal(ready.release,expectedVersion,"Version not yet deployed");
@@ -27,8 +29,11 @@ async function openPage(path){
   const page=await browser.newPage();
   await page.setJavaScriptEnabled(false);
   await page.setRequestInterception(true);
-  page.on("request",req=>req.isNavigationRequest()&&req.url()===origin+path?req.continue():req.abort());
-  const r=await page.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+  page.on("request",req=>{
+    if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
+    return req.isNavigationRequest()&&req.url()===origin+path?req.continue():req.abort();
+  });
+  const r=await guardedBrowserGoto503(page,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+path,options));
   assert.equal(r?.status(),200,"HTTP failure: "+path);
   const data=await page.evaluate(()=>({
     release:document.querySelector('meta[name="zaprazi-release"]')?.content,

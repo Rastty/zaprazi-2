@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-source 0.8.191 postdeploy Chrome acceptance: indoor walker to threshold guide.
  * Read-only: no form submissions, merchant clicks, analytics or answer payloads.
@@ -18,7 +20,7 @@ assert.equal(EXPECTED_LIVE_RELEASE, "0.8.191");
 const origin = "https://zaprazi.cz";
 const target = origin + "/prahy-pro-choditko-a-vozik/#mereni-prahu";
 const readinessUrl = origin + "/wp-json/zaprazi/v1/affiliate-readiness";
-const response = await fetch(readinessUrl, {
+const response = await advisorMonitorGet(readinessUrl, {
   redirect: "error",
   headers: { Accept: "application/json" },
   signal: AbortSignal.timeout(25000)
@@ -41,6 +43,7 @@ try {
   await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 1 });
   await page.setRequestInterception(true);
   page.on("request", request => {
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
     // Only public same-origin GET: no trackers, posts or merchant destinations.
     if (request.method() !== "GET" || new URL(request.url()).origin !== origin) {
       return request.abort();
@@ -48,9 +51,9 @@ try {
     return request.continue();
   });
 
-  const fromResponse = await page.goto(origin + "/choditko-do-bytu-pro-seniory/", {
+  const fromResponse = await guardedBrowserGoto503(page,origin + "/choditko-do-bytu-pro-seniory/",{
     waitUntil: "domcontentloaded", timeout: 30000
-  });
+  },async options=>await page.goto(origin + "/choditko-do-bytu-pro-seniory/",options));
   assert.equal(fromResponse.status(), 200, "Indoor walker article unavailable");
   const from = await page.evaluate(expected => {
     const section = document.getElementById("zp-pruchod-choditko-byt");

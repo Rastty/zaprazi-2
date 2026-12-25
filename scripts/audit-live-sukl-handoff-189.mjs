@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only Chrome acceptance for the 0.8.189 monthly SÚKL source handoff.
  * No Advisor answers, form submissions, merchant clicks, login, or WP writes.
@@ -14,7 +16,7 @@ if(SOURCE_THEME_RELEASE!=="0.8.189"){
 }
 assert.equal(EXPECTED_LIVE_RELEASE,SOURCE_THEME_RELEASE);
 const origin="https://zaprazi.cz";
-const readinessResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const readinessResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   redirect:"error",signal:AbortSignal.timeout(25000)
 });
 assert.equal(readinessResponse.status,200,"Readiness API must respond HTTP 200");
@@ -34,12 +36,13 @@ try {
   await page.setViewport({width:390,height:844,deviceScaleFactor:1});
   await page.setRequestInterception(true);
   page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
     if(req.method()!=="GET"){writes++;return req.abort();}
     req.continue();
   });
-  const response=await page.goto(origin+"/choditko-na-pojistovnu/",{
+  const response=await guardedBrowserGoto503(page,origin+"/choditko-na-pojistovnu/",{
     waitUntil:"domcontentloaded",timeout:30000
-  });
+  },async options=>await page.goto(origin+"/choditko-na-pojistovnu/",options));
   assert.equal(response.status(),200);
   const snapshot=await page.evaluate(()=>{
     const official="https://eud.sukl.gov.cz/pub/deska/40000001/athena/26V01973@SUKLAA";

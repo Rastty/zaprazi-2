@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Production browser acceptance for 0.8.146–0.8.148 search rescue.
  * Read-only GET; no form submission, merchant navigation or health answers.
@@ -64,7 +66,7 @@ const checks=[
   ]},
   {query:"fotovoltaika",links:[],expectNoLegacy:true}
 ];
-const readinessResponse=await fetch(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
+const readinessResponse=await advisorMonitorGet(origin+"/wp-json/zaprazi/v1/affiliate-readiness",{
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(30000)});
 assert.equal(readinessResponse.status,200,"Production readiness endpoint unavailable");
 const readiness=await readinessResponse.json();
@@ -83,6 +85,7 @@ try{
     const methods=[],errors=[];
     await page.setRequestInterception(true);
     page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
       methods.push(req.method());
       if(req.method()==="GET"&&req.url().startsWith(origin+"/")) req.continue();
       else req.abort();
@@ -92,7 +95,7 @@ try{
       // Browser/URLSearchParams produces correctly encoded Czech multiword input.
       const url=new URL(origin+"/");
       url.searchParams.set("s",check.query);
-      const response=await page.goto(url.href,{waitUntil:"domcontentloaded",timeout:30000});
+      const response=await guardedBrowserGoto503(page,url.href,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(url.href,options));
       assert.equal(response?.status(),200,"Search endpoint failed for "+check.query);
       const data=await page.evaluate(()=>{
         const main=document.querySelector("main");

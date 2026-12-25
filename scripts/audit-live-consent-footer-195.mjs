@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-release read-only live Chrome acceptance for moving the optional
  * consent adapter from <head> to wp_footer() in 0.8.195.
@@ -22,7 +24,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,"0.8.195");
 
 const origin="https://zaprazi.cz";
 const readinessUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const fetched=await fetch(readinessUrl,{redirect:"error",
+const fetched=await advisorMonitorGet(readinessUrl,{redirect:"error",
   headers:{Accept:"application/json"},signal:AbortSignal.timeout(20000)});
 assert.equal(fetched.status,200,"Readiness JSON unavailable");
 assert.equal(fetched.url,readinessUrl,"Redirected readiness");
@@ -44,6 +46,7 @@ try{
     await page.setDefaultTimeout(18000);
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       const url=request.url();
       let allowed=false;
       try{
@@ -61,8 +64,7 @@ try{
       if(request.method()!=="GET")postRequests++;
       (allowed?request.continue():request.abort("blockedbyclient")).catch(()=>{});
     });
-    const response=await page.goto(origin+"/choditka-pro-seniory/",
-      {waitUntil:"domcontentloaded",timeout:30000});
+    const response=await guardedBrowserGoto503(page,origin+"/choditka-pro-seniory/",{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+"/choditka-pro-seniory/",options));
     assert.equal(response?.status(),200);
     assert.equal(page.url(),origin+"/choditka-pro-seniory/");
 

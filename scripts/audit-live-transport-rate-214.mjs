@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 /**
  * Exact-source read-only postdeploy acceptance for the VZP 2026
  * private-vehicle travel rate and medical transport answer.
@@ -44,6 +45,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
       let allowed=false;
       try{
         const u=new URL(req.url());
@@ -52,7 +54,7 @@ try{
       }catch{}
       void(allowed?req.continue():req.abort("blockedbyclient")).catch(()=>{});
     });
-    const response=await page.goto(ORIGIN+PATH,{waitUntil:"domcontentloaded",timeout:35000});
+    const response=await guardedBrowserGoto503(page,ORIGIN+PATH,{waitUntil:"domcontentloaded",timeout:35000},async options=>await page.goto(ORIGIN+PATH,options));
     assert.equal(response?.status(),200,"Transport guide must be public HTTP 200");
     const view=await page.evaluate(()=>{
       const hero=document.querySelector("main .zp-hero");

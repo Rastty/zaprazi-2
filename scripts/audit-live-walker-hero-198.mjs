@@ -1,3 +1,5 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * 0.8.198 strict read-only production Chrome test for the walker hub's
  * two direct first-screen journeys. No form submission or merchant visits.
@@ -19,7 +21,7 @@ assert.equal(EXPECTED_LIVE_RELEASE,"0.8.198","Exact source/live QA required");
 
 const origin="https://zaprazi.cz";
 const readinessUrl=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
-const readinessResponse=await fetch(readinessUrl,{
+const readinessResponse=await advisorMonitorGet(readinessUrl,{
   redirect:"error",headers:{Accept:"application/json"},signal:AbortSignal.timeout(20000)
 });
 assert.equal(readinessResponse.status,200,"Release readiness endpoint unavailable");
@@ -45,6 +47,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let allowed=false;
       try{
         const url=new URL(request.url());
@@ -58,9 +61,9 @@ try{
     });
 
     for(const {href,section} of paths){
-      const response=await page.goto(origin+"/choditka-pro-seniory/",{
+      const response=await guardedBrowserGoto503(page,origin+"/choditka-pro-seniory/",{
         waitUntil:"domcontentloaded",timeout:30000
-      });
+      },async options=>await page.goto(origin+"/choditka-pro-seniory/",options));
       assert.equal(response?.status(),200);
       const hero=await page.evaluate(()=>{
         const root=document.querySelector("main .zp-hero");

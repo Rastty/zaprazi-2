@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 /**
  * Postdeploy, read-only Chrome acceptance of the practical acquisition
  * pathways after seven walker measurements. Never follows merchant or
@@ -37,6 +38,7 @@ try{
     page.setDefaultTimeout(15000);
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let safe=false;
       try{
         const u=new URL(request.url());
@@ -48,7 +50,7 @@ try{
       void (safe?request.continue():request.abort("blockedbyclient")).catch(()=>{});
     });
     const load=async path=>{
-      const response=await page.goto(ORIGIN+path,{waitUntil:"networkidle2",timeout:40000});
+      const response=await guardedBrowserGoto503(page,ORIGIN+path,{waitUntil:"networkidle2",timeout:40000},async options=>await page.goto(ORIGIN+path,options));
       assert.equal(response?.status(),200,"Decision page should return HTTP 200");
       const meta=await page.evaluate(()=>({
         release:document.querySelector('meta[name="zaprazi-release"]')?.content,

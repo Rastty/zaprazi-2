@@ -5,13 +5,14 @@
  */
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";
+import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";
 import {verifyChairMobilityHandoff} from "./auto-postdeploy-qa.mjs";
 
 const URL="https://zaprazi.cz/vstavani-z-kresla-pro-seniora/";
 const versions=version=>String(version).split(".").map(Number);
 
-export async function auditLiveChairHandoff(fetchImpl=fetch,expected=SOURCE_THEME_RELEASE){
+export async function auditLiveChairHandoff(fetchImpl=advisorMonitorGet,expected=SOURCE_THEME_RELEASE){
   if(!/^\d+\.\d+\.\d+$/.test(expected))
     throw new Error("Invalid source release");
   const [major,minor,patch]=versions(expected);

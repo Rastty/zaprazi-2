@@ -7,7 +7,6 @@ import { auditPublicSitemap, requiredDecisionPaths } from "../scripts/audit-publ
 
 const base = process.env.ZP_LIVE_ORIGIN || "https://zaprazi.cz";
 const publicFetch=base==="https://zaprazi.cz"?advisorMonitorGet:fetch;
-const iconFetch=base==="https://zaprazi.cz"?createAdvisorMonitorGet({favicon:true}):fetch;
 const sourceRelease = readFileSync(new URL("../style.css", import.meta.url), "utf8").match(/^Version:\s*([\d.]+)\s*$/m)?.[1];
 const requiredVersion = process.env.ZP_RELEASE || sourceRelease;
 assert.ok(requiredVersion, "Release missing in theme style.css");
@@ -262,7 +261,7 @@ try {
         assert.ok(!/cropped-fl1|\/2016\/04\//i.test(url.pathname),
           "Legacy 2016 favicon must not override new brand");
       }
-      const iconResponse = await iconFetch(brand.icons[0].href);
+      const iconResponse = await fetch(brand.icons[0].href);
       assert.equal(iconResponse.status, 200, "WordPress favicon media is not publicly accessible");
       assert.match(iconResponse.headers.get("content-type") || "", /image\/png/,
         "Favicon media should be delivered as PNG");

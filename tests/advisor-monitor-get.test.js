@@ -67,24 +67,28 @@ test("manual and error redirect modes stay non-following; 401/429 never retry",a
   assert.equal((await f.get(ready,{redirect:"manual"})).status,429);
   assert.deepEqual(f.calls.map(x=>x.init.redirect),["manual","error","manual"]);
 });
-test("allow only separately source-scoped material pages, sitemap leaves and brand PNG",async()=>{
+test("allow only separately source-scoped material pages and sitemap leaves; all media stays outside monitor identity",async()=>{
   const calls=[];
-  const get=createAdvisorMonitorGet({extraPaths:["/material-guide/","/wp-admin/","/go/"],xmlLeaf:true,favicon:true,
+  const get=createAdvisorMonitorGet({extraPaths:["/material-guide/","/wp-admin/","/go/"],xmlLeaf:true,
     fetcher:async(url)=>{calls.push(url);return {url,status:200};}});
-  for(const path of ["/material-guide/","/post-sitemap3.xml","/wp-content/uploads/2026/10/cropped-zaprazi-site-icon-512-32x32.png"])
+  for(const path of ["/material-guide/","/post-sitemap3.xml"])
     await get(origin+path);
   for(const path of ["/wp-admin/","/go/","/other-guide/","/wp-config.xml",
-     "/wp-content/uploads/2026/10/private.png","/material-guide/?private=x", "/post-sitemap3.xml?private=x"])
+     "/wp-content/uploads/2026/10/private.png","/wp-content/uploads/2026/10/Zaprazi-2.0-%E2%80%94-ikona-webu-512-px-340x340.png","/wp-content/uploads/2026/10/cropped-zaprazi-site-icon-512-32x32.png","/material-guide/?private=x", "/post-sitemap3.xml?private=x"])
     await assert.rejects(get(origin+path),/MONITOR_/);
-  assert.equal(calls.length,3);
+  assert.equal(calls.length,2);
 });
 test("all approved direct source readers use the scoped helper, no browser/merchant interception added",()=>{
   const files=["scripts/audit-live-basic-consent-236.mjs","scripts/audit-live-bed-cost.mjs","scripts/audit-live-night-wc-navigation.mjs","scripts/audit-live-search-guidance.mjs","scripts/audit-live-problem-guides.mjs","scripts/audit-live-care-workday-212.mjs","scripts/audit-live-rollator-doorway-213.mjs","scripts/audit-live-schema-material-dates-216.mjs","scripts/audit-live-walker-hub.mjs","scripts/audit-live-wheelchair-doorway.mjs","scripts/audit-live-bathroom-measurements.mjs","scripts/audit-live-bathroom-result-handoff.mjs","scripts/audit-live-result-measurement-tab.mjs","scripts/audit-live-reimbursement-tab.mjs","scripts/audit-live-bathroom-product-provenance.mjs","scripts/audit-live-mobility-acquisition-184.mjs","scripts/audit-live-mobility-direct-entry-193.mjs","scripts/audit-live-mobility-hub-194.mjs","scripts/audit-live-consent-footer-195.mjs","scripts/audit-live-insurance-model-identity-196.mjs","scripts/audit-live-walker-safety-197.mjs","scripts/audit-live-walker-hero-198.mjs","scripts/audit-live-insurance-first-199.mjs","scripts/audit-live-mobility-guide-handoff-200.mjs","scripts/audit-live-mobility-first-action-187.mjs","scripts/audit-live-editorial-advisor-funnel-188.mjs","scripts/audit-live-sukl-handoff-189.mjs","scripts/audit-live-indoor-walker-doorway-190.mjs","scripts/audit-live-indoor-walker-threshold-191.mjs","scripts/audit-legacy-cohort-preflight.mjs","tests/production-advisor-smoke.mjs","scripts/audit-live-chair-handoff-245.mjs","scripts/audit-live-transport-mobility-248.mjs"];
   for(const path of files){
     const s=readFileSync(new URL("../"+path,import.meta.url),"utf8");
     assert.match(s,/advisor-monitor-get\.mjs/,path);
-    assert.doesNotMatch(s,/\bfetch\s*\(/,path);
-    assert.match(s,/\b(?:advisorMonitorGet|schemaMonitorGet|publicFetch|iconFetch)\b/,path);
+    const direct=[...s.matchAll(/\bfetch\s*\(/g)];
+    if(path==="tests/production-advisor-smoke.mjs"){
+      assert.equal(direct.length,1,"existing public favicon GET must stay unchanged, not get monitor identity");
+      assert.match(s,/const iconResponse = await fetch\(brand\.icons\[0\]\.href\);/);
+    }else assert.equal(direct.length,0,path);
+    assert.match(s,/\b(?:advisorMonitorGet|schemaMonitorGet|publicFetch)\b/,path);
     assert.doesNotMatch(s,/setUserAgent\(|setExtraHTTPHeaders\(/,path);
   }
   const legacy=readFileSync(new URL("../scripts/audit-legacy-cohort-preflight.mjs",import.meta.url),"utf8");

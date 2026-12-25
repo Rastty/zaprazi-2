@@ -25,7 +25,7 @@ const reviewedRedirects=new Map([
   ["/?p=6801","/efektivni-solarni-system-minimalizace-ztrat-prenosu/"],
   ["/wp-sitemap.xml","/sitemap_index.xml"]
 ]);
-function route(input, extraPaths, xmlLeaf, favicon){
+function route(input, extraPaths, xmlLeaf){
   let u;
   try { u=new URL(input); } catch { throw Error("MONITOR_INVALID_URL"); }
   if(typeof input!=="string"||u.origin!==ORIGIN||u.username||u.password||u.hash||
@@ -36,13 +36,12 @@ function route(input, extraPaths, xmlLeaf, favicon){
     !/^\/(?:wp-admin|wp-login|wp-json|wp-content|go|out|click|redirect|affiliate)(?:[-/]|$)/.test(u.pathname);
   const sitemap=!u.search&&( /^\/page-sitemap\d*\.xml$/.test(u.pathname)||
     (xmlLeaf&&/^\/[a-z0-9_-]+-sitemap\d*\.xml$/i.test(u.pathname)));
-  const icon=favicon&&!u.search&&/^\/wp-content\/uploads\/\d{4}\/\d{2}\/(?:cropped-)?zaprazi-site-icon(?:-[a-z0-9-]+)?\.png$/i.test(u.pathname);
-  if(!fixedRoutes.has(path)&&!extra&&!sitemap&&!icon)throw Error("MONITOR_UNAUTHORIZED_PATH");
+  if(!fixedRoutes.has(path)&&!extra&&!sitemap)throw Error("MONITOR_UNAUTHORIZED_PATH");
   return {u,path};
 }
-export function createAdvisorMonitorGet({fetcher=globalThis.fetch,extraPaths=[],xmlLeaf=false,favicon=false}={}){
+export function createAdvisorMonitorGet({fetcher=globalThis.fetch,extraPaths=[],xmlLeaf=false}={}){
   return async function advisorMonitorGet(input,options={}){
-    const target=route(input,extraPaths,xmlLeaf,favicon);
+    const target=route(input,extraPaths,xmlLeaf);
     if((options.method&&options.method!=="GET")||options.body!=null||
        (options.credentials&&options.credentials!=="omit"))
       throw Error("MONITOR_READONLY_REQUIRED");
@@ -66,7 +65,7 @@ export function createAdvisorMonitorGet({fetcher=globalThis.fetch,extraPaths=[],
     try{next=new URL(first.headers.get("location")??"",target.u.href).href;}
     catch{throw Error("MONITOR_UNAPPROVED_REDIRECT")}
     if(!expected||next!==ORIGIN+expected)throw Error("MONITOR_UNAPPROVED_REDIRECT");
-    const second=await fetcher(route(next,extraPaths,xmlLeaf,favicon).u.href,init);
+    const second=await fetcher(route(next,extraPaths,xmlLeaf).u.href,init);
     if((second.url&&second.url!==next)||[301,302,303,307,308].includes(second.status))
       throw Error("MONITOR_UNAPPROVED_REDIRECT");
     return second;

@@ -63,6 +63,8 @@ test("0.8.199 must serve five coherent pages including its real ePoukaz answer b
     origin+"/choditko-na-pojistovnu/",readinessUrl
   ]);
   assert.ok(called.every(c=>c.options.method==="GET"&&c.options.redirect==="error"));
+  assert.ok(called.every(c=>c.options.headers["User-Agent"]==="zaprazimonitor/1.0"));
+  assert.ok(called.every(c=>Object.keys(c.options.headers).sort().join(",")==="Accept,Cache-Control,User-Agent"));
   assert.ok(called.every(c=>!c.url.includes("?")));
   assert.ok(called.every(c=>c.url.startsWith(origin)));
 });
@@ -188,6 +190,7 @@ test("dispatch checks current main SHA and prior workflow_dispatch runs; never w
     urls.push(url);
     assert.ok(url.startsWith(api+"/"));
     assert.ok(opts.headers.Authorization.startsWith("Bearer "));
+    assert.notEqual(opts.headers["User-Agent"],"zaprazimonitor/1.0","Never attach monitor identity to authenticated GitHub API calls");
     if(opts.method==="POST")body.push(JSON.parse(opts.body));
     if(url.endsWith("/git/ref/heads/main"))return {
       status:200,json:async()=>({object:{sha}})};

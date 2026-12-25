@@ -81,6 +81,8 @@ test("preflight retries a transport exception then checks the full exact release
     assert.equal(options.method,"GET");
     assert.equal(options.redirect,"error");
     assert.equal(options.cache,"no-store");
+    assert.equal(options.headers["User-Agent"],"zaprazimonitor/1.0");
+    assert.deepEqual(Object.keys(options.headers).sort(),["Accept","Cache-Control","User-Agent"]);
     assert.equal(new URL(url).origin,"https://zaprazi.cz");
     if(requests===1)throw new TypeError("transient network failure");
     if(url.endsWith("/affiliate-readiness"))

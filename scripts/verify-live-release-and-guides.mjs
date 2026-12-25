@@ -60,6 +60,16 @@ function sanitizeSourceUrl(raw) {
   assert.equal(u.username, "");
   assert.equal(u.password, "");
   assert.equal(u.port, "");
+  assert.equal(u.hash, "", "Only allow fixed public monitor paths");
+  const fixedPaths = [
+    "/", "/wp-json/zaprazi/v1/affiliate-readiness", "/choditko-do-bytu-pro-seniory/",
+    ...liveGuideCases.map(entry => entry.path), ...liveEditorialSeoCases.map(entry => entry.path)
+  ];
+  const fixedSearchUrls = [
+    ...liveSearchCases.map(entry => entry.term), "fotovoltaika", "malo pije cerpadlo"
+  ].map(searchUrl);
+  assert.ok((u.href === origin + u.pathname && fixedPaths.includes(u.pathname)) ||
+    fixedSearchUrls.includes(u.href), "Only allow fixed public monitor paths and synthetic search queries");
   return u.href;
 }
 /**
@@ -76,7 +86,7 @@ export async function getPage(url, {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const response = await fetcher(safe, {
-        redirect: "manual", headers: { Accept: "text/html,application/json" },
+        method: "GET", redirect: "manual", headers: { Accept: "text/html,application/json", "User-Agent": "zaprazimonitor/1.0" },
         signal: AbortSignal.timeout(25000)
       });
       assert.equal(response.status, 200, "GET failed for "+safe+" ("+response.status+")");
@@ -126,6 +136,19 @@ export const liveEditorialSeoCases = Object.freeze([
   {path:"/prispevek-na-peci-pro-seniora/", intent:/sociální šetření/i},
   {path:"/jak-vybrat-pecovatelskou-sluzbu/", intent:/registr MPSV/i}
 ]);
+
+// The authorized monitor identity is restricted to this existing fixed public guide sample.
+const liveGuideCases = Object.freeze([
+    {path:"/senior-nemuze-vstat-z-postele/",anchor:"presun-z-postele-na-vozik",phrase:"Nezvládám zvedání seniora"},
+    {path:"/navrat-z-nemocnice/",anchor:"domaci-zdravotni-pece-nebo-pecovatelska-sluzba",phrase:"Terénní pečovatelská služba"},
+    {path:"/jak-vybrat-pecovatelskou-sluzbu/",anchor:"vyber-pecovatelske-sluzby-kroky",phrase:"Sedm kroků k reálně dostupné a vhodné pomoci doma"},
+    {path:"/choditka-pro-seniory/",anchor:"hul-nebo-choditko",phrase:"Francouzská berle"},
+    {path:"/senior-odmita-choditko/",anchor:"proc-senior-odmita",phrase:"Čtyři možné důvody"},
+    {path:"/senior-odmita-koupani/",anchor:"vyber-hygieny-bez-sprchy",phrase:"Čtyři časté překážky"},
+    {path:"/senior-malo-pije/",anchor:"varovne-priznaky-malo-pije",phrase:"Kdy není správné zkoušet"},
+    {path:"/senior-doma-sam-sos-pomoc/",anchor:"jak-funguje-pomoc-sos",phrase:"Tlačítko je jen začátek"}
+  ]);
+
 function htmlAttribute(tag, name) {
   const attributes = [...String(tag).matchAll(/\b([a-z-]+)\s*=\s*(["'])(.*?)\2/gi)];
   return attributes.find(match => match[1].toLowerCase() === name)?.[3] ?? null;
@@ -215,18 +238,8 @@ export async function verifyLiveReleaseAndGuides() {
   if(major>0||minor>8||minor===8&&patch>=249) {
     report.home_advisor_entry=assertLiveHomeAdvisorEntry(await getText(origin+"/"),readiness.expected);
   }
-  const guides = [
-    {path:"/senior-nemuze-vstat-z-postele/",anchor:"presun-z-postele-na-vozik",phrase:"Nezvládám zvedání seniora"},
-    {path:"/navrat-z-nemocnice/",anchor:"domaci-zdravotni-pece-nebo-pecovatelska-sluzba",phrase:"Terénní pečovatelská služba"},
-    {path:"/jak-vybrat-pecovatelskou-sluzbu/",anchor:"vyber-pecovatelske-sluzby-kroky",phrase:"Sedm kroků k reálně dostupné a vhodné pomoci doma"},
-    {path:"/choditka-pro-seniory/",anchor:"hul-nebo-choditko",phrase:"Francouzská berle"},
-    {path:"/senior-odmita-choditko/",anchor:"proc-senior-odmita",phrase:"Čtyři možné důvody"},
-    {path:"/senior-odmita-koupani/",anchor:"vyber-hygieny-bez-sprchy",phrase:"Čtyři časté překážky"},
-    {path:"/senior-malo-pije/",anchor:"varovne-priznaky-malo-pije",phrase:"Kdy není správné zkoušet"},
-    {path:"/senior-doma-sam-sos-pomoc/",anchor:"jak-funguje-pomoc-sos",phrase:"Tlačítko je jen začátek"}
-  ];
   const pageReports=[];
-  for (const guide of guides) {
+  for (const guide of liveGuideCases) {
     const html = await getText(origin+guide.path);
     assert.ok(isExactAnchor(html,guide.anchor), "Missing content anchor "+guide.path+"#"+guide.anchor);
     assert.ok(html.includes(guide.phrase), "Missing live useful content on "+guide.path);

@@ -2,7 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import {isExactAnchor,checkReadiness,requireAcceptedRelease,assertGuidance,assertPrimaryGuidance,assertNoGuidance,liveSearchCases,assertLiveEditorialSeo,liveEditorialSeoCases,getPage,assertLiveHomeAdvisorEntry} from "../scripts/verify-live-release-and-guides.mjs";
+import {isExactAnchor,checkReadiness,requireAcceptedRelease,assertGuidance,assertPrimaryGuidance,assertNoGuidance,liveSearchCases,assertLiveEditorialSeo,liveEditorialSeoCases,getPage,assertLiveHomeAdvisorEntry,verifyLiveReleaseAndGuides} from "../scripts/verify-live-release-and-guides.mjs";
+import {SOURCE_THEME_RELEASE} from "../scripts/lib/live-release.mjs";
 const ready={release:"0.8.182",integrity:"ok",configured_total:25,slot_total:25};
 
 test("production readback retries only transient network errors without changing its exact-host and no-redirect contract", async()=>{
@@ -13,6 +14,9 @@ test("production readback retries only transient network errors without changing
    calls++;
    assert.equal(requested,url);
    assert.equal(options.redirect,"manual");
+   assert.equal(options.method,"GET");
+   assert.equal(options.headers["User-Agent"],"zaprazimonitor/1.0");
+   assert.deepEqual(Object.keys(options.headers).sort(),["Accept","User-Agent"]);
    assert.equal(options.headers.Accept,"text/html,application/json");
    assert.ok(options.signal instanceof AbortSignal);
    if(calls<3)throw new TypeError("temporary network interruption");
@@ -33,6 +37,15 @@ test("production readback fails closed on unsafe hosts, HTTP errors, bad payload
  const fetcher=async()=>{calls++;return response(302);};
  await assert.rejects(getPage("https://other.example/page",{fetcher,wait:async()=>{}}),/Only allow same-origin/);
  assert.equal(calls,0,"A foreign host must not be contacted");
+ for (const unsafeUrl of [
+   "http://zaprazi.cz/", "https://zaprazi.cz.evil.example/", "https://www.zaprazi.cz/",
+   "https://user:pass@zaprazi.cz/", "https://zaprazi.cz:444/",
+   "https://zaprazi.cz/wp-login.php", "https://zaprazi.cz/wp-admin/",
+   "https://zaprazi.cz/wp-json/wp/v2/users", "https://zaprazi.cz/wp-json/zaprazi/v1/affiliate-readiness?context=edit",
+   "https://zaprazi.cz/senior-nemuze-vstat-z-postele/#private",
+   "https://zaprazi.cz/?s=unknown+visitor+term", "https://zaprazi.cz/?s=fotovoltaika&private=1"
+ ]) await assert.rejects(getPage(unsafeUrl,{fetcher,wait:async()=>{}}));
+ assert.equal(calls,0,"Unauthorized requests must never receive the monitor identity");
  await assert.rejects(getPage(url,{fetcher,wait:async()=>{}}),/GET failed/);
  assert.equal(calls,1,"A redirect is not a transient failure");
  await assert.rejects(getPage(url,{fetcher:async()=>{calls++;return response(200,"");},wait:async()=>{}}),/Unexpected payload size/);
@@ -156,4 +169,49 @@ test("0.8.249 live homepage must prove exact version, three safe actions and the
   valid.replace('<a href="https://zaprazi.cz/navrat-z-nemocnice/">Návrat</a>','<a href="https://zaprazi.cz/navrat-z-nemocnice/" rel="sponsored">Návrat</a>'),
   valid.replace('</a></div></section>','</a><a href="#co-resite">Fourth</a></div></section>')
  ]) assert.throws(()=>assertLiveHomeAdvisorEntry(bad,"0.8.249"));
+});
+
+test("native acceptance uses the WEDOS monitor identity for both historically rejected paths without retrying HTTP 401",async t=>{
+  const origin="https://zaprazi.cz",release=SOURCE_THEME_RELEASE;
+  const readiness=origin+"/wp-json/zaprazi/v1/affiliate-readiness";
+  const guide=origin+"/senior-nemuze-vstat-z-postele/";
+  const homepage='<html><head><meta name="zaprazi-release" content="'+release+'"><meta name="zaprazi-integrity" content="ok"></head><body>'+
+    '<section class="zp-hero zp-home-hero"><div class="zp-hero-actions">'+
+    '<a href="https://zaprazi.cz/senior-spadl-doma/#prvni-krok-pad">Pád</a>'+
+    '<a href="https://zaprazi.cz/navrat-z-nemocnice/">Návrat</a>'+
+    '<a class="zp-text-link" data-zp-journey="advisor" href="#poradce">Poradce</a></div></section>'+
+    '<section id="co-resite"></section><section id="poradce" tabindex="-1"><div id="zp-mobility-advisor"></div></section></body></html>';
+  let requests=[],blocked;
+  t.mock.method(globalThis,"fetch",async(url,options)=>{
+    requests.push(url);
+    assert.equal(options.method,"GET");
+    assert.equal(options.redirect,"manual");
+    assert.equal(options.headers["User-Agent"],"zaprazimonitor/1.0");
+    assert.deepEqual(Object.keys(options.headers).sort(),["Accept","User-Agent"]);
+    if(url===blocked)return {status:401,text(){assert.fail("blocked body must not be read");}};
+    if(url===readiness)return new Response(JSON.stringify({...ready,release}),{status:200});
+    if(url===origin+"/")return new Response(homepage,{status:200});
+    assert.fail("Unexpected fixture request");
+  });
+  for (const [url,expected] of [
+    [origin+"/",[readiness,origin+"/"]],
+    [guide,[readiness,origin+"/",guide]]
+  ]) {
+    blocked=url;requests=[];
+    await assert.rejects(verifyLiveReleaseAndGuides(),/GET failed .*\(401\)/);
+    assert.deepEqual(requests,expected,"Only one request must reach the rejected public URL");
+  }
+});
+
+test("exact existing synthetic public search requests retain the monitor identity",async()=>{
+  for(const term of [...liveSearchCases.map(x=>x.term),"fotovoltaika","malo pije cerpadlo"]){
+    const u=new URL("https://zaprazi.cz/");
+    u.searchParams.set("s",term);
+    await getPage(u.href,{fetcher:async(url,options)=>{
+      assert.equal(url,u.href);
+      assert.equal(options.headers["User-Agent"],"zaprazimonitor/1.0");
+      assert.equal(options.redirect,"manual");
+      return new Response("mock public page",{status:200});
+    },wait:async()=>assert.fail("No retry expected")});
+  }
 });

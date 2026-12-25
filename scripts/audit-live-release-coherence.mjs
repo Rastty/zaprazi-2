@@ -106,12 +106,14 @@ export function verifyReleaseCoherence({before,after,pages,expected}){
 }
 
 async function get(path,phase,accept){
+  if(path!==READINESS_PATH&&!RELEASE_CHECK_PATHS.includes(path))
+    throw new Error("Unexpected public monitor path");
   const url=ORIGIN+path;
   let response;
   try{
     response=await fetchPublicWithNetworkRetry(fetch,url,{
       method:"GET",redirect:"error",cache:"no-store",
-      headers:{Accept:accept,"Cache-Control":"no-cache"}
+      headers:{Accept:accept,"Cache-Control":"no-cache","User-Agent":"zaprazimonitor/1.0"}
     });
   }catch{
     throw contextualize(phase,path,new CoherenceFailure("Transport or refused redirect"));

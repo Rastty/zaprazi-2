@@ -70,7 +70,7 @@ async function getPublic(url,accept,fetchImpl){
   try {
     response=await fetchImpl(url,{
       method:"GET",redirect:"error",cache:"no-store",
-      headers:{Accept:accept,"Cache-Control":"no-cache"},
+      headers:{Accept:accept,"Cache-Control":"no-cache","User-Agent":"zaprazimonitor/1.0"},
       signal:AbortSignal.timeout(20000)
     });
   } catch {

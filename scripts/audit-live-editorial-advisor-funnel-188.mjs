@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only Chrome acceptance of six editorial-to-Advisor CTAs in 0.8.188.
@@ -41,11 +42,12 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
       if(req.method()!=="GET"){forbiddenWrites++;return req.abort();}
       if(/googletagmanager\.com\/gtag\/js/.test(req.url()))analyticsWithoutConsent++;
       req.continue();
     });
-    const res=await page.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+    const res=await guardedBrowserGoto503(page,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+path,options));
     assert.equal(res.status(),200,"Editorial URL must respond 200: "+path);
     const snapshot=await page.evaluate(()=>{
       const links=[...document.querySelectorAll('a[data-zp-journey="advisor"][href]')];

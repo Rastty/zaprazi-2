@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only walker hub integration: live problem-to-advisor paths,
@@ -38,10 +39,12 @@ async function inspect(path){
   try{
     await p.setJavaScriptEnabled(false);
     await p.setRequestInterception(true);
-    p.on("request",request=>
-      request.isNavigationRequest()&&request.url()===origin+path
-       ?request.continue():request.abort());
-    const response=await p.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+    p.on("request",request=>{
+      if(!allowGuarded503Request(p,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
+      return request.isNavigationRequest()&&request.url()===origin+path
+       ?request.continue():request.abort();
+    });
+    const response=await guardedBrowserGoto503(p,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await p.goto(origin+path,options));
     assert.equal(response?.status(),200,"Cannot open published "+path);
     const data=await p.evaluate(()=>({
       release:document.querySelector('meta[name="zaprazi-release"]')?.content,

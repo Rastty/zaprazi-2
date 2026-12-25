@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only 0.8.236+ postdeploy Basic Consent Mode acceptance in real Chrome.
@@ -81,6 +82,7 @@ async function runScenario(browser,preference){
     await page.evaluateOnNewDocument(seedConsentSmokePreference,CONSENT_KEY,preference);
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let allowed=false;
       try{
         const url=new URL(request.url());
@@ -97,7 +99,7 @@ async function runScenario(browser,preference){
       void (allowed?request.continue():request.abort("blockedbyclient")).catch(()=>{});
     });
     stage="navigation";
-    const response=await page.goto(LOCATION,{waitUntil:"networkidle2",timeout:40000});
+    const response=await guardedBrowserGoto503(page,LOCATION,{waitUntil:"networkidle2",timeout:40000},async options=>await page.goto(LOCATION,options));
     assert.equal(response?.status(),200,"Consent smoke page not available");
     stage="initial_snapshot";
     const before=await page.evaluate(collectSnapshot);

@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact 0.8.199 postdeploy read-only Chrome acceptance of first-screen
@@ -41,6 +42,7 @@ try {
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
       let safe=false;
       try {
         const u=new URL(req.url());
@@ -54,7 +56,7 @@ try {
       return (safe?req.continue():req.abort("blockedbyclient")).catch(()=>{});
     });
     const target=origin+"/choditko-na-pojistovnu/";
-    const nav=await page.goto(target,{waitUntil:"domcontentloaded",timeout:30000});
+    const nav=await guardedBrowserGoto503(page,target,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(target,options));
     assert.equal(nav?.status(),200);
     assert.equal(page.url(),target);
     const data=await page.evaluate(()=>{

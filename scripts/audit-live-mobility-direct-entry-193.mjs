@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-release Chrome acceptance for 0.8.193's two Mobility acquisition CTAs.
@@ -46,12 +47,13 @@ try{
       await page.setViewport({width:390,height:844,deviceScaleFactor:1});
       await page.setRequestInterception(true);
       page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
         let isSameOrigin=false;
         try{isSameOrigin=new URL(request.url()).origin===origin;}catch{}
         if(request.method()!=="GET"||!isSameOrigin)return request.abort();
         return request.continue();
       });
-      const response=await page.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+      const response=await guardedBrowserGoto503(page,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+path,options));
       assert.equal(response.status(),200,"Acquisition landing missing: "+path);
       const landing=await page.evaluate(expected=>{
         const hero=document.querySelector("main .zp-hero");

@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only, postdeploy browser contract for the specific night WC problem.
@@ -28,8 +29,11 @@ async function openPage(path){
   const page=await browser.newPage();
   await page.setJavaScriptEnabled(false);
   await page.setRequestInterception(true);
-  page.on("request",req=>req.isNavigationRequest()&&req.url()===origin+path?req.continue():req.abort());
-  const r=await page.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+  page.on("request",req=>{
+    if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
+    return req.isNavigationRequest()&&req.url()===origin+path?req.continue():req.abort();
+  });
+  const r=await guardedBrowserGoto503(page,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+path,options));
   assert.equal(r?.status(),200,"HTTP failure: "+path);
   const data=await page.evaluate(()=>({
     release:document.querySelector('meta[name="zaprazi-release"]')?.content,

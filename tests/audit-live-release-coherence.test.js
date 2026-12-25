@@ -96,7 +96,7 @@ test("preflight retries a transport exception then checks the full exact release
   assert.equal(requests,7);
 });
 
-test("preflight fails immediately on HTTP 503; retry cannot hide a bad server status",async t=>{
+test("preflight fails immediately on an unverified HTTP 503; no speculative repeat",async t=>{
   let requests=0;
   t.mock.method(globalThis,"fetch",async ()=>{
     requests++;
@@ -168,4 +168,21 @@ test("invalid readiness JSON does not expose parser error or response body",asyn
     assert.ok(!e.message.includes("private-canary-value"));
     return true;
   });
+});
+
+test("confirmed exact public readiness 503 recovers once then still verifies whole snapshot",async t=>{
+  let requests=0;
+  t.mock.method(globalThis,"fetch",async url=>{
+    requests++;
+    if(requests===1)return {status:503,url,redirected:false};
+    const response=url.endsWith("/affiliate-readiness")
+      ?new Response(JSON.stringify(readiness(EXPECTED_LIVE_RELEASE)),{status:200})
+      :new Response(html(EXPECTED_LIVE_RELEASE),{status:200});
+    Object.defineProperty(response,"url",{value:url});
+    return response;
+  });
+  assert.deepEqual(await auditLiveReleaseCoherence(),{
+    release:EXPECTED_LIVE_RELEASE,integrity:"ok",pages:4,affiliate_slots:25,readiness_checks:2
+  });
+  assert.equal(requests,7);
 });

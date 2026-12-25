@@ -1,3 +1,4 @@
+import {recoverPublicGet503} from "./lib/public-origin-503.mjs";
 /**
  * Independent read-only production acceptance.
  * Uses public HTTPS GET and source-controlled expected release. Never sends
@@ -85,10 +86,12 @@ export async function getPage(url, {
   const safe = sanitizeSourceUrl(url);
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const response = await fetcher(safe, {
+      const init = {
         method: "GET", redirect: "manual", headers: { Accept: "text/html,application/json", "User-Agent": "zaprazimonitor/1.0" },
         signal: AbortSignal.timeout(25000)
-      });
+      };
+      const first=await fetcher(safe,init);
+      const response=await recoverPublicGet503(first,safe,init,fetcher,{wait});
       assert.equal(response.status, 200, "GET failed for "+safe+" ("+response.status+")");
       const body = await response.text();
       assert.ok(body.length>0 && body.length<2500000, "Unexpected payload size "+safe);

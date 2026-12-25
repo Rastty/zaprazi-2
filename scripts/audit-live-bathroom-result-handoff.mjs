@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only production acceptance of the new bathroom decision-result handoff.
@@ -67,11 +68,12 @@ try{
       await page.setRequestInterception(true);
       page.on("pageerror",e=>errors.push(spec.key+": "+e.message));
       page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
         attemptedMethods.push(request.method());
         if(request.method()!=="GET"||!request.url().startsWith(origin+"/"))request.abort();
         else request.continue();
       });
-      const result=await page.goto(origin+spec.path,{waitUntil:"networkidle2",timeout:30000});
+      const result=await guardedBrowserGoto503(page,origin+spec.path,{waitUntil:"networkidle2",timeout:30000},async options=>await page.goto(origin+spec.path,options));
       assert.equal(result?.status(),200,"Missing route "+spec.path);
       const meta=await page.evaluate(()=>({
         release:document.querySelector('meta[name="zaprazi-release"]')?.content,

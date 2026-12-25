@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact 0.8.197 postdeploy Chrome acceptance for two walker hub safety changes.
@@ -42,6 +43,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let permitted=false;
       try{
         const url=new URL(request.url());
@@ -57,9 +59,9 @@ try{
       return (permitted?request.continue():request.abort("blockedbyclient")).catch(()=>{});
     });
 
-    const response=await page.goto(origin+"/choditka-pro-seniory/",{
+    const response=await guardedBrowserGoto503(page,origin+"/choditka-pro-seniory/",{
       waitUntil:"domcontentloaded",timeout:30000
-    });
+    },async options=>await page.goto(origin+"/choditka-pro-seniory/",options));
     assert.equal(response?.status(),200,"Walker decision page must load");
     assert.equal(page.url(),origin+"/choditka-pro-seniory/");
     const data=await page.evaluate(()=>{
@@ -128,7 +130,7 @@ try{
     assert.equal(await page.$eval('meta[name="zaprazi-release"]',e=>e.content),"0.8.197");
     assert.equal(await page.$eval('meta[name="zaprazi-integrity"]',e=>e.content),"ok");
 
-    await page.goto(origin+"/choditka-pro-seniory/",{waitUntil:"domcontentloaded",timeout:30000});
+    await guardedBrowserGoto503(page,origin+"/choditka-pro-seniory/",{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+"/choditka-pro-seniory/",options));
     // The insurance card also contains an external VZP source link that opens a new
     // tab. Never click the first link: explicitly select the internal guide route.
     const insuranceGuideSelector=

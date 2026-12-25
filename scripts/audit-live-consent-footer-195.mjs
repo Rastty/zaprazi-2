@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact-release read-only live Chrome acceptance for moving the optional
@@ -45,6 +46,7 @@ try{
     await page.setDefaultTimeout(18000);
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       const url=request.url();
       let allowed=false;
       try{
@@ -62,8 +64,7 @@ try{
       if(request.method()!=="GET")postRequests++;
       (allowed?request.continue():request.abort("blockedbyclient")).catch(()=>{});
     });
-    const response=await page.goto(origin+"/choditka-pro-seniory/",
-      {waitUntil:"domcontentloaded",timeout:30000});
+    const response=await guardedBrowserGoto503(page,origin+"/choditka-pro-seniory/",{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+"/choditka-pro-seniory/",options));
     assert.equal(response?.status(),200);
     assert.equal(page.url(),origin+"/choditka-pro-seniory/");
 

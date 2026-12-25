@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * 0.8.198 strict read-only production Chrome test for the walker hub's
@@ -46,6 +47,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let allowed=false;
       try{
         const url=new URL(request.url());
@@ -59,9 +61,9 @@ try{
     });
 
     for(const {href,section} of paths){
-      const response=await page.goto(origin+"/choditka-pro-seniory/",{
+      const response=await guardedBrowserGoto503(page,origin+"/choditka-pro-seniory/",{
         waitUntil:"domcontentloaded",timeout:30000
-      });
+      },async options=>await page.goto(origin+"/choditka-pro-seniory/",options));
       assert.equal(response?.status(),200);
       const hero=await page.evaluate(()=>{
         const root=document.querySelector("main .zp-hero");

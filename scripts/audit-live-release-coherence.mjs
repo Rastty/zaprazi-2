@@ -1,3 +1,4 @@
+import {recoverPublicGet503} from "./lib/public-origin-503.mjs";
 /**
  * Read-only preflight: catch mixed WordPress theme releases before expensive
  * production Advisor browser QA. No forms, health answers, merchant redirects,
@@ -111,7 +112,11 @@ async function get(path,phase,accept){
   const url=ORIGIN+path;
   let response;
   try{
-    response=await fetchPublicWithNetworkRetry(fetch,url,{
+    const publicFetcher=async (target,init)=>{
+      const first=await fetch(target,init);
+      return recoverPublicGet503(first,target,init,fetch);
+    };
+    response=await fetchPublicWithNetworkRetry(publicFetcher,url,{
       method:"GET",redirect:"error",cache:"no-store",
       headers:{Accept:accept,"Cache-Control":"no-cache","User-Agent":"zaprazimonitor/1.0"}
     });

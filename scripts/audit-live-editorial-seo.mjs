@@ -10,6 +10,7 @@ import puppeteer from "puppeteer-core";
 import { requiredDecisionPaths } from "./audit-public-sitemap.mjs";
 import { liveVerifiedProblemPaths } from "./lib/live-verified-problem-paths.mjs";
 import { summarizeEditorialPages } from "./lib/editorial-seo-rules.mjs";
+import {allowGuarded503Request,recoverGuardedBrowser503} from "./lib/public-origin-503.mjs";
 import { publicEditorialReport,publicEditorialBrowserFailure } from "./lib/public-editorial-report.mjs";
 import { yoastHttpsGraphErrors } from "./lib/yoast-https-graph.mjs";
 import { isSafeMainFrameNavigation } from "./lib/internal-link-health.mjs";
@@ -30,6 +31,7 @@ const browser=await puppeteer.launch({executablePath:chrome,headless:true,
 async function lockEditorialMainFrame(page,path){
   await page.setRequestInterception(true);
   page.on("request",request=>{
+    if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
     const allowed=!request.isNavigationRequest() ||
       request.frame()!==page.mainFrame() ||
       isSafeMainFrameNavigation(request.url(),path);
@@ -44,7 +46,6 @@ try{
     try{
       await page.setViewport({width:390,height:844,deviceScaleFactor:1});
       await page.setDefaultTimeout(12000);
-      await lockEditorialMainFrame(page,path);
       // Passive diagnostics for the exact public main-frame response only.
       page.on("response",response=>{
         try{
@@ -54,7 +55,12 @@ try{
         }catch{/* Diagnostics cannot alter acceptance. */}
       });
       stage="navigation";
-      const response=await page.goto(base+path,{waitUntil:"domcontentloaded",timeout:25000});
+      const response=await (async()=>{
+        await lockEditorialMainFrame(page,path);
+        const response=await page.goto(base+path,{waitUntil:"domcontentloaded",timeout:25000});
+        return recoverGuardedBrowser503(page,base+path,{waitUntil:"domcontentloaded",timeout:25000},response,
+          async options=>await page.goto(base+path,options));
+      })();
       httpStatus=response?.status()??httpStatus;
       stage="validate_response";
       if(response?.status()!==200 || page.url()!==base+path)

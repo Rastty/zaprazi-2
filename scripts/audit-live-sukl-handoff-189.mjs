@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only Chrome acceptance for the 0.8.189 monthly SÚKL source handoff.
@@ -35,12 +36,13 @@ try {
   await page.setViewport({width:390,height:844,deviceScaleFactor:1});
   await page.setRequestInterception(true);
   page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
     if(req.method()!=="GET"){writes++;return req.abort();}
     req.continue();
   });
-  const response=await page.goto(origin+"/choditko-na-pojistovnu/",{
+  const response=await guardedBrowserGoto503(page,origin+"/choditko-na-pojistovnu/",{
     waitUntil:"domcontentloaded",timeout:30000
-  });
+  },async options=>await page.goto(origin+"/choditko-na-pojistovnu/",options));
   assert.equal(response.status(),200);
   const snapshot=await page.evaluate(()=>{
     const official="https://eud.sukl.gov.cz/pub/deska/40000001/athena/26V01973@SUKLAA";

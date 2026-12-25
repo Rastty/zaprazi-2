@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only active-theme acceptance: real optional rent-vs-buy calculation, no
@@ -31,13 +32,14 @@ async function pageFor(path,js){
   await page.setRequestInterception(true);
   page.on("pageerror",err=>jsErrors.push(String(err.message)));
   page.on("request",req=>{
+      if(!allowGuarded503Request(page,req)){void req.abort("blockedbyclient").catch(()=>{});return;}
     const url=req.url(),method=req.method();
     activity.push({url,method,type:req.resourceType(),main:req.isNavigationRequest()});
     // Prevent external marketing, analytics, CDN and all outbound merchant calls.
     if(!url.startsWith(origin+"/")||method!=="GET")return req.abort();
     req.continue();
   });
-  const response=await page.goto(origin+path,{waitUntil:"domcontentloaded",timeout:30000});
+  const response=await guardedBrowserGoto503(page,origin+path,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(origin+path,options));
   assert.equal(response?.status(),200,"Page unavailable "+path);
   const metadata=await page.evaluate(()=>({
     release:document.querySelector('meta[name="zaprazi-release"]')?.content,

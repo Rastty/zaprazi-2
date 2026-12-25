@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {recoverPublicGet503} from "./lib/public-origin-503.mjs";
 /**
  * Observe a manually deployed WordPress release and, only after strict public
  * integrity checks, request the existing full read-only Production Advisor QA.
@@ -68,11 +69,13 @@ async function getPublic(url,accept,fetchImpl){
     throw new Error("Unexpected public probe URL");
   let response;
   try {
-    response=await fetchImpl(url,{
+    const init={
       method:"GET",redirect:"error",cache:"no-store",
       headers:{Accept:accept,"Cache-Control":"no-cache","User-Agent":"zaprazimonitor/1.0"},
       signal:AbortSignal.timeout(20000)
-    });
+    };
+    const first=await fetchImpl(url,init);
+    response=await recoverPublicGet503(first,url,init,fetchImpl);
   } catch {
     throw new PublicProbeFailure(url,"transport or refused redirect");
   }

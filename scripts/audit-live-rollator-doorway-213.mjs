@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Exact 0.8.213+ live acceptance for 60 cm doorway and MEYRA model identity.
@@ -41,6 +42,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let allow=false;
       try{
         const u=new URL(request.url());
@@ -51,9 +53,9 @@ try{
       void(allow?request.continue():request.abort("blockedbyclient")).catch(()=>{});
     });
     async function visit(path){
-      const response=await page.goto(ORIGIN+path,{
+      const response=await guardedBrowserGoto503(page,ORIGIN+path,{
         waitUntil:"domcontentloaded",timeout:35000
-      });
+      },async options=>await page.goto(ORIGIN+path,options));
       assert.equal(response?.status(),200,"Canonical must return HTTP 200: "+path);
       const d=await page.evaluate(()=>({
         path:location.pathname,query:location.search,

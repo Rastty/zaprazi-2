@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 import {advisorMonitorGet} from "./lib/advisor-monitor-get.mjs";
 /**
  * Read-only real Chrome acceptance of the 0.8.200 Mobility editorial handoffs.
@@ -90,6 +91,7 @@ try{
       await page.setViewport({width:390,height:844,deviceScaleFactor:1});
       await page.setRequestInterception(true);
       page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
         let allow=false;
         try{
           const u=new URL(request.url());
@@ -105,7 +107,7 @@ try{
       });
 
       const start=origin+scenario.from;
-      const response=await page.goto(start,{waitUntil:"domcontentloaded",timeout:30000});
+      const response=await guardedBrowserGoto503(page,start,{waitUntil:"domcontentloaded",timeout:30000},async options=>await page.goto(start,options));
       assert.equal(response?.status(),200,"Guide unavailable: "+scenario.from);
       assert.equal(page.url(),start,"Unexpected guide redirect");
       const htmlProof=await page.evaluate(()=>{

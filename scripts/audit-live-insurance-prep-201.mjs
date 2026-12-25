@@ -1,3 +1,4 @@
+import {allowGuarded503Request,guardedBrowserGoto503} from "./lib/public-origin-503.mjs";
 /**
  * 0.8.201 exact-release acceptance: practical questions for the doctor and
  * authorized dispenser on the existing insurance walker SEO landing.
@@ -30,6 +31,7 @@ try{
     await page.setViewport({width:390,height:844,deviceScaleFactor:1});
     await page.setRequestInterception(true);
     page.on("request",request=>{
+      if(!allowGuarded503Request(page,request)){void request.abort("blockedbyclient").catch(()=>{});return;}
       let allow=false;
       try{
         const parsed=new URL(request.url());
@@ -41,7 +43,7 @@ try{
       if(request.method()!=="GET")nonGet++;
       void (allow?request.continue():request.abort("blockedbyclient")).catch(()=>{});
     });
-    const res=await page.goto(url,{waitUntil:"networkidle2",timeout:35000});
+    const res=await guardedBrowserGoto503(page,url,{waitUntil:"networkidle2",timeout:35000},async options=>await page.goto(url,options));
     assert.equal(res?.status(),200);
     const facts=await page.evaluate(()=>{
       const content=document.querySelector("#priprava-pro-lekare");

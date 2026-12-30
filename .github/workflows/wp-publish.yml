@@ -1,0 +1,41 @@
+name: Zápraží article publication (WordPress, no theme deploy)
+on:
+  push:
+    branches: [main]
+    paths: ["content/wordpress/release.json"]
+  pull_request:
+    paths:
+      - ".github/workflows/wp-publish.yml"
+      - "scripts/wp-publish.mjs"
+      - "tests/wp-publish.test.mjs"
+      - "content/wordpress/**"
+permissions:
+  contents: read
+concurrency:
+  group: zaprazi-wp-publish-${{ github.event_name == 'push' && 'live' || github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node --test tests/wp-publish.test.mjs
+      - name: Check the prepared article, if there is one
+        run: if [ -f content/wordpress/release.json ]; then node scripts/wp-publish.mjs --validate; fi
+  publish:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish one reviewed article and check it on the web
+        env:
+          ZAPRAZI_WP_USER: ${{ secrets.ZAPRAZI_WP_USER }}
+          ZAPRAZI_WP_APP_PASSWORD: ${{ secrets.ZAPRAZI_WP_APP_PASSWORD }}
+        run: node scripts/wp-publish.mjs

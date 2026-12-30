@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "action": "create_page",
-  "slug": "pujceni-kompenzacnich-pomucek-skutecna-cena",
-  "title": "Půjčení kompenzačních pomůcek: skutečná cena, kauce a doprava",
-  "file": "pujceni-pomucek-skutecna-cena.html",
-  "sha256": "728f578e6e0141a4d9a1381b3f3587f27ebc237cb84ca0a76a4dc4349aebf839",
-  "reviewed_by": "Petr Gálik – 30.12.2026 11:13 CET – approved exact new Zápraží article and release after CI in private project conversation"
+  "slug": "skladaci-choditko-rollator-do-auta",
+  "title": "Skládací chodítko a rollátor do auta: jak ověřit rozměry kufru a hmotnost",
+  "file": "choditko-rollator-do-auta.html",
+  "sha256": "ec7f29101b35beb70de575c7f7ea847144b74a0a1022c6a987797982c1ed6f43",
+  "reviewed_by": "Petr Gálik – 30.12.2026 12:08 CET – approved exact new Zápraží article and release after CI in private project conversation"
 }

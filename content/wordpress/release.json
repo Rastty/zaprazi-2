@@ -1,9 +1,11 @@
 {
   "schema": 1,
-  "action": "create_page",
-  "slug": "pouzite-choditko-rollator-z-bazaru",
-  "title": "Použité chodítko z bazaru: 7 kontrol před koupí rollátoru",
-  "file": "pouzite-choditko-rollator-z-bazaru.html",
-  "sha256": "18c2369bd7bcc06919eb606732ab222f837126729424f106fe6bb0b861f97181",
-  "reviewed_by": "Petr Gálik – 30.12.2026 18:47 CET – approved exact Zápraží used-rollator article, PR and publication after CI in private project conversation"
+  "action": "update_page",
+  "slug": "pujceni-kompenzacnich-pomucek-skutecna-cena",
+  "title": "Půjčení kompenzačních pomůcek: skutečná cena, kauce a doprava",
+  "file": "pujceni-pomucek-skutecna-cena.html",
+  "id": 12548,
+  "current_sha256": "728f578e6e0141a4d9a1381b3f3587f27ebc237cb84ca0a76a4dc4349aebf839",
+  "sha256": "69ac342b5eee46f898613dd1f05aa095d0e11d443ae3fe71d897b8c69e77b6fd",
+  "reviewed_by": "Petr Gálik – 30.12.2026 20:05 CET – approved continuing and publishing the Zápraží reciprocal-link improvement in private project conversation; editorial source checked"
 }

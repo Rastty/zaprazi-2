@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "action": "create_page",
-  "slug": "jak-rozdelit-peci-o-rodice-mezi-sourozence",
-  "title": "Jak rozdělit péči o rodiče mezi sourozence: úkoly, peníze a dohoda",
-  "file": "jak-rozdelit-peci-o-rodice-mezi-sourozence.html",
-  "sha256": "ec016f87fcb606191e1c7def6879551def87425e9ce1d1cb4c174b73a2df23d8",
-  "reviewed_by": "Petr, 2026-12-30T10:05:18Z, project thread"
+  "slug": "pujceni-kompenzacnich-pomucek-skutecna-cena",
+  "title": "Půjčení kompenzačních pomůcek: skutečná cena, kauce a doprava",
+  "file": "pujceni-pomucek-skutecna-cena.html",
+  "sha256": "728f578e6e0141a4d9a1381b3f3587f27ebc237cb84ca0a76a4dc4349aebf839",
+  "reviewed_by": "Petr Gálik – 30.12.2026 11:13 CET – approved exact new Zápraží article and release after CI in private project conversation"
 }

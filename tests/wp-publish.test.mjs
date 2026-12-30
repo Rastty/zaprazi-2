@@ -80,3 +80,16 @@ test("refuses unsafe or unreviewed text", () => {
 test("reads WordPress typography as the same text", () => {
   assert.equal(visible("<p>„Práh“ &#8211; 5 cm&nbsp;…</p>"), visible('<p>"Práh" - 5 cm...</p>'));
 });
+test("repeats a request that the site refused with 401, but not an uncertain write", async () => {
+  const s = site();
+  const real = s.options.fetcher;
+  let calls = 0;
+  const flaky = async (url, options) => url.includes("/wp-json/") && ++calls % 2 ? new Response("{}", {status: 401}) : real(url, options);
+  assert.equal((await publish(release(), text, {...s.options, fetcher: flaky})).status, "published");
+  assert.equal(s.writes.length, 2);
+  const lost = site({items: existing()});
+  let posts = 0;
+  const uncertain = async (url, options) => options?.method === "POST" ? (posts++, new Response("", {status: 502})) : lost.options.fetcher(url, options);
+  const result = await publish(update(), text, {...lost.options, fetcher: uncertain});
+  assert.deepEqual([posts, result.reason, result.undone], [1, "wordpress_http_502", "nothing_was_changed"]);
+});

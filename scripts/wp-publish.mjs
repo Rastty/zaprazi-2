@@ -54,7 +54,7 @@ export async function publish(release, html, {user, password, fetcher = fetch, w
   need(user && password, "secrets_missing");
   const kind = release.action === "update_post" ? "posts" : "pages";
   const auth = "Basic " + Buffer.from(`${user}:${password}`).toString("base64");
-  const api = async (path, body) => {
+  const api = async (path, body, attempt = 1) => {
     const answer = await fetcher(`${SITE}/wp-json/wp/v2/${path}`, {
       method: body ? "POST" : "GET",
       redirect: "manual",
@@ -62,6 +62,11 @@ export async function publish(release, html, {user, password, fetcher = fetch, w
       ...(body && {body: JSON.stringify(body)}),
       signal: AbortSignal.timeout(30000),
     });
+    // The site refuses some single requests with 401. A refused request did nothing, so it may be repeated.
+    if (attempt < 4 && (answer.status === 401 || (!body && [502, 503, 504].includes(answer.status)))) {
+      await wait(4000 * attempt);
+      return api(path, body, attempt + 1);
+    }
     need(answer.status === 200 || answer.status === 201, `wordpress_http_${answer.status}`);
     return answer.json();
   };

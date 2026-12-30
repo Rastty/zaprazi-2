@@ -35,7 +35,8 @@ export async function check(user, password, fetcher = fetch) {
   let readable = true;
   for (const kind of ["posts", "pages", "posts", "pages"]) {
     const answer = await get(`/${kind}?context=edit&per_page=1&_fields=id,content`);
-    const ok = answer.status === 200 && typeof answer.data?.[0]?.content?.raw === "string";
+    const ok = answer.status === 200 && Array.isArray(answer.data)
+      && (answer.data.length === 0 || typeof answer.data[0]?.content?.raw === "string");
     readable &&= ok;
     seen.push(`${kind}_${answer.status}_${ok ? "ok" : answer.code}_cache_${answer.cache}`);
   }

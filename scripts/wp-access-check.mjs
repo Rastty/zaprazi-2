@@ -18,22 +18,30 @@ export async function check(user, password, fetcher = fetch) {
     const body = await answer.text();
     let data = null;
     try { data = JSON.parse(body); } catch { /* not WordPress JSON */ }
-    return {status: answer.status, data};
+    // A WordPress refusal is JSON with a code; the hosting protection is not.
+    const code = typeof data?.code === "string" ? data.code.replace(/[^a-z_]/g, "").slice(0, 60) : data ? "json" : "not_wordpress_json";
+    const cache = (answer.headers.get("x-cdn-cache-status") ?? "none").replace(/[^a-z]/gi, "").slice(0, 12);
+    return {status: answer.status, data, code, cache};
   };
   const me = await get("/users/me?context=edit&_fields=id,capabilities");
   if (me.status !== 200) {
-    // A WordPress refusal is JSON with a code; the hosting protection is not.
-    const code = typeof me.data?.code === "string" ? me.data.code.replace(/[^a-z_]/g, "").slice(0, 60) : "not_wordpress_json";
-    return {ready: false, reason: `login_http_${me.status}_${code}`};
+    return {ready: false, reason: `login_http_${me.status}_${me.code}`};
   }
   const can = me.data?.capabilities ?? {};
   const missing = NEEDED.filter(name => can[name] !== true);
   if (missing.length) return {ready: false, reason: "missing_" + missing.join("_and_")};
-  const posts = await get("/posts?context=edit&per_page=1&_fields=id,content");
-  const readable = posts.status === 200 && typeof posts.data?.[0]?.content?.raw === "string";
+  // The site answers some single requests with 401, so look at each kind twice.
+  const seen = [];
+  let readable = true;
+  for (const kind of ["posts", "pages", "posts", "pages"]) {
+    const answer = await get(`/${kind}?context=edit&per_page=1&_fields=id,content`);
+    const ok = answer.status === 200 && typeof answer.data?.[0]?.content?.raw === "string";
+    readable &&= ok;
+    seen.push(`${kind}_${answer.status}_${ok ? "ok" : answer.code}_cache_${answer.cache}`);
+  }
   return {
     ready: readable,
-    reason: readable ? "ok" : `posts_http_${posts.status}`,
+    reason: readable ? "ok" : seen.join(" "),
     more_than_editor: FORBIDDEN.some(name => can[name] === true),
   };
 }

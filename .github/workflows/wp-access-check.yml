@@ -1,0 +1,33 @@
+name: Zápraží WordPress editor access (read-only)
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/wp-access-check.yml"
+      - "scripts/wp-access-check.mjs"
+      - "tests/wp-access-check.test.mjs"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node --test tests/wp-access-check.test.mjs
+  access:
+    needs: test
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the editor account, no writes
+        env:
+          ZAPRAZI_WP_USER: ${{ secrets.ZAPRAZI_WP_USER }}
+          ZAPRAZI_WP_APP_PASSWORD: ${{ secrets.ZAPRAZI_WP_APP_PASSWORD }}
+        run: node scripts/wp-access-check.mjs

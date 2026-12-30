@@ -30,3 +30,8 @@ test("names missing rights and missing secrets", async () => {
   assert.equal((await check("u", "p", site([200, {capabilities: {...editor, publish_posts: false}}], post))).reason, "missing_publish_posts");
   assert.equal((await check("", "", null)).reason, "secrets_missing");
 });
+test("shows which kind of article could not be read", async () => {
+  const result = await check("u", "p", site([200, {capabilities: editor}], [401, {code: "rest_forbidden_context"}]));
+  assert.equal(result.ready, false);
+  assert.match(result.reason, /^posts_401_rest_forbidden_context_cache_none pages_401/);
+});

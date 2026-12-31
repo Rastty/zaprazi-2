@@ -2028,7 +2028,7 @@ function zaprazi_2_ensure_resource_pages() {
       'template' => 'page-choditko-na-pojistovnu.php',
     ),
     'pujceni-choditka' => array(
-      'title'    => 'Půjčení chodítka a rollátoru 2026: ceny, kauce a kdy se vyplatí',
+      'title'    => 'Půjčení chodítka a rollátoru 2027: ceny, kauce a kdy se vyplatí',
       'excerpt'  => 'Aktuální příklady cen pronájmu chodítek, kauce, doprava a praktické rozhodnutí, kdy půjčit a kdy raději koupit.',
       'template' => 'page-pujceni-choditka.php',
     ),
@@ -3066,7 +3066,7 @@ function zaprazi_2_resource_title( $title ) {
   }
 
   if ( zaprazi_2_is_rental_walker_page() ) {
-    return 'Půjčení chodítka a rollátoru 2026: ceny a kdy se vyplatí | Zápraží';
+    return 'Půjčení chodítka a rollátoru 2027: ceny a kdy se vyplatí | Zápraží';
   }
 
   if ( zaprazi_2_is_privacy_page() ) {

@@ -4,7 +4,7 @@
 Template Name: Zápraží — Sedátko do vany pro seniory
 */
 $zp_bath_seat_price_date = current_time( 'Y-m-d' );
-$zp_bath_seat_prices_fresh = $zp_bath_seat_price_date >= '2026-11-28' && $zp_bath_seat_price_date <= '2026-12-28';
+$zp_bath_seat_prices_fresh = $zp_bath_seat_price_date >= '2026-12-31' && $zp_bath_seat_price_date <= '2027-01-30';
 get_header();
 ?>
 <main id="main-content" class="zp-editorial-long-hero zp-bathroom-editorial" tabindex="-1">
@@ -123,7 +123,7 @@ get_header();
         </article>
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P2203</h3><p class="zp-walker-compare-model">Transferová židle přes vanu</p>
-          <?php if ( $zp_bath_seat_prices_fresh ) : ?><p><strong>2 118 Kč</strong> · katalogová cena 28. 11. 2026, bez dopravy a dalších služeb.</p><?php else : ?><p>Cenu ověřte v aktuálním katalogu.</p><?php endif; ?>
+          <?php if ( $zp_bath_seat_prices_fresh ) : ?><p><strong>2 118 Kč</strong> · katalogová cena 31. 12. 2026, bez dopravy a dalších služeb.</p><?php else : ?><p>Cenu ověřte v aktuálním katalogu.</p><?php endif; ?>
           <dl><div><dt>Celkový půdorys</dt><dd>81 × 61 cm</dd></div><div><dt>Celková výška</dt><dd>81,5–91,5 cm</dd></div><div><dt>Výška sedu</dt><dd>45,5–56 cm</dd></div><div><dt>Rozměr sedáku</dt><dd>68 × 41 cm</dd></div><div><dt>Nosnost</dt><dd>110 kg</dd></div><div><dt>Hmotnost</dt><dd>4,4 kg</dd></div></dl>
           <p>Část konstrukce stojí ve vaně a část na podlaze. Samotné celkové rozměry neukazují, kolik centimetrů bude konstrukce vyčnívat mimo vaši vanu. Rozložení nohou a stabilitu ověřte podle návodu a skutečného místa.</p>
           <p class="zp-muted-copy">Zdroj parametrů: produktový list UNIZDRAV P2203, kontrola 28. 11. 2026.</p><p><a class="zp-link-btn" href="#poradce-sedatko-vana">Ověřit vhodnost a možnosti pořízení</a></p>

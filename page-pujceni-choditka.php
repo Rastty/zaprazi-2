@@ -3,8 +3,8 @@
 /*
 Template Name: Zápraží — Půjčení chodítka
 */
-$zp_rental_checked_at = '2026-11-29';
-$zp_rental_fresh_through = '2026-12-29';
+$zp_rental_checked_at = '2026-12-31';
+$zp_rental_fresh_through = '2027-01-30';
 $zp_rental_today = current_time( 'Y-m-d' );
 $zp_rental_is_fresh = $zp_rental_today <= $zp_rental_fresh_through;
 
@@ -15,13 +15,13 @@ get_header();
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Půjčení pomůcky</p>
       <h1>Půjčení chodítka nebo rollátoru.</h1>
-      <p class="zp-lead">Kdy dává pronájem smysl, <?php echo $zp_rental_is_fresh ? 'kolik stojí konkrétní příklady v roce 2026' : 'jak ověřit cenu místo zastaralých příkladů z roku 2026'; ?> a co si ověřit dřív, než objednáte dopravu nebo složíte kauci.</p>
+      <p class="zp-lead">Kdy dává pronájem smysl, <?php echo $zp_rental_is_fresh ? 'kolik stojí konkrétní příklady podle ceníků z 31. 12. 2026' : 'jak ověřit cenu místo zastaralých příkladů z roku 2026'; ?> a co si ověřit dřív, než objednáte dopravu nebo složíte kauci.</p>
       <p class="zp-muted-copy">Chcete si půjčit <strong>rollátor se sedátkem</strong>? Než porovnáte sazby, ověřte, jestli zvládá člověk obě brzdy, bezpečné usedání a vstávání. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/rollator-pro-seniory/#rollator-se-sedatkem' ) ); ?>">Podle čeho vybrat bezpečné sedátko a rollátor</a>.</p>
       <div class="zp-hero-actions">
         <a class="zp-btn" data-zp-journey="advisor" href="<?php echo esc_url( home_url( '/#poradce' ) ); ?>">Ověřit vhodný typ v poradci</a>
         <a class="zp-text-link" href="<?php echo esc_url( home_url( '/choditka-pro-seniory/#vyber-typu' ) ); ?>">Porovnat typy chodítek</a>
         <a class="zp-text-link" href="#jak-pujcit-choditko">Jak postupovat při půjčení chodítka</a>
-        <a class="zp-text-link" href="#ceny">Příklady cen a osm sazeb pro kalkulačku (29. 11. 2026)</a>
+        <a class="zp-text-link" href="#ceny">Příklady cen a osm sazeb pro kalkulačku (31. 12. 2026)</a>
         <a class="zp-text-link" href="#pujcovny-choditek-podle-mesta">Půjčovny podle města</a>
         <a class="zp-text-link" href="#pujcovna-choditek-ustecky-kraj">Půjčovna chodítek: Teplice, Most a Ústecký kraj</a>
         <a class="zp-text-link" href="#pujcovna-noano">NOANO: další tři možnosti pronájmu</a>
@@ -71,11 +71,11 @@ get_header();
 
   <section id="ceny" class="zp-section zp-section-soft">
     <div class="zp-wrap">
-      <p class="zp-kicker">Ověřené příklady · 29. 11. 2026</p>
+      <p class="zp-kicker">Ověřené příklady · 31. 12. 2026</p>
       <h2 class="zp-section-title">Kolik může půjčení chodítka stát.</h2>
 
       <?php if ( ! $zp_rental_is_fresh ) : ?>
-        <p class="zp-stale-evidence"><strong>Pozor:</strong> tyto ceny byly ověřené 29. 11. 2026 a už uplynulo naše 30denní ověřovací období. Berte je jako historický orientační údaj a před objednáním ověřte platnou cenu a dostupnost přímo u půjčovny.</p>
+        <p class="zp-stale-evidence"><strong>Pozor:</strong> tyto ceny byly ověřené 31. 12. 2026 a už uplynulo naše 30denní ověřovací období. Berte je jako historický orientační údaj a před objednáním ověřte platnou cenu a dostupnost přímo u půjčovny.</p>
       <?php endif; ?>
 
       <div class="zp-rental-grid">
@@ -149,7 +149,7 @@ get_header();
           <p>Ověřte výšku obou úrovní úchopů a s odborníkem bezpečný způsob použití. Neberte druhou úroveň jako automatickou náhradu pomoci při vstávání.</p>
         </article>
       </div>
-      <p class="zp-muted-copy">Zdroj všech pěti kategorií: <a class="zp-text-link" href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener noreferrer">veřejný ceník RehaKomp</a>, kontrola 29. 11. 2026. Ceník neuvádí závaznou dostupnost ani přesný model. <a class="zp-text-link" href="#rozpocet-pujceni-choditka"><?php echo $zp_rental_is_fresh ? 'Přejít k přepočtu půjčovného' : 'Spočítat z vlastní aktuální nabídky'; ?></a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#co-zmerit' ) ); ?>">Připravit potřebná měření</a>.</p>
+      <p class="zp-muted-copy">Zdroj všech pěti kategorií: <a class="zp-text-link" href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener noreferrer">veřejný ceník RehaKomp</a>, kontrola 31. 12. 2026. Ceník neuvádí závaznou dostupnost ani přesný model. <a class="zp-text-link" href="#rozpocet-pujceni-choditka"><?php echo $zp_rental_is_fresh ? 'Přejít k přepočtu půjčovného' : 'Spočítat z vlastní aktuální nabídky'; ?></a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/co-zmerit-pred-vyberem-choditka/#co-zmerit' ) ); ?>">Připravit potřebná měření</a>.</p>
       <p class="zp-muted-copy">Před rozhodnutím si ověřte celkové náklady, přesný model a termín vrácení. <a class="zp-text-link" href="#zp-otazky-pujcovna">Připravit pět otázek pro půjčovnu</a>.</p>
     </div>
   </section>
@@ -187,7 +187,7 @@ get_header();
         </form>
         <noscript><p class="zp-disclaimer">Pro orientační přepočet je potřeba JavaScript. Ověřené měsíční sazby jsou uvedené výše, takže ceníky a odkazy zůstávají dostupné i bez něj.</p></noscript>
       <?php else : ?>
-        <p class="zp-stale-evidence"><strong>Přepočet není k dispozici:</strong> podkladové sazby jsme naposledy ověřili 29. 11. 2026. Po uplynutí ověřovacího období je nejprve potřeba znovu prověřit skutečné ceny přímo u půjčoven; zastaralé částky nechceme násobit.</p>
+        <p class="zp-stale-evidence"><strong>Přepočet není k dispozici:</strong> podkladové sazby jsme naposledy ověřili 31. 12. 2026. Po uplynutí ověřovacího období je nejprve potřeba znovu prověřit skutečné ceny přímo u půjčoven; zastaralé částky nechceme násobit.</p>
       <?php endif; ?>
       <div class="zp-system-empty" aria-labelledby="zp-vlastni-nabidka-nadpis">
         <h3 id="zp-vlastni-nabidka-nadpis">Máte vlastní aktuální nabídku od půjčovny?</h3>
@@ -211,7 +211,7 @@ get_header();
         <noscript><p class="zp-disclaimer">Pro místní výpočet vlastní nabídky je potřeba JavaScript. Nic se neposílá na server.</p></noscript>
         <p class="zp-muted-copy">Výpočet <strong>nezahrnuje kauci, dopravu, vratné poplatky ani minimální účtování</strong>. U více měsíců může mít půjčovna jiný dlouhodobý tarif; skutečnou konečnou cenu, dostupnost a podmínky vrácení si vždy potvrďte přímo u ní. Výpočet neposuzuje zdravotní vhodnost pomůcky.</p>
       </div>
-      <p class="zp-muted-copy">Sazby ověřené 29. 11. 2026: <a href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener">RehaKomp</a> a <a href="https://www.meyra.cz/cenik-meyra.html" target="_blank" rel="noopener">MEYRA</a>. Násobek měsíční sazby je pouze orientační; půjčovna může uplatnit minimální účtování, individuální dlouhodobé podmínky či dopravu. Kauce je samostatný dočasný výdaj, nikoliv automaticky cena pronájmu. Před objednáním ověřte aktuální termín, model a konečnou částku u poskytovatele.</p>
+      <p class="zp-muted-copy">Sazby ověřené 31. 12. 2026: <a href="https://www.rehakomp.cz/content/18-cenik-pronajmu-pomucek" target="_blank" rel="noopener">RehaKomp</a> a <a href="https://www.meyra.cz/cenik-meyra.html" target="_blank" rel="noopener">MEYRA</a>. Násobek měsíční sazby je pouze orientační; půjčovna může uplatnit minimální účtování, individuální dlouhodobé podmínky či dopravu. Kauce je samostatný dočasný výdaj, nikoliv automaticky cena pronájmu. Před objednáním ověřte aktuální termín, model a konečnou částku u poskytovatele.</p>
     </div>
   </section>
 
@@ -236,7 +236,7 @@ get_header();
       </div>
       <h3>Kolik peněz budete potřebovat při převzetí?</h3>
       <div class="zp-system-empty">
-        <p><strong>Příklad podle ceníku MEYRA zobrazeného 28. 11. 2026:</strong> týdenní pronájem kategorie chodítek 250 Kč, měsíční 600 Kč a hotovostní vratná kauce 1 000 Kč. Při platbě za měsíc a složení kauce jde o počáteční výdaj 1 600 Kč. Při plném vrácení kauce zůstane náklad 600 Kč před případným započtením půjčovného, cestovními náklady či dalšími poplatky.</p>
+        <p><strong>Příklad podle ceníku MEYRA zobrazeného 31. 12. 2026:</strong> týdenní pronájem kategorie chodítek 250 Kč, měsíční 600 Kč a hotovostní vratná kauce 1 000 Kč. Při platbě za měsíc a složení kauce jde o počáteční výdaj 1 600 Kč. Při plném vrácení kauce zůstane náklad 600 Kč před případným započtením půjčovného, cestovními náklady či dalšími poplatky.</p>
         <p>Poskytovatel uvádí, že chodítka nedováží; počítejte tedy s vlastní cestou nebo sjednanou alternativou. Podle jeho ceníku se při znečištění či poškození mohou náklady odečíst z kauce. Skutečné podmínky a cenu si nechte potvrdit přímo před objednáním.</p>
       </div>
       <h3>Co si nechat potvrdit před podpisem smlouvy</h3>
@@ -328,7 +328,7 @@ get_header();
       <p class="zp-kicker">Další půjčovna · celá ČR</p>
       <h2 id="zp-noano-rental-title" class="zp-section-title">NOANO: tři konstrukce chodítek a podmínky pronájmu</h2>
       <p class="zp-guide-quick-answer"><strong>Pokud máte bezpečně vybraný typ chodítka,</strong> můžete porovnat také nabídku NOANO. Poskytovatel uvádí minimálně jeden měsíc pronájmu a dopravu sjednanou předem. Nejde o doporučení konkrétního modelu ani o potvrzenou dostupnost.</p>
-      <p class="zp-muted-copy">Veřejný přehled půjčovny kontrolován 29. 11. 2026. Níže jsou orientační počáteční sazby z tohoto přehledu; potvrďte skutečnou cenu pro svou dobu pronájmu a přesný model.<?php if ( ! $zp_rental_is_fresh ) : ?> Jde již o historický údaj.<?php endif; ?></p>
+      <p class="zp-muted-copy">Veřejný přehled půjčovny kontrolován 31. 12. 2026. Níže jsou orientační počáteční sazby z tohoto přehledu; potvrďte skutečnou cenu pro svou dobu pronájmu a přesný model.<?php if ( ! $zp_rental_is_fresh ) : ?> Jde již o historický údaj.<?php endif; ?></p>
       <div class="zp-rental-grid">
         <article class="zp-rental-card">
           <p class="zp-acquisition-label">NOANO · kloubové</p>
@@ -503,11 +503,11 @@ get_header();
 
       <details>
         <summary>Kolik stojí půjčení rollátoru na měsíc?</summary>
-        <p><?php if ( ! $zp_rental_is_fresh ) : ?><strong>Historické příklady, nikoli aktuální nabídka.</strong> <?php endif; ?>V ověřeném ceníku RehaKomp bylo 29. 11. 2026 čtyřkolové venkovní chodítko za 360 Kč měsíčně. MEYRA uváděla kategorii chodítek za 600 Kč měsíčně. Ceny a dostupnost ověřte před objednáním.</p>
+        <p><?php if ( ! $zp_rental_is_fresh ) : ?><strong>Historické příklady, nikoli aktuální nabídka.</strong> <?php endif; ?>V ověřeném ceníku RehaKomp bylo 31. 12. 2026 čtyřkolové venkovní chodítko za 360 Kč měsíčně. MEYRA uváděla kategorii chodítek za 600 Kč měsíčně. Ceny a dostupnost ověřte před objednáním.</p>
       </details>
       <details>
         <summary>Platí se při půjčení chodítka kauce?</summary>
-        <p><?php if ( ! $zp_rental_is_fresh ) : ?><strong>Historické příklady, nikoli aktuální nabídka.</strong> <?php endif; ?>MEYRA uvádí v ceníku ověřeném 29. 11. 2026 vratnou kauci 1 000 Kč. U RehaKomp výši kauce pro konkrétní model v současném veřejném ceníku nemáme potvrzenou, proto ji ověřte přímo u půjčovny.</p>
+        <p><?php if ( ! $zp_rental_is_fresh ) : ?><strong>Historické příklady, nikoli aktuální nabídka.</strong> <?php endif; ?>MEYRA uvádí v ceníku ověřeném 31. 12. 2026 vratnou kauci 1 000 Kč. U RehaKomp výši kauce pro konkrétní model v současném veřejném ceníku nemáme potvrzenou, proto ji ověřte přímo u půjčovny.</p>
       </details>
       <details>
         <summary>Vyplatí se půjčení po operaci?</summary>
@@ -523,7 +523,7 @@ get_header();
   <section class="zp-section">
     <div class="zp-wrap">
       <p class="zp-kicker">Zdroje cen</p>
-      <h2 class="zp-section-title">Ceníky ověřené 29. 11. 2026.</h2>
+      <h2 class="zp-section-title">Ceníky ověřené 31. 12. 2026.</h2>
       <div class="zp-resource-sources">
         <article>
           <h3>RehaKomp — ceník pronájmu pomůcek</h3>

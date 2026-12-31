@@ -42,7 +42,7 @@ test("rental guidance preserves freshness and does not imply universal availabil
   const rentals = getRentalGuidance(["meyra-ideal-3061982"]);
   assert.equal(rentals.length, 1);
   assert.equal(rentals[0].status, "verified_example_check_availability");
-  assert.equal(rentals[0].checkedAt, "2026-10-06");
+  assert.equal(rentals[0].checkedAt, "2026-12-31");
   assert.match(rentals[0].note, /ověřte/i);
 });
 
@@ -72,7 +72,7 @@ test("manufacturer claim remains separate from official monthly verification", (
 test("stale rental evidence hides exact pricing from display guidance", () => {
   const rentals = getRentalGuidance(
     ["meyra-ideal-3061982"],
-    new Date("2026-11-06T12:00:00Z")
+    new Date("2027-01-31T12:00:00Z")
   );
 
   assert.equal(rentals[0].freshnessStatus, "stale");
@@ -82,7 +82,7 @@ test("stale rental evidence hides exact pricing from display guidance", () => {
 test("fresh rental evidence keeps exact pricing available", () => {
   const rentals = getRentalGuidance(
     ["meyra-ideal-3061982"],
-    new Date("2026-11-05T12:00:00Z")
+    new Date("2027-01-30T12:00:00Z")
   );
 
   assert.equal(rentals[0].freshnessStatus, "fresh");
@@ -121,12 +121,19 @@ test("November SÚKL row becomes usable only after verified date and is supersed
   assert.match(december.officialVerification.sourceUrl,/ZPSCAU_20261201\.pdf$/);
 });
 
-test("December verified evidence uses Prague midnight and never extends into January",()=>{
+test("Monthly evidence switches at Prague midnight and January never extends into February",()=>{
  const get=d=>getReimbursementGuidance(["meyra-ideal-3061982"],new Date(d))[0];
  assert.equal(get("2026-11-30T22:59:59Z").officialVerification.validFor,"2026-11");
  assert.equal(get("2026-11-30T23:00:00Z").officialVerification.validFor,"2026-12");
  assert.equal(get("2026-12-31T22:59:59Z").displayAmountKc,3408);
- assert.equal(get("2026-12-31T23:00:00Z").displayAmountKc,null);
- assert.equal(get("2026-12-31T23:00:00Z").freshnessStatus,"stale");
+ assert.equal(get("2026-12-31T22:59:59Z").officialVerification.validFor,"2026-12");
+ const january=get("2026-12-31T23:00:00Z");
+ assert.equal(january.officialVerification.validFor,"2027-01");
+ assert.match(january.officialVerification.sourceUrl,/ZPSCAU_20270101\.pdf$/);
+ assert.equal(january.officialVerification.copayKc,null);
+ assert.equal(january.displayAmountKc,3408);
+ assert.equal(get("2027-01-31T22:59:59Z").displayAmountKc,3408);
+ assert.equal(get("2027-01-31T23:00:00Z").displayAmountKc,null);
+ assert.equal(get("2027-01-31T23:00:00Z").freshnessStatus,"stale");
  assert.equal(get("invalid").displayAmountKc,null);
 });

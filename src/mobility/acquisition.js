@@ -23,6 +23,19 @@ const DECEMBER_2026 = Object.freeze({
   userMessage: "Oficiální finální Seznam ZP SÚKL k 1. 12. 2026 (strana 11, kód 5005963) uvádí pro IDEAL ROLLATOR 3061982 úhradu 3 408 Kč platnou pro prosinec 2026. Individuální nárok ani konečný doplatek tím nejsou potvrzeny; před pořízením je stále potřeba splnit aktuální podmínky a správný postup ePoukazu."
 });
 
+const OFFICIAL_SUKL_JANUARY_2027_PDF = "https://eud.sukl.gov.cz/pub/deska/40000001/athena/26V01CGV@SUKLAA/26D0WH9O@SUKLAA/ZPSCAU_20270101.pdf";
+const JANUARY_2027 = Object.freeze({
+  checkedAt: "2026-12-31",
+  sourceUrl: OFFICIAL_SUKL_JANUARY_2027_PDF,
+  officialVerification: Object.freeze({
+    ...DECEMBER_2026.officialVerification,
+    sourceUrl: OFFICIAL_SUKL_JANUARY_2027_PDF,
+    validFor: "2027-01",
+    validThrough: "2027-01-31"
+  }),
+  userMessage: "Oficiální finální Seznam ZP SÚKL k 1. 1. 2027 (strana 10, kód 5005963) uvádí pro IDEAL ROLLATOR 3061982 úhradu 3 408 Kč platnou pro leden 2027. Individuální nárok ani konečný doplatek tím nejsou potvrzeny; před pořízením je stále potřeba splnit aktuální podmínky a správný postup ePoukazu."
+});
+
 function pragueDay(now) {
   const instant = now instanceof Date ? now : new Date(now);
   if (!Number.isFinite(instant.getTime())) return null;
@@ -77,7 +90,7 @@ export const MOBILITY_ACQUISITION = Object.freeze({
       providerId: "rehakomp-cz",
       providerName: "RehaKomp",
       url: "https://www.rehakomp.cz/venkovni-a-vnitrni-choditka-berle-hole/110-ctyrkolove-choditko-rollator.html",
-      checkedAt: "2026-10-06",
+      checkedAt: "2026-12-31",
       pricing: {
         perDayKc: 12,
         perMonthKc: 360,
@@ -105,10 +118,12 @@ export function getReimbursementGuidance(productIds = [], now = new Date()) {
     .map((item) => {
       const day = pragueDay(now);
       const base = item.evidence.reimbursement;
-      // Keep November authoritative until the Prague calendar reaches December.
-      // The final December list was published before its effective month.
-      const reimbursement = item.productId === "meyra-ideal-3061982" && day && day >= "2026-12-01"
-        ? { ...base, ...DECEMBER_2026 } : base;
+      // Each final list was published before its effective month. Switch only
+      // when the Prague calendar reaches that month.
+      const monthly = !day ? null : day >= "2027-01-01" ? JANUARY_2027
+        : day >= "2026-12-01" ? DECEMBER_2026 : null;
+      const reimbursement = item.productId === "meyra-ideal-3061982" && monthly
+        ? { ...base, ...monthly } : base;
       const official = reimbursement.officialVerification;
       const ageWindow = Math.max(EVIDENCE_FRESHNESS_DAYS.reimbursementClaim,
         (Date.parse(official.validThrough) - Date.parse(reimbursement.checkedAt)) / 86400000);

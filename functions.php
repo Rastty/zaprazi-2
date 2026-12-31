@@ -138,7 +138,7 @@ function zaprazi_2_release_integrity_ok() {
     'src/mobility/engine.js' => 'a984f601e37866c2e7f60016c6e4a7b0ef6bafeb',
     'src/mobility/offer-fit-gate.js' => 'ee8682d2d306fdd261df62cdc5bc9f54a4ae0f6c',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
-    'src/mobility/acquisition.js' => '0da64640a60178a862e8b5087aa91ffc293bde6f',
+    'src/mobility/acquisition.js' => '5a45b81c553029a663096ac1785305a4275cb958',
   ) );
   $files = array_merge( $files, array_keys( $critical_git_blobs ) );
 
@@ -1505,15 +1505,15 @@ function zaprazi_2_resource_faq_schema() {
         'answer'   => 'Ne automaticky. Maloobchodní prodej a výdej prostředku na poukaz jsou odlišné cesty. Před objednáním ověřte, zda konkrétní výdejce ePoukaz pro daný prostředek zpracuje.',
       ),
       array(
-        'question' => 'Je listopadová úhrada 3 408 Kč automatickým nárokem bez doplatku?',
-        'answer'   => 'Ne. SÚKL v oficiálním listopadovém seznamu uvádí u IDEAL ROLLATOR 3061982, kód 5005963, úhradu 3 408 Kč. To ale nepotvrzuje individuální nárok ani konečný doplatek, možnost uplatnit ePoukaz u libovolného e-shopu nebo zaměnitelnost podobně pojmenovaných modelů. Po 30. 11. 2026 už jde o historický údaj.',
+        'question' => 'Je úhrada 3 408 Kč v seznamu SÚKL automatickým nárokem bez doplatku?',
+        'answer'   => 'Ne. SÚKL v oficiálních seznamech pro listopad 2026 až leden 2027 uvádí u IDEAL ROLLATOR 3061982, kód 5005963, úhradu 3 408 Kč. To ale nepotvrzuje individuální nárok ani konečný doplatek, možnost uplatnit ePoukaz u libovolného e-shopu nebo zaměnitelnost podobně pojmenovaných modelů. Po 31. 1. 2027 už jde o historický údaj.',
       ),
     );
   } elseif ( zaprazi_2_is_rental_walker_page() ) {
     $faq = array(
       array(
         'question' => 'Kolik stojí půjčení rollátoru na měsíc?',
-        'answer'   => 'V ověřeném ceníku RehaKomp bylo 6. 10. 2026 čtyřkolové venkovní chodítko za 360 Kč měsíčně. MEYRA uváděla kategorii chodítek za 600 Kč měsíčně. Ceny a dostupnost se mohou změnit.',
+        'answer'   => 'V ověřeném ceníku RehaKomp bylo 31. 12. 2026 čtyřkolové venkovní chodítko za 360 Kč měsíčně. MEYRA uváděla kategorii chodítek za 600 Kč měsíčně. Ceny a dostupnost se mohou změnit.',
       ),
       array(
         'question' => 'Platí se při půjčení chodítka kauce?',

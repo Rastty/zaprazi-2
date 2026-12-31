@@ -23,8 +23,8 @@ const renderRentalAt = date => {
 };
 
 test("rental calculator renders through the last verified day, then fails closed",()=>{
-  const lastDay=renderRentalAt("2026-12-29");
-  const expired=renderRentalAt("2026-12-30");
+  const lastDay=renderRentalAt("2027-01-30");
+  const expired=renderRentalAt("2027-01-31");
   assert.match(lastDay,/<form id="zp-walker-rental-budget"/);
   assert.deepEqual([...lastDay.matchAll(/data-monthly-price="(\d+)"/g)].map(m=>Number(m[1])),[360,300,330,480,480,360,360,600]);
   assert.match(lastDay,/Spočítat orientační půjčovné/);
@@ -39,7 +39,7 @@ test("rental calculator renders through the last verified day, then fails closed
 });
 
 test("expired rendered cards, FAQ and source notes disclose historical rental amounts",()=>{
-  const expired=renderRentalAt("2026-12-30");
+  const expired=renderRentalAt("2027-01-31");
   const prices=expired.slice(expired.indexOf('<section id="ceny"'),expired.indexOf('<section id="rozpocet-pujceni-choditka"'));
   assert.match(prices,/historicky 12 Kč \/ den/);
   assert.match(prices,/historicky 360 Kč/);
@@ -56,12 +56,12 @@ test("expired rendered cards, FAQ and source notes disclose historical rental am
 });
 
 test("dated rental entry and provider links never claim live pricing after expiry",()=>{
-  const fresh=renderRentalAt("2026-12-29");
-  const expired=renderRentalAt("2026-12-30");
-  assert.match(fresh,/kolik stojí konkrétní příklady v roce 2026/);
+  const fresh=renderRentalAt("2027-01-30");
+  const expired=renderRentalAt("2027-01-31");
+  assert.match(fresh,/kolik stojí konkrétní příklady podle ceníků z 31/);
   assert.doesNotMatch(fresh,/jak ověřit cenu místo zastaralých příkladů/);
   assert.match(expired,/jak ověřit cenu místo zastaralých příkladů z roku 2026/);
-  assert.doesNotMatch(expired,/kolik stojí konkrétní příklady v roce 2026/);
+  assert.doesNotMatch(expired,/kolik stojí konkrétní příklady podle ceníků z 31/);
   assert.match(expired,/ověřte platnou cenu a dostupnost přímo u půjčovny/);
   assert.doesNotMatch(expired,/Aktuální ceník (RehaKomp|MEYRA)/);
   assert.equal((expired.match(/Ověřit cenu u RehaKomp/g)||[]).length,2);
@@ -73,7 +73,7 @@ test("dated rental entry and provider links never claim live pricing after expir
 });
 
 test("manufacturer instructions and rollator transport warning survive both rental price states",()=>{
-  for(const date of ["2026-12-29","2026-12-30"]){
+  for(const date of ["2027-01-30","2027-01-31"]){
     const html=renderRentalAt(date);
     const start=html.indexOf('id="zp-otazky-pujcovna"');
     const end=html.indexOf("</section>",start);
@@ -87,7 +87,7 @@ test("manufacturer instructions and rollator transport warning survive both rent
 });
 
 test("rental is never presented as an unsupervised suitability trial after surgery",()=>{
-  for(const date of ["2026-12-29","2026-12-30"]){
+  for(const date of ["2027-01-30","2027-01-31"]){
     const html=renderRentalAt(date);
     assert.match(html,/Samotné zapůjčení neprokazuje, že je pomůcka pro konkrétního člověka vhodná/);
     assert.match(html,/bezpečně vybraný typ i jeho parametry už máte ověřené/);

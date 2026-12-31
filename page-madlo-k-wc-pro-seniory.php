@@ -4,7 +4,7 @@
 Template Name: Zápraží — Madlo k WC pro seniory
 */
 $zp_support_price_date = current_time( 'Y-m-d' );
-$zp_support_prices_fresh = $zp_support_price_date >= '2026-11-28' && $zp_support_price_date <= '2026-12-28';
+$zp_support_prices_fresh = $zp_support_price_date >= '2026-12-31' && $zp_support_price_date <= '2027-01-30';
 get_header();
 ?>
 <main id="main-content" class="zp-editorial-long-hero zp-bathroom-editorial" tabindex="-1">
@@ -113,20 +113,20 @@ get_header();
       <div class="zp-walker-compare-grid zp-walker-compare-grid-two">
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P2131</h3><p class="zp-walker-compare-model">Pevné plastové protiskluzové madlo</p>
-          <?php if ( $zp_support_prices_fresh ) : ?><p><strong>343–449 Kč</strong> · rozmezí tří zobrazených variant v katalogu 28. 11. 2026; bez instalace.</p><?php else : ?><p>Aktuální cenu a variantu ověřte v katalogu.</p><?php endif; ?>
+          <?php if ( $zp_support_prices_fresh ) : ?><p><strong>343–449 Kč</strong> · rozmezí tří zobrazených variant v katalogu 31. 12. 2026; bez instalace.</p><?php else : ?><p>Aktuální cenu a variantu ověřte v katalogu.</p><?php endif; ?>
           <dl><div><dt>Délky</dt><dd>30 / 40 / 45 cm</dd></div><div><dt>Odstup od stěny</dt><dd>5,5 cm</dd></div><div><dt>Nosnost výrobku</dt><dd>100 kg</dd></div><div><dt>Hmotnost podle délky</dt><dd>0,4 / 0,5 / 0,55 kg</dd></div><div><dt>Dodané šrouby</dt><dd>6 ks</dd></div><div><dt>Konstrukce</dt><dd>Pevná nástěnná</dd></div></dl>
           <p>Dodané šrouby nejsou důkaz kompatibility s vaší stěnou. Podklad, upevnění, polohu a očekávaný způsob zatěžování musí posoudit kompetentní montážník. Nevybírejte délku pouze podle ceny.</p>
           <p class="zp-muted-copy">Zdroj parametrů: produktový list UNIZDRAV P2131, kontrola 28. 11. 2026.</p><p><a class="zp-link-btn" href="#poradce-opora-wc">Ověřit vhodnost a možnosti pořízení</a></p>
         </article>
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P2015</h3><p class="zp-walker-compare-model">Nastavitelná rámová toaletní opora</p>
-          <?php if ( $zp_support_prices_fresh ) : ?><p><strong>1 123 Kč</strong> · katalogová cena 28. 11. 2026; bez případné montáže a dopravy.</p><?php else : ?><p>Aktuální cenu ověřte v katalogu.</p><?php endif; ?>
+          <?php if ( $zp_support_prices_fresh ) : ?><p><strong>1 210 Kč</strong> · katalogová cena 31. 12. 2026; bez případné montáže a dopravy.</p><?php else : ?><p>Aktuální cenu ověřte v katalogu.</p><?php endif; ?>
           <dl><div><dt>Celková šířka</dt><dd>53–63 cm</dd></div><div><dt>Hloubka</dt><dd>47 cm</dd></div><div><dt>Výška</dt><dd>64–74 cm</dd></div><div><dt>Nosnost</dt><dd>100 kg</dd></div><div><dt>Rozteč upevnění</dt><dd>14,4 cm</dd></div><div><dt>Materiál</dt><dd>Hliník</dd></div></dl>
           <p>Rozsah šířky rámu není rozsahem šířky WC mísy. Ověřte způsob uchycení v návodu, polohu přívodů, přístup k nádržce i dostatek místa pro chodidla. Rám nesmí být nestabilní.</p>
           <p class="zp-muted-copy">Zdroj parametrů: produktový list UNIZDRAV P2015, kontrola 28. 11. 2026.</p><p><a class="zp-link-btn" href="#poradce-opora-wc">Ověřit vhodnost a možnosti pořízení</a></p>
         </article>
       </div>
-      <p class="zp-muted-copy">Podklady z katalogových stránek načtené 28. 11. 2026. Ceny představují časově omezený snímek, nikoli nabídku Zápraží, potvrzenou dostupnost ani hrazenou cenu. Po uplynutí kontrolního intervalu se skryjí. Zdrojové odkazy nejsou partnerské nákupní výzvy.</p>
+      <p class="zp-muted-copy">Technické podklady načtené 28. 11. 2026, ceny znovu ověřené 31. 12. 2026. Ceny představují časově omezený snímek, nikoli nabídku Zápraží, potvrzenou dostupnost ani hrazenou cenu. Po uplynutí kontrolního intervalu se skryjí. Zdrojové odkazy nejsou partnerské nákupní výzvy.</p>
       <h3>Modelová koupelna: mezi stěnou a skříňkou je 58 cm</h3>
       <p>Pokud je nejmenší skutečná volná šířka 58 cm, rám nastavený na 53 cm by měl čistě geometricky celkový rozdíl 5 cm; při nastavení 63 cm by naopak chybělo 5 cm. Tato čísla nejsou bezpečnostní rezervou ani potvrzením, že se člověk může mezi rámem a stěnou pohybovat. Zkontrolujte skutečné umístění mísy, vhodné upevnění, přístup, pohyb paží a nohou a možnost bezpečného přesunu. U pevného madla je rozhodující jiné měření: poloha dosažitelného úchopu a skutečný nosný podklad.</p>
       <h3>Kolik stojí celé řešení, nikoli jen samotné madlo?</h3>

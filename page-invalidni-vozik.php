@@ -5,7 +5,7 @@ Template Name: Zápraží — Invalidní vozík
 */
 // Dated editorial price observations; expire after the existing 30-day offer window.
 $zp_wc_today = current_time( 'Y-m-d' );
-$zp_wc_prices_fresh = $zp_wc_today >= '2026-11-28' && $zp_wc_today <= '2026-12-28';
+$zp_wc_prices_fresh = $zp_wc_today >= '2026-12-31' && $zp_wc_today <= '2027-01-30';
 get_header();
 ?>
 <main id="main-content" tabindex="-1">
@@ -196,7 +196,7 @@ get_header();
       <p class="zp-kicker">Tři konkrétní modely · čtyři rozměrové příklady</p>
       <h2 id="zp-wheelchair-comparison-title" class="zp-section-title">Mechanický nebo elektrický invalidní vozík: srovnání rozměrů, hmotnosti a ceny</h2>
       <p class="zp-guide-quick-answer"><strong>Šířka sedu, celková šířka a hmotnost rozhodují o různých věcech.</strong> Vhodnost sedu pro člověka ověřte samostatně; průchod dveřmi změřte na skutečné trase a způsob přepravy konzultujte s dodavatelem. U elektrického vozíku přidejte bezpečné ovládání, nabíjení a odborné posouzení trasy.</p>
-      <p>Tři modely jednoho dodavatele představují odlišné konstrukce. Nejde o žebříček trhu, test v terénu ani doporučení konkrétnímu člověku. Technické parametry a cenový snímek veřejných katalogů byly ověřeny 28. 11. 2026.</p>
+      <p>Tři modely jednoho dodavatele představují odlišné konstrukce. Nejde o žebříček trhu, test v terénu ani doporučení konkrétnímu člověku. Technické parametry byly ověřeny 28. 11. 2026, ceny znovu 31. 12. 2026.</p>
       <div class="zp-walker-compare-grid">
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV Basic P4384</h3>
@@ -326,7 +326,7 @@ get_header();
       <details>
         <summary>Kolik stojí mechanický a elektrický invalidní vozík?</summary>
         <?php if ( $zp_wc_prices_fresh ) : ?>
-          <p>V příkladech z 28. 11. 2026 stál základní mechanický model 3 610 Kč, odlehčený od 7 205 Kč a elektrický model 48 440 Kč. Ceny platí pouze jako datované pozorování; nejde o celé cenové rozpětí trhu.</p>
+          <p>V příkladech z 31. 12. 2026 stál základní mechanický model 3 610 Kč, odlehčený od 7 205 Kč a elektrický model 48 440 Kč. Ceny platí pouze jako datované pozorování; nejde o celé cenové rozpětí trhu.</p>
         <?php else : ?>
           <p>Ceny se liší podle typu, sedu, kol, baterie a služeb. Starší cenový snímek už nezobrazujeme.</p>
         <?php endif; ?>

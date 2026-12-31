@@ -5,7 +5,7 @@ Template Name: Zápraží — Polohovací postel
 */
 // Retail snapshot follows the existing 30-day offer freshness policy.
 $zp_bed_catalog_date = current_time( 'Y-m-d' );
-$zp_bed_catalog_prices_fresh = $zp_bed_catalog_date >= '2026-11-28' && $zp_bed_catalog_date <= '2026-12-28';
+$zp_bed_catalog_prices_fresh = $zp_bed_catalog_date >= '2026-12-31' && $zp_bed_catalog_date <= '2027-01-30';
 get_header();
 ?>
 <main id="main-content" tabindex="-1">
@@ -146,7 +146,7 @@ get_header();
       <p class="zp-kicker">Tři konkrétní modely · domácí péče</p>
       <h2 id="zp-bed-comparison-title" class="zp-section-title">Elektrická polohovací postel: srovnání CLASSIC, Hospital a Multibed</h2>
       <p class="zp-guide-quick-answer"><strong>Nejlevnější ani nejužší postel nemusí být ta vhodná.</strong> Porovnejte rozměr celého rámu, výšku lehací plochy, dovolenou hmotnost uživatele a to, zda je v ceně matrace. U člověka, který potřebuje pomoc při přesunu nebo složitější péči, začněte odborným posouzením.</p>
-      <p>Jde o tři přesně identifikované modely jednoho dodavatele, nikoli žebříček celého trhu. Katalogové údaje a ceny byly načteny 28. 11. 2026; cena ani dostupnost nejsou garantované a celkové náklady se mohou lišit.</p>
+      <p>Jde o tři přesně identifikované modely jednoho dodavatele, nikoli žebříček celého trhu. Katalogové údaje byly načteny 28. 11. 2026, ceny znovu 31. 12. 2026; cena ani dostupnost nejsou garantované a celkové náklady se mohou lišit.</p>
       <div class="zp-walker-compare-grid">
         <article class="zp-walker-compare-card">
           <h3>CLASSIC P2777</h3>
@@ -172,7 +172,7 @@ get_header();
           <h3>Hospital P4707</h3>
           <p class="zp-walker-compare-model">Robustní rám, centrální brzda</p>
           <?php if ( $zp_bed_catalog_prices_fresh ) : ?>
-          <p><strong>35 039 Kč</strong> · při načtení katalogu uvedeno „zboží je na cestě“</p>
+          <p><strong>35 039 Kč</strong> · při načtení katalogu uvedeno skladem</p>
           <?php else : ?>
           <p><strong>Cenu a dostupnost ověřte v katalogu.</strong> Cenový snímek již není aktuální.</p>
           <?php endif; ?>
@@ -281,7 +281,7 @@ get_header();
       <details>
         <summary>Kolik stojí elektrická polohovací postel pro seniora?</summary>
         <?php if ( $zp_bed_catalog_prices_fresh ) : ?>
-          <p>Ve třech veřejných katalogových příkladech načtených 28. 11. 2026 byly uvedeny ceny 20 441 Kč, 35 039 Kč a 33 390 Kč. Některé modely nemají matraci v ceně. <a class="zp-text-link" href="#srovnani-polohovacich-posteli">Porovnejte přesné modely a vybavení</a>; skutečnou celkovou cenu včetně dopravy a montáže si nechte potvrdit.</p>
+          <p>Ve třech veřejných katalogových příkladech načtených 31. 12. 2026 byly uvedeny ceny 20 441 Kč, 35 039 Kč a 33 390 Kč. Některé modely nemají matraci v ceně. <a class="zp-text-link" href="#srovnani-polohovacich-posteli">Porovnejte přesné modely a vybavení</a>; skutečnou celkovou cenu včetně dopravy a montáže si nechte potvrdit.</p>
         <?php else : ?>
           <p>Starší cenové údaje zde již nezobrazujeme. <a class="zp-text-link" href="#srovnani-polohovacich-posteli">Porovnejte přesné modely a vybavení</a> a ověřte aktuální nabídky, matraci, dopravu a montáž přímo u prodejce.</p>
         <?php endif; ?>

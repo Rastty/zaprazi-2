@@ -1,10 +1,10 @@
 <?php
-/* ZP_RELEASE_0_8_268 */
+/* ZP_RELEASE_0_8_269 */
 /*
 Template Name: Zápraží — Vstávání z křesla pro seniora
 */
 $zp_chair_date = current_time( 'Y-m-d' );
-$zp_chair_prices_fresh = $zp_chair_date >= '2026-11-29' && $zp_chair_date <= '2026-12-29';
+$zp_chair_prices_fresh = $zp_chair_date >= '2026-12-31' && $zp_chair_date <= '2027-01-30';
 get_header();
 ?>
 <main id="main-content" tabindex="-1">
@@ -109,7 +109,7 @@ get_header();
       <div class="zp-walker-compare-grid zp-walker-compare-grid-two">
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV COMFORT+ P4819</h3><p class="zp-walker-compare-model">Látkové křeslo s aktivním zdvihem</p>
-          <?php if ( $zp_chair_prices_fresh ) : ?><p><strong>8 360 Kč</strong> · katalogový snímek načtený 29. 11. 2026; v kopii byl uveden stav „Zboží je na cestě“.</p><?php else : ?><p>Aktuální cenu a dostupnost ověřte u dodavatele.</p><?php endif; ?>
+          <?php if ( $zp_chair_prices_fresh ) : ?><p><strong>8 360 Kč</strong> · katalogový snímek načtený 31. 12. 2026; obchod uváděl „Zboží je na cestě“.</p><?php else : ?><p>Aktuální cenu a dostupnost ověřte u dodavatele.</p><?php endif; ?>
           <dl><div><dt>Šířka × hloubka</dt><dd>79 × 113 cm</dd></div><div><dt>Celková výška</dt><dd>104 cm</dd></div><div><dt>Výška sedu</dt><dd>48 cm</dd></div><div><dt>Sedák (šířka × hloubka)</dt><dd>48 × 50 cm</dd></div><div><dt>Mezi područkami</dt><dd>47 cm</dd></div><div><dt>Délka v lehu</dt><dd>166 cm</dd></div><div><dt>Nosnost</dt><dd>130 kg</dd></div><div><dt>Čistá hmotnost</dt><dd>40 kg</dd></div></dl>
           <p>Ověřte zejména poměr mezi šířkou sedáku a skutečným prostorem mezi područkami. Dva kabelové ovladače neprokazují dva nezávislé polohovací motory.</p>
           <p class="zp-disclaimer"><strong>Omezení výrobku:</strong> dodavatel jej kvůli magnetickým částem masáže označuje za nevhodný pro osoby s kardiostimulátorem. Neřešte to pouhým vypnutím masáže; při implantovaném zařízení ověřte jiný vhodný typ s odborníkem.</p>
@@ -117,7 +117,7 @@ get_header();
         </article>
         <article class="zp-walker-compare-card">
           <h3>UNIZDRAV P3519, antracit</h3><p class="zp-walker-compare-model">Látkové vyklápěcí křeslo s masáží</p>
-          <?php if ( $zp_chair_prices_fresh ) : ?><p><strong>11 925 Kč</strong> · cena z katalogové kopie načtené 29. 11. 2026.</p><?php else : ?><p>Aktuální cenu ověřte u dodavatele.</p><?php endif; ?>
+          <?php if ( $zp_chair_prices_fresh ) : ?><p><strong>11 925 Kč</strong> · cena z katalogové kopie načtené 31. 12. 2026.</p><?php else : ?><p>Aktuální cenu ověřte u dodavatele.</p><?php endif; ?>
           <dl><div><dt>Šířka × hloubka</dt><dd>86 × 93 cm</dd></div><div><dt>Celková výška</dt><dd>110 cm</dd></div><div><dt>Hloubka sedáku</dt><dd>50 cm</dd></div><div><dt>Mezi područkami</dt><dd>54 cm</dd></div><div><dt>Délka v lehu</dt><dd>160 cm</dd></div><div><dt>Výška při vyklopení</dt><dd>145 cm</dd></div><div><dt>Nosnost</dt><dd>160 kg</dd></div><div><dt>Čistá hmotnost</dt><dd>42 kg</dd></div></dl>
           <p>Širší prostor mezi područkami může být užitečný údaj k porovnání, nikoli potvrzení vhodného sedu. Výšku sedu si vyžádejte pro tento přesný kód; nepřebírejte údaj jiné barevné varianty nebo řady.</p>
           <p class="zp-disclaimer"><strong>Omezení výrobku:</strong> dodavatel jej označuje za nevhodný pro osoby s kardiostimulátorem. U jiného implantovaného elektronického zařízení se řiďte pokyny ošetřujícího lékaře a návodem.</p>
@@ -125,20 +125,20 @@ get_header();
         </article>
         <article class="zp-walker-compare-card">
           <h3>Autronic ELECTRO A05-102050</h3><p class="zp-walker-compare-model">Šedé látkové provedení, dva motory</p>
-          <?php if ( $zp_chair_prices_fresh ) : ?><p><strong>11 421 Kč</strong> · akční cena z katalogového snímku 29. 11. 2026; výnos do patra dle individuální nabídky.</p><?php else : ?><p>Aktuální cenu ověřte u dodavatele.</p><?php endif; ?>
+          <?php if ( $zp_chair_prices_fresh ) : ?><p><strong>11 421 Kč</strong> · akční cena z katalogového snímku 31. 12. 2026; výnos do patra dle individuální nabídky.</p><?php else : ?><p>Aktuální cenu ověřte u dodavatele.</p><?php endif; ?>
           <dl><div><dt>Šířka</dt><dd>82 cm</dd></div><div><dt>Hloubka min.–max.</dt><dd>98–170 cm</dd></div><div><dt>Výška max. dle katalogu</dt><dd>99 cm</dd></div><div><dt>Výška sedu max.</dt><dd>46 cm</dd></div><div><dt>Šířka sedu</dt><dd>50 cm</dd></div><div><dt>Hloubka sedu max.</dt><dd>57 cm</dd></div><div><dt>Nosnost</dt><dd>130 kg</dd></div><div><dt>Hmotnost</dt><dd>45 kg</dd></div><div><dt>Motory</dt><dd>2</dd></div></dl>
           <p>Dva motory umožňují oddělené nastavení částí křesla. Hloubka sedu je v katalogu větší než u P4819; nevybírejte hlubší sed bez zkoušky opory zad a chodidel. Katalog neuvádí masážní funkci; absence údaje není potvrzení kompatibility s implantáty.</p>
           <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://www.kupzidle.cz/p/relaxacni-kreslo-s-elektrickym-ovladanim-a-pomoci-pri-vstavani-seda-latka" target="_blank" rel="noopener noreferrer">Kupžidle – ELECTRO A05-102050</a></p></details>
         </article>
         <article class="zp-walker-compare-card">
           <h3>Timago RELAX BR (Mocca)</h3><p class="zp-walker-compare-model">Zvedací křeslo se dvěma nezávislými pohony</p>
-          <?php if ( $zp_chair_prices_fresh ) : ?><p><strong>15 990 Kč</strong> · katalog 29. 11. 2026; prodejce uvedl vyprodáno, bez termínu naskladnění.</p><?php else : ?><p>Aktuální cenu a dostupnost ověřte u dodavatele.</p><?php endif; ?>
+          <p>Cenu se nám 31. 12. 2026 nepodařilo znovu ověřit. Aktuální cenu a dostupnost zjistěte u dodavatele.</p>
           <dl><div><dt>Šířka × hloubka v sedu</dt><dd>80 × 85 cm</dd></div><div><dt>Výška v sedu</dt><dd>109 cm</dd></div><div><dt>Výška sedáku</dt><dd>51,5 cm</dd></div><div><dt>Sedák (šířka × hloubka)</dt><dd>52 × 50 cm</dd></div><div><dt>Délka v lehu</dt><dd>173 cm</dd></div><div><dt>Výška při vzpřímení</dt><dd>144 cm</dd></div><div><dt>Max. zatížení</dt><dd>130 kg</dd></div><div><dt>Hmotnost</dt><dd>43 kg</dd></div><div><dt>Krabice</dt><dd>82 × 77 × 67 cm</dd></div></dl>
           <p>Nejvyšší doložený sed z těchto příkladů neznamená nejlepší vstávání. Při zkoušce musí chodidla bezpečně dosáhnout na podlahu. Ověřte přesný kód BR a rozměry dodávané varianty; u podobně pojmenovaného RELAX mohou prodejci uvádět jiné údaje.</p>
           <details><summary>Katalogový podklad</summary><p><a class="zp-text-link" href="https://www.distrimedpomucky.cz/kompenzacni-a-zdravotnicke-pomucky/kresla-pro-seniory/elektricke-relaxacni-polohovaci-kreslo-pro-seniory-relax-1.html" target="_blank" rel="noopener noreferrer">Distrimed – TIM RELAX BR, rozměry a podmínky</a></p></details>
         </article>
       </div>
-      <p class="zp-muted-copy">Katalogové podklady načteny 29. 11. 2026; kopie mohou být několik dní staré. Ceny se po 29. 12. automaticky skryjí a nepředstavují potvrzení dnešní nabídky, dostupnosti ani nároku na úhradu. Zdrojové odkazy nejsou partnerské nákupní výzvy. Vlastní zkouška těchto modelů ani nezávislé posouzení jejich vhodnosti nejsou doloženy.</p>
+      <p class="zp-muted-copy">Zobrazené ceny znovu načteny 31. 12. 2026. Po 30. 1. 2027 se automaticky skryjí a nepředstavují potvrzení dnešní nabídky, dostupnosti ani nároku na úhradu. Zdrojové odkazy nejsou partnerské nákupní výzvy. Vlastní zkouška těchto modelů ani nezávislé posouzení jejich vhodnosti nejsou doloženy.</p>
       <h3>Pozor na podobný název: COMFORT není COMFORT+</h3>
       <p>U dříve nabízeného UNIZDRAV COMFORT P3915 popis uvádí elektrické polohování opěrky nohou a zad, nikoli doložený aktivní zdvih sedu. Katalog jej zároveň označuje za vyřazený z nabídky. Jde o příklad, proč nestačí objednat křeslo jen podle názvu. P4819 má zvedací funkci výslovně uvedenou. <a class="zp-text-link" href="https://unizdrav.cz/zbozi/3915/relaxacni-polohovaci-kreslo-comfort-antracitova-latka" target="_blank" rel="noopener noreferrer">Podklad k odlišnému P3915</a>.</p>
       <h3 id="prostor-zvedaci-kreslo">Vejde se zvedací křeslo do prostoru širokého 85 cm?</h3>

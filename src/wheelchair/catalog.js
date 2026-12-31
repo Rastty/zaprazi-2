@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_268
+// ZP_RELEASE_0_8_269
 import { isVerifiedProductionProduct } from "../decision/product-identity-gate.js";
 export const WHEELCHAIR_PRODUCTS = Object.freeze([
   {
@@ -37,7 +37,7 @@ export const WHEELCHAIR_PRODUCTS = Object.freeze([
         url: "https://unizdrav.cz/zbozi/4384/invalidni-vozik-unizdrav-basic",
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
-        checkedAt: "2026-11-29",
+        checkedAt: "2026-12-31",
         priceSnapshotKc: 3610,
         availabilitySnapshot: "in_stock"
       }
@@ -129,7 +129,7 @@ export const WHEELCHAIR_PRODUCTS = Object.freeze([
         url: "https://unizdrav.cz/zbozi/2961/elektricky-invalidni-vozik-46-cm",
         affiliateUrl: null,
         acquisitionMode: "direct_pay",
-        checkedAt: "2026-11-29",
+        checkedAt: "2026-12-31",
         priceSnapshotKc: 48440,
         availabilitySnapshot: "in_stock"
       }

@@ -177,8 +177,8 @@ test("insurance resource page fails closed after the verified SÚKL month expire
   assert.match(page, /current_time\( 'Y-m-d' \)/);
   assert.match(page, /\$zp_sukl_is_current/);
   assert.match(page, /Poslední ověřený záznam už není aktuální/);
-  assert.match(page, /Po 31\. 12\. 2026 ji nepovažujte za současný údaj/);
-  assert.match(page, /Historická úhrada v prosincovém seznamu/);
+  assert.match(page, /Po 31\. 1\. 2027 ji nepovažujte za současný údaj/);
+  assert.match(page, /Historická úhrada v lednovém seznamu/);
 });
 
 
@@ -198,7 +198,7 @@ test("resource registry creates insurance and rental pages without overwriting c
   assert.match(rental, /360 Kč/);
   assert.match(rental, /600 Kč/);
   assert.match(rental, /1 000 Kč/);
-  assert.match(rental, /2026-12-29/);
+  assert.match(rental, /2027-01-30/);
   assert.match(rental, /historick/i);
 
   assert.match(insurance, /zpětně proplatit/i);
@@ -995,7 +995,7 @@ test("high-intent resource FAQ schema mirrors visible insurance and rental FAQs"
     "Je každé chodítko hrazené pojišťovnou?",
     "Musím mít od roku 2026 papírový poukaz?",
     "Mohu chodítko s ePoukazem koupit v libovolném e-shopu?",
-    "Je listopadová úhrada 3 408 Kč automatickým nárokem bez doplatku?"
+    "Je úhrada 3 408 Kč v seznamu SÚKL automatickým nárokem bez doplatku?"
   ];
 
   const rentalQuestions = [
@@ -1015,7 +1015,7 @@ test("high-intent resource FAQ schema mirrors visible insurance and rental FAQs"
     assert.ok(rental.includes(question));
   }
 
-  assert.match(functions, /Po 30\. 11\. 2026 už jde o historický údaj/);
+  assert.match(functions, /Po 31\. 1\. 2027 už jde o historický údaj/);
   assert.match(functions, /Ceny a dostupnost se mohou změnit/);
 });
 

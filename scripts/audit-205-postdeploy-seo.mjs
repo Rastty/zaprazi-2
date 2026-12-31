@@ -294,6 +294,9 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
   // PR-only predecessor readback; never certify 28 newly dated pages on live 0.8.267.
   if(event==="pull_request"&&sourceRelease==="0.8.268"&&liveRelease==="0.8.267")
     return {dates:PREDEPLOY_267_MATERIAL_DATES,mode:"predeploy_verified_267_dates_only"};
+  // 0.8.269 re-verifies dated prices and the monthly SÚKL row; no material date changes.
+  if(event==="pull_request"&&sourceRelease==="0.8.269"&&liveRelease==="0.8.268")
+    return {dates:SOURCE_DATES,mode:"predeploy_verified_268_dates_only"};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

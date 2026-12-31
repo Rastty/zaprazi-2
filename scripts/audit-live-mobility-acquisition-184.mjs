@@ -95,6 +95,24 @@ export function assertMonthlySuklEvidence(html,pragueDate,release=SOURCE_THEME_R
 
   const rendered=clean(html);
   const decemberRelease=major>0||minor>8||(minor===8&&patch>=250);
+  // 0.8.269 adds the separately verified January 2027 record.
+  const januaryRelease=major>0||minor>8||(minor===8&&patch>=269);
+  if(januaryRelease && pragueDate>="2027-01-01"){
+    assert.doesNotMatch(rendered,/Úhrada v aktuálním prosincovém seznamu|<h2>\s*Prosinec 2026: úhrada/i,"December no longer current");
+    if(pragueDate<="2027-01-31"){
+      assert.match(rendered,/<h2>\s*Leden 2027: úhrada 3\s*408 Kč\./i,"Current January headline missing");
+      assert.match(rendered,/IDEAL ROLLATOR 3061982,\s*kód 5005963/i,"January model and code missing");
+      assert.match(rendered,/Úhrada v aktuálním lednovém seznamu/i,"January month label missing");
+      assert.match(rendered,/sukl374803\/2026/i,"Exact January notice missing");
+      assert.ok(rendered.includes("https://eud.sukl.gov.cz/pub/deska/40000001/athena/26V01CGV@SUKLAA/26D0WH9O@SUKLAA/ZPSCAU_20270101.pdf"),"Exact January official PDF missing");
+      return {status:"january_record_verified_current_month"};
+    }
+    assert.match(rendered,/<h2>\s*Poslední ověřený záznam už není aktuální\./i,"Expired January stale headline missing");
+    assert.match(rendered,/class=["']zp-stale-evidence["']/i,"Expired January warning missing");
+    assert.match(rendered,/Historická úhrada v lednovém seznamu/i,"January historical label missing");
+    assert.doesNotMatch(rendered,/Úhrada v aktuálním lednovém seznamu|<h2>\s*Leden 2027: úhrada/i,"January amount still current");
+    return {status:"january_record_expired_fail_closed"};
+  }
   if(decemberRelease && pragueDate>="2026-12-01"){
     assert.doesNotMatch(rendered,/Úhrada v aktuálním listopadovém seznamu|<h2>\s*Listopad 2026: úhrada/i,"November no longer current");
     if(pragueDate<="2026-12-31"){
@@ -175,7 +193,7 @@ export function assertMobilityAcquisition(pages,release){
 // It is intentionally read-only: no Advisor answers, merchant clicks or storage.
 export function assertMobility185UX(pages,pragueDate,rentalFreshThrough="2026-11-06"){
   assert.match(pragueDate,/^\d{4}-\d{2}-\d{2}$/,"Expected Prague calendar date");
-  assert.ok(["2026-11-06","2026-12-09","2026-12-29"].includes(rentalFreshThrough),
+  assert.ok(["2026-11-06","2026-12-09","2026-12-29","2027-01-30"].includes(rentalFreshThrough),
     "Accept only source-verified rental evidence expiry");
   const rental=clean(pages.rental),measuring=clean(pages.measuring);
   assert.ok(isExactAnchor(rental,"zp-otazky-pujcovna"),
@@ -266,7 +284,7 @@ export function assertMobility185UX(pages,pragueDate,rentalFreshThrough="2026-11
       "Expired rental price cards need a visible stale-evidence warning");
     const priceValues=[...priceSection.matchAll(/<dd\b[^>]*>([\s\S]*?)<\/dd>/gi)]
       .map(m=>m[1].replace(/<[^>]*>/g,"").replace(/\s+/g," ").trim());
-    const expanded=rentalFreshThrough==="2026-12-29";
+    const expanded=rentalFreshThrough>="2026-12-29";
     assert.equal(priceValues.length,expanded?24:9,
       expanded?"Expected all 24 displayed rental rates/deposits in eight cards":"Expected all nine displayed rental rates/deposits in three provider cards");
     for(const value of priceValues){
@@ -285,7 +303,7 @@ export function assertMobility185UX(pages,pragueDate,rentalFreshThrough="2026-11
   }else{
     assert.match(rental,/<form\b[^>]*id="zp-walker-rental-budget"/i,
       "Current-window calculator unexpectedly missing");
-    if(rentalFreshThrough==="2026-12-29"){
+    if(rentalFreshThrough>="2026-12-29"){
       const rates=[...rental.matchAll(/data-monthly-price="(\d+)"/g)].map(m=>Number(m[1]));
       assert.deepEqual(rates,[360,300,330,480,480,360,360,600],"Eight exact verified rental rate choices");
     }

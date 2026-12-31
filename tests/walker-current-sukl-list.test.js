@@ -37,21 +37,33 @@ test("November 5005963 amount is verified in final SÚKL PDF, not a generic publ
   assert.match(november,/Úhrada není automatický nárok/);
 });
 
-test("December activates only its own verified record; January fails closed",()=>{
+test("January activates only its own verified record",()=>{
+  const html=renderAt("2027-01-01");
+  assert.match(html,/Leden 2027: úhrada 3 408 Kč/);
+  assert.match(html,/Úhrada v aktuálním lednovém seznamu/);
+  assert.match(html,/ZPSCAU_20270101\.pdf/);
+  assert.match(html,/sukl374803\/2026/);
+  assert.match(html,/strana 10 z 91/);
+
+  assert.doesNotMatch(html,/v aktuálním prosincovém seznamu|Prosinec 2026: úhrada|class="zp-stale-evidence"/);
+  assert.doesNotMatch(renderAt("2026-12-31"),/Leden 2027|lednovém seznamu/);
+});
+
+test("December activates only its own verified record; February fails closed",()=>{
   const december=renderAt("2026-12-01");
-  const january=renderAt("2027-01-05");
+  const february=renderAt("2027-02-01");
   assert.match(december,/Prosinec 2026: úhrada 3 408 Kč/);
   assert.match(december,/Úhrada v aktuálním prosincovém seznamu/);
   assert.match(december,/ZPSCAU_20261201\.pdf/);
   assert.match(december,/sukl343339\/2026/);
   assert.match(december,/strana 11 z 92/);
   assert.doesNotMatch(december,/Úhrada v aktuálním listopadovém seznamu/);
-  for(const html of [january]){
+  for(const html of [february]){
     assert.doesNotMatch(html,/Úhrada v aktuálním listopadovém seznamu/);
     assert.doesNotMatch(html,/Listopad 2026: úhrada 3 408 Kč/);
-    assert.match(html,/Historická úhrada v prosincovém seznamu/);
+    assert.match(html,/Historická úhrada v lednovém seznamu/);
     assert.match(html,/Poslední ověřený záznam už není aktuální/);
-    assert.match(html,/Po 31\. 12\. 2026 ji nepovažujte za současný údaj/);
+    assert.match(html,/Po 31\. 1\. 2027 ji nepovažujte za současný údaj/);
     assert.match(html,/úřední desku SÚKL — Seznamy ZP/);
     assert.match(html,/href="https:\/\/eud\.sukl\.gov\.cz\/pub\/deska\/40000001\/athena\/\?kategorie_id=11"/);
     assert.doesNotMatch(html,/Listopad 2026 — konkrétní řádek ověřen 10\. 11\./);
@@ -59,7 +71,7 @@ test("December activates only its own verified record; January fails closed",()=
 });
 
 test("new source handoff never invents individual reimbursement or bypasses the Mobility decision",()=>{
-  for(const date of ["2026-10-31","2026-11-10","2026-12-01","2027-01-05"]){
+  for(const date of ["2026-10-31","2026-11-10","2026-12-01","2027-01-05","2027-02-01"]){
     const html=renderAt(date);
     assert.match(html,/Ověřit vhodný typ v poradci/);
     assert.match(html,/Porovnat typy chodítek/);

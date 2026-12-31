@@ -154,3 +154,16 @@ test("0.8.250 monthly acceptance distinguishes publication, December and January
  const expired=novemberHistorical.replace("listopadovém","prosincovém");
  assert.equal(assertMonthlySuklEvidence(expired,"2027-01-01","0.8.250").status,"december_record_expired_fail_closed");
 });
+
+test("0.8.269 monthly acceptance requires the January record and expires it in February",()=>{
+  const pdf="https://eud.sukl.gov.cz/pub/deska/40000001/athena/26V01CGV@SUKLAA/26D0WH9O@SUKLAA/ZPSCAU_20270101.pdf";
+  const jan='<h2>Leden 2027: úhrada 3 408 Kč.</h2><p>IDEAL ROLLATOR 3061982, kód 5005963 sukl374803/2026</p>'+
+    '<span>Úhrada v aktuálním lednovém seznamu</span><a href="'+pdf+'">PDF</a>';
+  const expired='<h2>Poslední ověřený záznam už není aktuální.</h2><p class="zp-stale-evidence">x</p>'+
+    '<span>Historická úhrada v lednovém seznamu</span>';
+  assert.equal(assertMonthlySuklEvidence(jan,"2027-01-01","0.8.269").status,"january_record_verified_current_month");
+  assert.equal(assertMonthlySuklEvidence(expired,"2027-02-01","0.8.269").status,"january_record_expired_fail_closed");
+  assert.throws(()=>assertMonthlySuklEvidence(jan,"2027-02-01","0.8.269"));
+  assert.throws(()=>assertMonthlySuklEvidence(jan.replace(pdf,"https://example.org/"),"2027-01-01","0.8.269"));
+  assert.throws(()=>assertMonthlySuklEvidence(jan,"2027-01-01","0.8.268"));
+});

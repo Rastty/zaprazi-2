@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_268
+// ZP_RELEASE_0_8_269
 // Local-only optional cost worksheet. No prices, health data or analytics are sent or stored.
 function compareBedCosts({months,monthlyRent,rentalExtras,purchaseTotal}) {
   const whole=(value,min,max)=>{

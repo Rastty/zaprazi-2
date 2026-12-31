@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_268 */
+/* ZP_RELEASE_0_8_269 */
 /*
 Template Name: Zápraží — Toaletní židle pro seniory
 */

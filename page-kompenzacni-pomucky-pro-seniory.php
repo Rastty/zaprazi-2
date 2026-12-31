@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Kompenzační pomůcky pro seniory
 */
@@ -119,7 +119,7 @@ get_header();
       </div>
 
       <div class="zp-panel">
-        <h3>Co v roce 2026 znamená ePoukaz?</h3>
+        <h3>Co v roce 2027 znamená ePoukaz?</h3>
         <p>Od 1. ledna 2026 je ePoukaz standardní elektronickou formou předpisu zdravotnických prostředků. Samotné zavedení ePoukazu ale podle SÚKL nemění ceny ani úhrady zdravotnických prostředků.</p>
         <p><a class="zp-text-link" href="https://sukl.gov.cz/media/tiskove-zpravy/poukaz-na-zdravotnicke-prostredky-od-1-ledna-2026-uz-jen-elektronicky/" target="_blank" rel="noopener">SÚKL: ePoukaz od 1. 1. 2026</a></p>
         <p><a class="zp-text-link" href="https://sukl.gov.cz/faq/jak-epoukaz-ovlivni-ceny-ci-uhrady-zdravotnickych-prostredku/" target="_blank" rel="noopener">SÚKL: ePoukaz nemění cenu ani úhradu</a></p>

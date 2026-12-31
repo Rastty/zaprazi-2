@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_269
+// ZP_RELEASE_0_8_270
 // Browser-only arithmetic. It cannot certify suitability or safe passage.
 function compareDoorwayWidths({clearWidth,chairWidth}){
  const parse=value=>{

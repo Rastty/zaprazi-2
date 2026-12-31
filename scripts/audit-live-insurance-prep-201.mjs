@@ -81,7 +81,7 @@ try{
     });
     assert.equal(facts.release,"0.8.201");
     assert.equal(facts.integrity,"ok");
-    assert.equal(facts.heroHeading,"Chodítko na pojišťovnu v roce 2026.");
+    assert.equal(facts.heroHeading,"Chodítko na pojišťovnu v roce 2027.");
     assert.match(facts.heroAnchor||"",/lékaři a výdejně/);
     assert.equal(facts.sections,1);
     assert.equal(facts.sectionVisible,true);

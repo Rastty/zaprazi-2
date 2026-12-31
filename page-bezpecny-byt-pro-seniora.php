@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Bezpečný byt pro seniora
 */

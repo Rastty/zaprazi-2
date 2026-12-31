@@ -297,6 +297,9 @@ export function selectLiveSitemapScope({event,sourceRelease=SOURCE_THEME_RELEASE
   // 0.8.269 re-verifies dated prices and the monthly SÚKL row; no material date changes.
   if(event==="pull_request"&&sourceRelease==="0.8.269"&&liveRelease==="0.8.268")
     return {dates:SOURCE_DATES,mode:"predeploy_verified_268_dates_only"};
+  // 0.8.270 moves insurance titles to 2027 and refreshes rental prices; material dates stay.
+  if(event==="pull_request"&&sourceRelease==="0.8.270"&&["0.8.268","0.8.269"].includes(liveRelease))
+    return {dates:SOURCE_DATES,mode:`predeploy_verified_${liveRelease.slice(-3)}_dates_only`};
   throw Error("SITEMAP_LIVE_RELEASE_MISMATCH");
 }
 async function fetchPublic(path,accept="text/html,application/xml,text/xml") {

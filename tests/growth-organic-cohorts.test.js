@@ -55,7 +55,7 @@ test("real, dated GA4 organic cohort evidence is not counted as 19 decision visi
     "Production acceptance is version-scoped");
   assert.equal(planGrowth(graph,snapshot,date,"0.8.268").tasks.find(t=>t.id==="safety_qa").status,
     "verified","Exact accepted source release is independently verified");
-  assert.equal(planGrowth(graph,snapshot,date,"0.8.269").tasks.find(t=>t.id==="safety_qa").status,
+  assert.equal(planGrowth(graph,snapshot,date,"0.8.270").tasks.find(t=>t.id==="safety_qa").status,
     "needs_revalidation","A future release must never inherit 0.8.268 live QA");
   assert.throws(()=>planGrowth(graph,snapshot,date,"0.8.267"),
     /Safety QA cannot certify a future source release/,

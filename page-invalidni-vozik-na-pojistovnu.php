@@ -1,17 +1,17 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Invalidní vozík na pojišťovnu
 */
 $zp_wc_rental_today = current_time( 'Y-m-d' );
-$zp_wc_rental_prices_fresh = $zp_wc_rental_today >= '2026-11-28' && $zp_wc_rental_today <= '2026-12-28';
+$zp_wc_rental_prices_fresh = $zp_wc_rental_today >= '2026-12-31' && $zp_wc_rental_today <= '2027-01-30';
 get_header();
 ?>
 <main id="main-content" tabindex="-1">
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Invalidní vozík · Jak ho získat</p>
-      <h1>Invalidní vozík na pojišťovnu 2026: půjčit, koupit, nebo řešit úhradu?</h1>
+      <h1>Invalidní vozík na pojišťovnu 2027: půjčit, koupit, nebo řešit úhradu?</h1>
       <p class="zp-lead">U invalidního vozíku jsou tři různé cesty: zdravotní pojišťovna, místní půjčovna a přímý nákup. Nejdřív ale musí sedět typ vozíku, šířka sedu, průchody a způsob pohonu.</p>
       <p class="zp-guide-quick-answer"><strong>Rychlá odpověď:</strong> možnost úhrady závisí na konkrétním prostředku, splnění podmínek a postupu předepsání či schválení. Před nákupem si ji potvrďte s oprávněným lékařem a pojišťovnou. U dočasné potřeby má smysl prověřit vhodnou půjčovnu; samotné zapůjčení či koupě ale bezpečnost nezaručuje.</p>
       <div class="zp-hero-actions">
@@ -196,7 +196,7 @@ get_header();
     <div class="zp-wrap">
       <p class="zp-kicker">Regionální půjčovny · datované příklady</p>
       <h2 class="zp-section-title">Kolik stojí půjčení mechanického invalidního vozíku?</h2>
-      <p>Podklady načteny 28. 11. 2026; veřejné ceníky mohou být starší. Telefonicky ověřte, zda stále platí, dostupnost konkrétního vozíku i kompletní podmínky. Částky skryjeme po 30 dnech bez nového ověření.</p>
+      <p>Podklady načteny 31. 12. 2026; veřejné ceníky mohou být starší. Telefonicky ověřte, zda stále platí, dostupnost konkrétního vozíku i kompletní podmínky. Částky skryjeme po 30 dnech bez nového ověření.</p>
 
       <div class="zp-decision-grid">
         <article class="zp-decision-card">
@@ -213,7 +213,7 @@ get_header();
         </article>
         <article class="zp-decision-card">
           <h3>Charita Jablunkov</h3>
-          <?php if ( $zp_wc_rental_prices_fresh ) : ?><p><strong>180 Kč / měsíc</strong> pro ostatní zájemce; 150 Kč pro klienty pečovatelské služby. Vratná kauce 500 Kč; dovoz a odvoz 20 Kč/km (tam i zpět).</p><?php else : ?><p>Sazbu, kauci a dopravu ověřte před rezervací.</p><?php endif; ?>
+          <?php if ( $zp_wc_rental_prices_fresh ) : ?><p><strong>350 Kč / měsíc</strong>; nadrozměrný vozík 450 Kč / měsíc. Vratná záloha 500 Kč; dovoz a odvoz 20 Kč/km (tam i zpět).</p><?php else : ?><p>Sazbu, kauci a dopravu ověřte před rezervací.</p><?php endif; ?>
           <p>Půjčovna rozlišuje sazby podle části měsíce. Domluvte termín na <a href="tel:+420728422437">728 422 437</a>.</p>
           <a class="zp-text-link" href="https://jablunkov.charita.cz/nase-sluzby/pujcovna-kompenzacnich-pomucek/" target="_blank" rel="noopener noreferrer">Ceník a podmínky</a>
         </article>
@@ -287,7 +287,7 @@ get_header();
       <details>
         <summary>Kolik stojí půjčení mechanického invalidního vozíku?</summary>
         <p>Cena půjčení se liší podle lokality, typu vozíku a délky nájmu. Předem ověřte aktuální sazbu, kauci, dopravu a dostupnost.</p>
-        <?php if ( $zp_wc_rental_prices_fresh ) : ?><p>V datovaných příkladech je sazba 180 Kč nebo 300 Kč za měsíc a 20 Kč za den. Nejde o celostátní rozpětí. Předem ověřte kauci, dopravu, typ a dostupnost.</p><?php else : ?><p>Ověřte aktuální ceníky, vratnou kauci a dopravu; starší ceny již nezobrazujeme.</p><?php endif; ?>
+        <?php if ( $zp_wc_rental_prices_fresh ) : ?><p>V datovaných příkladech je sazba 300 Kč nebo 350 Kč za měsíc a 20 Kč za den. Nejde o celostátní rozpětí. Předem ověřte kauci, dopravu, typ a dostupnost.</p><?php else : ?><p>Ověřte aktuální ceníky, vratnou kauci a dopravu; starší ceny již nezobrazujeme.</p><?php endif; ?>
         <p><a class="zp-text-link" href="#pujcovny-invalidnich-voziku">Přejít na kontakty půjčoven</a>.</p>
       </details>
       <details>

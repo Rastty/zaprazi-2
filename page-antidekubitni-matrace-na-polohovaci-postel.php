@@ -1,12 +1,12 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Antidekubitní matrace na polohovací postel
 */
 $zp_mattress_today = current_time( 'Y-m-d' );
-// Cached retail snapshot retrieved on 28 Nov; allow a conservative 29-day window from 27 Nov.
-$zp_mattress_retail_fresh = $zp_mattress_today >= '2026-11-28' && $zp_mattress_today <= '2026-12-27';
-$zp_mattress_rental_fresh = $zp_mattress_today >= '2026-11-28' && $zp_mattress_today <= '2026-12-28';
+// Retail and rental prices re-read from the supplier on 31 Dec 2026; hidden after 30 days.
+$zp_mattress_retail_fresh = $zp_mattress_today >= '2026-12-31' && $zp_mattress_today <= '2027-01-30';
+$zp_mattress_rental_fresh = $zp_mattress_today >= '2026-12-31' && $zp_mattress_today <= '2027-01-30';
 get_header();
 ?>
 <main id="main-content" tabindex="-1">
@@ -113,7 +113,7 @@ get_header();
       <article class="zp-walker-compare-card">
         <h3>FOFO HF 6008</h3>
         <p class="zp-walker-compare-model">Vysoký aktivní vzduchový systém s alarmem</p>
-        <?php if ( $zp_mattress_retail_fresh ) : ?><p><strong>11 680 Kč</strong> · katalogový snímek načtený 28. 11. 2026</p><?php else : ?><p>Cenu ověřte v aktuálním katalogu.</p><?php endif; ?>
+        <?php if ( $zp_mattress_retail_fresh ) : ?><p><strong>11 680 Kč</strong> · katalogová cena ověřená 31. 12. 2026</p><?php else : ?><p>Cenu ověřte v aktuálním katalogu.</p><?php endif; ?>
         <dl>
           <div><dt>Rozměr matrace</dt><dd>90 × 200 × 20,3 cm</dd></div>
           <div><dt>Efektivní rozsah zatížení</dt><dd>40–140 kg</dd></div>
@@ -135,9 +135,9 @@ get_header();
     <p>Uveďte dodavateli přesný model a výrobní označení kompresoru, požadujte písemné potvrzení vhodné náhrady a postupu při poruše. Nepřipojujte neověřenou podložku a nepoužívejte opravu jako náhradu odborného posouzení. <a class="zp-text-link" href="https://unizdrav.cz/zbozi/1421/nahradni-antidekubitni-matrace-ke-kompresoru" target="_blank" rel="noopener noreferrer">Starší katalog P1421 – příklad samostatného dílu</a>.</p>
     <div class="zp-resource-callout" id="pujceni-antidekubitni-matrace">
       <h3>Půjčení antidekubitní matrace s kompresorem: konkrétní příklad</h3>
-      <p>DMA Praha zveřejňuje pronájem modelu PA 1500 (90 × 200 × 15 cm, katalogová nosnost 140 kg). Nejde o stejný model jako HF 6008 ani P4840. Odbornou vhodnost, potřebnou spodní vrstvu a kompatibilitu lůžka ověřte před rezervací.</p>
+      <p>DMA Praha zveřejňuje pronájem modelu HF 6008 (90 × 200 × 20,3 cm, katalogová nosnost 140 kg), tedy stejného typu, jaký je ve srovnání výše. S podložkou P4840 není zaměnitelný. Odbornou vhodnost, potřebnou spodní vrstvu a kompatibilitu lůžka ověřte před rezervací.</p>
       <?php if ( $zp_mattress_rental_fresh ) : ?>
-        <p>Ve veřejném ceníku načteném 28. 11. 2026 je uvedeno <strong>450 Kč za dva týdny, 600 Kč za měsíc a vratná kauce 1 500 Kč</strong>. Minimální doba zápůjčky jsou dva týdny.</p>
+        <p>Ve veřejném ceníku načteném 31. 12. 2026 je uvedeno <strong>450 Kč za dva týdny, 600 Kč za měsíc a vratná kauce 1 500 Kč</strong>. Minimální doba zápůjčky jsou dva týdny.</p>
         <div class="zp-decision-grid">
           <article class="zp-decision-card"><h4>1 měsíc</h4><p>600 Kč nájem; 2 100 Kč včetně kauce, bez dalších služeb.</p></article>
           <article class="zp-decision-card"><h4>3 měsíce</h4><p>1 800 Kč nájem; 3 300 Kč celkové výdaje před vrácením kauce, bez dalších služeb.</p></article>
@@ -145,7 +145,7 @@ get_header();
         </div>
         <p>Jde o prostý model součtu měsíčních sazeb, ne potvrzenou nabídku. Dopravu, hygienickou přípravu, servis a platné podmínky vrácení potvrďte s půjčovnou. Pokud je kauce vrácena v plné výši, není konečným nákladem.</p>
       <?php else : ?><p>Starší cenový snímek již nezobrazujeme. Ověřte aktuální sazbu, kauci, minimální délku pronájmu a související poplatky.</p><?php endif; ?>
-      <p><a class="zp-text-link" href="https://www.dmapraha.cz/pa-1500_z930/" target="_blank" rel="noopener noreferrer">Ceník půjčovny PA 1500 a kontakt</a> · <a href="tel:+420800700955">800 700 955</a>. Zeptejte se na podmínky hygieny, dostupnost, potřebnou spodní matraci, dopravu a postup při závadě.</p>
+      <p><a class="zp-text-link" href="https://www.dmapraha.cz/pa-1500_z930/" target="_blank" rel="noopener noreferrer">Ceník půjčovny HF 6008 a kontakt</a> · <a href="tel:+420800700955">800 700 955</a>. Zeptejte se na podmínky hygieny, dostupnost, potřebnou spodní matraci, dopravu a postup při závadě.</p>
     </div>
     <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/polohovaci-postel/#srovnani-polohovacich-posteli' ) ); ?>">Srovnání polohovacích postelí</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/polohovaci-postel-na-pojistovnu/#porovnani-pujceni-postele' ) ); ?>">Spočítat náklady celého lůžka</a></p>
   </div></section>

@@ -172,6 +172,9 @@ export function selectIndexWatchScope(event,sourceRelease,readiness){
     return {release:"0.8.267",mode:"predeploy_verified_267_only"};
   if(event==="pull_request"&&sourceRelease==="0.8.269"&&readiness.release==="0.8.268")
     return {release:"0.8.268",mode:"predeploy_verified_268_only"};
+  // Production may still run 0.8.268 when 0.8.269 and 0.8.270 are deployed together.
+  if(event==="pull_request"&&sourceRelease==="0.8.270"&&["0.8.268","0.8.269"].includes(readiness.release))
+    return {release:readiness.release,mode:`predeploy_verified_${readiness.release.slice(-3)}_only`};
   throw Error("INDEX_LIVE_RELEASE_INTEGRITY_MISMATCH");
 }
 async function fetchReadiness(fetcher){

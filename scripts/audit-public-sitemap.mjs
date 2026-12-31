@@ -6,6 +6,7 @@
  * This reports XML inclusion, not Google indexation, visits or ranking.
  * Fetches only the exact Zápraží host; no WordPress credentials or mutations.
  */
+import "./lib/identify-public-checks.mjs";
 import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
 import {fetchPublicWithNetworkRetry} from "./lib/public-readonly-retry.mjs";

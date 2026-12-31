@@ -3,6 +3,7 @@
  * Never submits Advisor answers, clicks merchants or writes to WordPress.
  * Only invoke after an authorized WordPress Pull + Deploy.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {pathToFileURL} from "node:url";
 import {resolve} from "node:path";

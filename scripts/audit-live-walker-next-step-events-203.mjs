@@ -4,6 +4,7 @@
  * Chrome blocks ALL external requests: not one GA/merchant tracking payload is
  * transmitted. Interactions use preventDefault; no navigation or POST.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";
 

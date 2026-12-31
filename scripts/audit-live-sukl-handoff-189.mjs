@@ -2,6 +2,7 @@
  * Read-only Chrome acceptance for the 0.8.189 monthly SÚKL source handoff.
  * No Advisor answers, form submissions, merchant clicks, login, or WP writes.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

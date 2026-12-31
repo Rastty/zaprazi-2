@@ -4,6 +4,7 @@
  * Same-origin GET-only Chromium, no merchant click, form or health data.
  * A pull-request predeploy pass must never attest future WordPress content.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";
 

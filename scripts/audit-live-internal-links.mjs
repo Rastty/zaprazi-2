@@ -2,6 +2,7 @@
  * Read-only link audit: homepage plus all required decision/problem pages -> all public
  * first-party HTML path targets. Never clicks commerce, never follows redirects.
  */
+import "./lib/identify-public-checks.mjs";
 import { accessSync, constants } from "node:fs";
 import puppeteer from "puppeteer-core";
 import { requiredDecisionPaths } from "./audit-public-sitemap.mjs";

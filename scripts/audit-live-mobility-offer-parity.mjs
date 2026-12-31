@@ -5,6 +5,7 @@
  * tracking URL or health-answer combination is ever returned or logged.
  * Never clicks merchants or follows CJ/eHUB redirects.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";

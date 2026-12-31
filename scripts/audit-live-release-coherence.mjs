@@ -3,6 +3,7 @@
  * production Advisor browser QA. No forms, health answers, merchant redirects,
  * analytics, writes or URLs with query parameters are used.
  */
+import "./lib/identify-public-checks.mjs";
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";
 import {EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

@@ -4,6 +4,7 @@
  * pathways after seven walker measurements. Never follows merchant or
  * affiliate links, never submits answers or logs personal/tracking URLs.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";
 

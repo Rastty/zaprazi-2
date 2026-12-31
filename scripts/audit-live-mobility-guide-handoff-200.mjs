@@ -3,6 +3,7 @@
  * Postdeploy only. No Advisor answers, analytics opt-in, affiliate requests or
  * WordPress writes. This runs for 0.8.200+ so later releases retain coverage.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE, EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

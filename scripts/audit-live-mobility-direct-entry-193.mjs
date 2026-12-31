@@ -3,6 +3,7 @@
  * Strict read-only browser: same-origin GET only, no forms, offers, user answers,
  * analytics, merchant clicks or outbound requests.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

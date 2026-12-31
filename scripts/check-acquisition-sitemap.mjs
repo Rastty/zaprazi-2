@@ -3,6 +3,7 @@
  * This checks WordPress/Yoast public XML, not Google indexation or ranking.
  * Read-only: no WordPress credentials, writes or user answer data.
  */
+import "./lib/identify-public-checks.mjs";
 import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
 import { auditPublicSitemap } from "./audit-public-sitemap.mjs";

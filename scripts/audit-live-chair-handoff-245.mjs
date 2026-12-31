@@ -3,6 +3,7 @@
  * Independent read-only public 0.8.245+ chair-guide acceptance.
  * No WordPress writes, form requests, analytics events, merchant clicks or answers.
  */
+import "./lib/identify-public-checks.mjs";
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";

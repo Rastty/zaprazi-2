@@ -2,6 +2,7 @@
  * Release 0.8.190 read-only Chrome acceptance: indoor walker narrow doorway.
  * Checks human-facing copy and safe links, not medical fit or merchant purchases.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

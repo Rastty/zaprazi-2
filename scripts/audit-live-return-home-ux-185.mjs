@@ -3,6 +3,7 @@
  * Not a PR/predeploy substitute. No form answers, merchant clicks, storage,
  * screenshots or user data are submitted.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {accessSync,constants} from "node:fs";
 import puppeteer from "puppeteer-core";

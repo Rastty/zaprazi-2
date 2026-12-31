@@ -6,6 +6,7 @@
  * including newly evidenced revisions. Never freshness guesses. No merchant
  * clicks, forms, GSC writes or URLs with private answers.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {pathToFileURL} from "node:url";
 import {resolve} from "node:path";

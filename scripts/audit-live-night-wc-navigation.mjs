@@ -3,6 +3,7 @@
  * Must not create analytic events, submit advisor answers or follow a merchant.
  * Run against the checked-out theme release.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import { EXPECTED_LIVE_RELEASE } from "./lib/live-release.mjs";

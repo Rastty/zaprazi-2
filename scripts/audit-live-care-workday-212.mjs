@@ -4,6 +4,7 @@
  * Read-only Chrome, same-origin GETs, no merchant clicks, forms or user answers.
  * PRs check only the previously deployed site and MUST NOT accept future HTML.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";
 

@@ -3,6 +3,7 @@
  * WP writes, no form transmission, no invented pricing or merchant click.
  * Purely fabricated amounts are test inputs, not user-facing price claims.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import { EXPECTED_LIVE_RELEASE } from "./lib/live-release.mjs";

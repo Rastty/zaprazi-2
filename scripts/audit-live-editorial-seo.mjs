@@ -3,6 +3,7 @@
  * Produces a diagnostic report, never changes content/merchant data.
  * Requires Chrome plus puppeteer-core (installed only by GitHub workflow).
  */
+import "./lib/identify-public-checks.mjs";
 import { accessSync, constants } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";

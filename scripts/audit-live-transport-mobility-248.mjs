@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 /** Exact 0.8.248+ WordPress read-only acceptance of two safe contextual journeys. */
+import "./lib/identify-public-checks.mjs";
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";

@@ -9,6 +9,7 @@
  * Questionnaire answers stay inside Chromium. No browser POST, referral clicks,
  * tracking, local storage, or personal/diagnostic data.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

@@ -3,6 +3,7 @@
  * unresolved bathroom result must never discard the original questionnaire.
  * This is the result handoff, not the earlier fit-stage help link.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

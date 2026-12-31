@@ -1,11 +1,9 @@
 {
   "schema": 1,
-  "action": "update_page",
-  "slug": "pujceni-kompenzacnich-pomucek-skutecna-cena",
-  "title": "Půjčení kompenzačních pomůcek: skutečná cena, kauce a doprava",
-  "file": "pujceni-pomucek-skutecna-cena.html",
-  "id": 12548,
-  "current_sha256": "728f578e6e0141a4d9a1381b3f3587f27ebc237cb84ca0a76a4dc4349aebf839",
-  "sha256": "69ac342b5eee46f898613dd1f05aa095d0e11d443ae3fe71d897b8c69e77b6fd",
-  "reviewed_by": "Petr Gálik – 30.12.2026 20:05 CET – approved continuing and publishing the Zápraží reciprocal-link improvement in private project conversation; editorial source checked"
+  "action": "create_page",
+  "slug": "choditko-nosnost-150-200-kg",
+  "title": "Chodítko s nosností 150 nebo 200 kg: rozměry, cena a výběr",
+  "file": "choditko-nosnost-150-200-kg.html",
+  "sha256": "722a751e823d6ea350b7358f940cffd612480a7b94bc60322c2d40b9c11a588e",
+  "reviewed_by": "Dot 2 – redakční kontrola 31.12.2026; vydání pouze po schválení Petrem Gálikem a úspěšném CI"
 }

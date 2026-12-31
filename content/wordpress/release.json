@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "action": "create_page",
-  "slug": "choditko-nosnost-150-200-kg",
-  "title": "Chodítko s nosností 150 nebo 200 kg: rozměry, cena a výběr",
-  "file": "choditko-nosnost-150-200-kg.html",
-  "sha256": "722a751e823d6ea350b7358f940cffd612480a7b94bc60322c2d40b9c11a588e",
+  "slug": "stolek-k-posteli-pro-seniory",
+  "title": "Jídelní stolek k posteli pro seniory: rozměry, ceny a půjčení",
+  "file": "stolek-k-posteli-pro-seniory.html",
+  "sha256": "4aa98a2fefba88c1ee1d08ec473a1309d189433c43e9e9d12ab520f4821062af",
   "reviewed_by": "Dot 2 – redakční kontrola 31.12.2026; vydání pouze po schválení Petrem Gálikem a úspěšném CI"
 }

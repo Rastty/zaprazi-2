@@ -1015,7 +1015,7 @@ test("high-intent resource FAQ schema mirrors visible insurance and rental FAQs"
     assert.ok(rental.includes(question));
   }
 
-  assert.match(functions, /Po 30\. 11\. 2026 už jde o historický údaj/);
+  assert.match(functions, /Po 31\. 1\. 2027 už jde o historický údaj/);
   assert.match(functions, /Ceny a dostupnost se mohou změnit/);
 });
 

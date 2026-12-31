@@ -4,6 +4,7 @@
  * Manual workflow_dispatch strictly matches source release and tests both
  * real two-stage bathroom product results. No external merchant clicks.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

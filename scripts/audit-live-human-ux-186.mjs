@@ -3,6 +3,7 @@
  * Real Chrome; read-only interaction with public forms. No offer clicks,
  * WordPress writes, visitor records, health profile or screenshot uploads.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {accessSync,constants} from "node:fs";
 import puppeteer from "puppeteer-core";

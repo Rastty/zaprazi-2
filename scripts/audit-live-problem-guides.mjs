@@ -1,3 +1,4 @@
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {accessSync, constants} from "node:fs";
 import puppeteer from "puppeteer-core";

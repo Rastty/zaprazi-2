@@ -4,6 +4,7 @@
  * Never run as a predeploy gate: an older live release is expected to fail.
  * No WordPress writes, Google indexing requests, affiliate clicks or analytics.
  */
+import "./lib/identify-public-checks.mjs";
 import {readFileSync} from "node:fs";
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";

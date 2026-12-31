@@ -2,6 +2,7 @@
  * Production browser acceptance for 0.8.146–0.8.148 search rescue.
  * Read-only GET; no form submission, merchant navigation or health answers.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import { EXPECTED_LIVE_RELEASE } from "./lib/live-release.mjs";

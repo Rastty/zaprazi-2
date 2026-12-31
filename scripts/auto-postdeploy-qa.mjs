@@ -6,6 +6,7 @@
  * This never updates WordPress, a Git ref, site content, affiliate data, or
  * Growth Graph safety status. Green here is NOT a production QA pass.
  */
+import "./lib/identify-public-checks.mjs";
 import {fileURLToPath,pathToFileURL} from "node:url";
 import {resolve} from "node:path";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";

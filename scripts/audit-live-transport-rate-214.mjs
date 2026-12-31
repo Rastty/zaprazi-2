@@ -4,6 +4,7 @@
  * private-vehicle travel rate and medical transport answer.
  * Do not click merchants, submit forms or transmit Advisor answers.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";
 

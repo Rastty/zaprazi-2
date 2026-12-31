@@ -6,6 +6,7 @@
  * check the exact vetted 0.8.214 baseline for source 0.8.215. The audit is
  * read-only: no URLs are submitted to Google, and raw HTML/XML is not logged.
  */
+import "./lib/identify-public-checks.mjs";
 import {pathToFileURL} from "node:url";
 import {readFileSync} from "node:fs";
 import {SOURCE_THEME_RELEASE} from "./lib/live-release.mjs";

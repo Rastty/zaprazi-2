@@ -2,6 +2,7 @@
  * Read-only walker hub integration: live problem-to-advisor paths,
  * safe next steps, real anchor targets, no merchant requests or user answers.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import { EXPECTED_LIVE_RELEASE } from "./lib/live-release.mjs";

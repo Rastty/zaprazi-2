@@ -2,6 +2,7 @@
  * Exact 0.8.199 postdeploy read-only Chrome acceptance of first-screen
  * ePoukaz guidance. No purchases, no diagnoses, no form submissions.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

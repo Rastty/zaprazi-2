@@ -2,6 +2,7 @@
  * Exact-source 0.8.191 postdeploy Chrome acceptance: indoor walker to threshold guide.
  * Read-only: no form submissions, merchant clicks, analytics or answer payloads.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import { SOURCE_THEME_RELEASE, EXPECTED_LIVE_RELEASE } from "./lib/live-release.mjs";

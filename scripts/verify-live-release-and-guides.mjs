@@ -3,6 +3,7 @@
  * Uses public HTTPS GET and source-controlled expected release. Never sends
  * answers, touches merchants, performs WordPress writes or uses WPVibe.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";

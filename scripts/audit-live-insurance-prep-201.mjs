@@ -3,6 +3,7 @@
  * authorized dispenser on the existing insurance walker SEO landing.
  * Read-only Chrome: same-origin GET only; no affiliate clicks or visitor answers.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

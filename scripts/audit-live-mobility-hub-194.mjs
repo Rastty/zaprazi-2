@@ -3,6 +3,7 @@
  * Only safe same-origin GET requests; no offers, forms, tracking or user answers.
  * Tests the real click into Home Advisor after declining optional analytics.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

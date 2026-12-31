@@ -3,6 +3,7 @@
  * mobility decisions. Synthetic answers only; no merchant clicks, no writes,
  * and no health answers or user identifiers in the recorded logs.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE, EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

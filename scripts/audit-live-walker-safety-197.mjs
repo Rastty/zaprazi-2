@@ -3,6 +3,7 @@
  * Read-only: same-origin GET only, no merchant visits, no advisor answers,
  * no affiliate clicks, no identifying analytics or browser screenshots.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

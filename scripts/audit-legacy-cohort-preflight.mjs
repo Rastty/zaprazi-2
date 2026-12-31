@@ -3,6 +3,7 @@
  * released theme 0.8.135: it applies the new PHP pure formatter offline and
  * renders the result in an isolated Chromium document.
  */
+import "./lib/identify-public-checks.mjs";
 import { spawnSync } from "node:child_process";
 import puppeteer from "puppeteer-core";
 const base="https://zaprazi.cz";

@@ -4,6 +4,7 @@
  * Browser is a same-origin GET-only witness; never click offers,
  * submit personal data or infer an individual patient's entitlement.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";
 

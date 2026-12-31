@@ -3,6 +3,7 @@
  * two direct first-screen journeys. No form submission or merchant visits.
  * Must never turn a PR preview into a claim about the deployed version.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

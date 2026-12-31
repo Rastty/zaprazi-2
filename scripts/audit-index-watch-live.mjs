@@ -7,6 +7,7 @@
  * It complements the existing sitemap audit, never requests indexing,
  * follows redirects or reads query parameters / merchant URLs.
  */
+import "./lib/identify-public-checks.mjs";
 import {fileURLToPath} from "node:url";
 import {resolve} from "node:path";
 import {auditPublicSitemap,assertPublicSitemapHealthy}

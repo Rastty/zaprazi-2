@@ -6,6 +6,7 @@
  * affiliate links. Tests a real mobile user denying measurement, reopening
  * preferences, and reaching the existing Home Advisor from the Mobility hub.
  */
+import "./lib/identify-public-checks.mjs";
 import assert from "node:assert/strict";
 import puppeteer from "puppeteer-core";
 import {SOURCE_THEME_RELEASE,EXPECTED_LIVE_RELEASE} from "./lib/live-release.mjs";

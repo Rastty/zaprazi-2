@@ -1360,10 +1360,10 @@ test("Adjustable bed high-intent acquisition page separates insurer rental and r
   assert.match(page, /cirkulace/);
   assert.match(page, /750 Kč \/ měsíc/);
   assert.match(page, /900 Kč \/ měsíc/);
-  assert.match(page, /40 Kč \/ den/);
+  assert.match(page, /50 Kč \/ den/);
   assert.match(page, /2 000 Kč/);
   assert.match(page, /600 Kč/);
-  assert.match(page, /19 Kč\/km/);
+  assert.match(page, /20 Kč\/km/);
   assert.match(page, /nepotvrzuje individuální nárok/i);
   assert.match(page, /Seznam zdravotnických prostředků hrazených na poukaz/);
   assert.match(page, /\/polohovaci-postel\/#poradce-postel/);

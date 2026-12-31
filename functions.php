@@ -16,7 +16,7 @@ add_action( 'pre_get_posts', 'zaprazi_2_scope_public_search_to_pages', 10, 1 );
 
 
 if ( ! defined( 'ZAPRAZI_RELEASE' ) ) {
-  define( 'ZAPRAZI_RELEASE', '0.8.269' );
+  define( 'ZAPRAZI_RELEASE', '0.8.270' );
 }
 
 function zaprazi_2_release_integrity_ok() {
@@ -135,8 +135,8 @@ function zaprazi_2_release_integrity_ok() {
   // reviewed Git blobs. Release markers alone cannot distinguish an older
   // file left behind by a partial deploy of the same theme version.
   $critical_git_blobs = array_merge( $bathroom_git_blobs, array(
-    'src/mobility/engine.js' => '2259f400ae542eb6e2a20c150ff69225f9d3bbe2',
-    'src/mobility/offer-fit-gate.js' => 'eb927134aea057d5135427e891a8b3bb74bd07b3',
+    'src/mobility/engine.js' => 'bbc9be165e54903c16c87810d1f8701431866ba6',
+    'src/mobility/offer-fit-gate.js' => '4c93450ef9d7d12a3d66013711325c1931f04e99',
     'src/evidence/freshness.js' => '74e1de204923df377c765f2e694c6783bfb2b3ff',
     'src/mobility/acquisition.js' => '5a45b81c553029a663096ac1785305a4275cb958',
   ) );
@@ -1196,7 +1196,7 @@ function zaprazi_2_front_title( $title ) {
     return 'Zápraží: domácí poradce pro bezpečný a samostatný život doma';
   }
   if ( is_page( 'choditko-na-pojistovnu' ) ) {
-    return 'Chodítko na pojišťovnu 2026: ePoukaz a postup | Zápraží';
+    return 'Chodítko na pojišťovnu 2027: ePoukaz a postup | Zápraží';
   }
   if ( is_page( 'pujceni-choditka' ) ) {
     return 'Půjčení chodítka: cena, kauce a postup | Zápraží';
@@ -1270,7 +1270,7 @@ function zaprazi_2_wpseo_title( $title ) {
     return 'Zápraží: domácí poradce pro bezpečný a samostatný život doma';
   }
   if ( is_page( 'choditko-na-pojistovnu' ) ) {
-    return 'Chodítko na pojišťovnu 2026: ePoukaz a postup | Zápraží';
+    return 'Chodítko na pojišťovnu 2027: ePoukaz a postup | Zápraží';
   }
   if ( is_page( 'pujceni-choditka' ) ) {
     return 'Půjčení chodítka: cena, kauce a postup | Zápraží';
@@ -1345,7 +1345,7 @@ function zaprazi_2_wpseo_description( $description ) {
     return 'Praktický domácí poradce pro chůzi, koupelnu a WC, polohovací postel, invalidní vozík, návrat z nemocnice a každodenní soběstačnost.';
   }
   if ( is_page( 'choditko-na-pojistovnu' ) ) {
-    return 'Chodítko na pojišťovnu 2026: ePoukaz, úhrada, příklady doplatku a změna modelu ve výdejně. Co ověřit před nákupem.';
+    return 'Chodítko na pojišťovnu 2027: ePoukaz, úhrada, příklady doplatku a změna modelu ve výdejně. Co ověřit před nákupem.';
   }
   if ( is_page( 'pujceni-choditka' ) ) {
     return 'Půjčení chodítka: 11 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců, kauce, půjčovny podle města a porovnání nákladů s koupí. 7 oblastí.';
@@ -1651,7 +1651,7 @@ function zaprazi_2_resource_faq_schema() {
       ),
       array(
         'question' => 'Kolik stojí půjčení elektrické polohovací postele?',
-        'answer'   => 'Ve veřejných cenících ověřených 7. 10. 2026 jsme našli například 750 Kč za měsíc, 900 Kč za měsíc nebo 40 Kč za den. K ceně se může přidat kauce, doprava, montáž nebo jednorázový poplatek.',
+        'answer'   => 'Ve veřejných cenících ověřených 31. 12. 2026 jsme našli například 750 Kč za měsíc, 900 Kč za měsíc nebo od 1. 1. 2027 50 Kč za den. K ceně se může přidat kauce, doprava, montáž nebo jednorázový poplatek.',
       ),
       array(
         'question' => 'Je lepší postel půjčit, nebo koupit?',
@@ -2023,8 +2023,8 @@ function zaprazi_2_ensure_resource_pages() {
 
   $pages = array(
     'choditko-na-pojistovnu' => array(
-      'title'    => 'Chodítko na pojišťovnu 2026: ePoukaz, úhrada a postup',
-      'excerpt'  => 'Jak v roce 2026 funguje ePoukaz na chodítko, co skutečně znamená úhrada a jak postupovat před nákupem.',
+      'title'    => 'Chodítko na pojišťovnu 2027: ePoukaz, úhrada a postup',
+      'excerpt'  => 'Jak v roce 2027 funguje ePoukaz na chodítko, co skutečně znamená úhrada a jak postupovat před nákupem.',
       'template' => 'page-choditko-na-pojistovnu.php',
     ),
     'pujceni-choditka' => array(
@@ -2043,7 +2043,7 @@ function zaprazi_2_ensure_resource_pages() {
       'template' => 'page-koupelna-a-wc.php',
     ),
     'pomucky-do-koupelny-na-pojistovnu' => array(
-      'title'    => 'Pomůcky do koupelny a na WC na pojišťovnu 2026',
+      'title'    => 'Pomůcky do koupelny a na WC na pojišťovnu 2027',
       'excerpt'  => 'Které koupelnové a toaletní pomůcky mohou být hrazené, kdy je potřeba schválení pojišťovny a jak ověřit aktuální seznam SÚKL.',
       'template' => 'page-pomucky-do-koupelny-na-pojistovnu.php',
     ),
@@ -2053,7 +2053,7 @@ function zaprazi_2_ensure_resource_pages() {
       'template' => 'page-polohovaci-postel.php',
     ),
     'polohovaci-postel-na-pojistovnu' => array(
-      'title'    => 'Polohovací postel na pojišťovnu 2026: půjčit, koupit nebo řešit úhradu',
+      'title'    => 'Polohovací postel na pojišťovnu 2027: půjčit, koupit nebo řešit úhradu',
       'excerpt'  => 'Praktické porovnání pojišťovny, půjčovny a přímého nákupu polohovací postele včetně aktuálních příkladů cen.',
       'template' => 'page-polohovaci-postel-na-pojistovnu.php',
     ),
@@ -2063,7 +2063,7 @@ function zaprazi_2_ensure_resource_pages() {
       'template' => 'page-invalidni-vozik.php',
     ),
     'invalidni-vozik-na-pojistovnu' => array(
-      'title'    => 'Invalidní vozík na pojišťovnu 2026: půjčit, koupit nebo řešit úhradu',
+      'title'    => 'Invalidní vozík na pojišťovnu 2027: půjčit, koupit nebo řešit úhradu',
       'excerpt'  => 'Praktické porovnání pojišťovny, půjčovny a přímého nákupu mechanického nebo elektrického invalidního vozíku.',
       'template' => 'page-invalidni-vozik-na-pojistovnu.php',
     ),
@@ -3062,7 +3062,7 @@ function zaprazi_2_resource_title( $title ) {
     return 'Propuštění z nemocnice: 7 otázek pro rodinu | Zápraží';
   }
   if ( zaprazi_2_is_insurance_walker_page() ) {
-    return 'Chodítko na pojišťovnu 2026: ePoukaz, úhrada a postup | Zápraží';
+    return 'Chodítko na pojišťovnu 2027: ePoukaz, úhrada a postup | Zápraží';
   }
 
   if ( zaprazi_2_is_rental_walker_page() ) {
@@ -3074,15 +3074,15 @@ function zaprazi_2_resource_title( $title ) {
   }
 
   if ( zaprazi_2_is_bathroom_insurance_page() ) {
-    return 'Pomůcky do koupelny a na WC na pojišťovnu 2026 | Zápraží';
+    return 'Pomůcky do koupelny a na WC na pojišťovnu 2027 | Zápraží';
   }
 
   if ( zaprazi_2_is_bed_acquisition_page() ) {
-    return 'Polohovací postel na pojišťovnu 2026: půjčit nebo koupit | Zápraží';
+    return 'Polohovací postel na pojišťovnu 2027: půjčit nebo koupit | Zápraží';
   }
 
   if ( zaprazi_2_is_wheelchair_acquisition_page() ) {
-    return 'Invalidní vozík na pojišťovnu 2026: půjčit nebo koupit | Zápraží';
+    return 'Invalidní vozík na pojišťovnu 2027: půjčit nebo koupit | Zápraží';
   }
 
   return $title;
@@ -3138,7 +3138,7 @@ function zaprazi_2_resource_description( $description ) {
     return 'Propuštění z nemocnice: 7 otázek pro lékaře, sestru a rodinu. Co dělat, když doma není zajištěná péče? Praktický tisknutelný seznam.';
   }
   if ( zaprazi_2_is_insurance_walker_page() ) {
-    return 'Chodítko na pojišťovnu 2026: ePoukaz, příklady výpočtu doplatku, změna modelu a měsíčně ověřovaná úhrada MEYRA Ideal. Co ověřit před nákupem.';
+    return 'Chodítko na pojišťovnu 2027: ePoukaz, příklady výpočtu doplatku, změna modelu a měsíčně ověřovaná úhrada MEYRA Ideal. Co ověřit před nákupem.';
   }
 
   if ( zaprazi_2_is_rental_walker_page() ) {
@@ -3150,7 +3150,7 @@ function zaprazi_2_resource_description( $description ) {
   }
 
   if ( zaprazi_2_is_bathroom_insurance_page() ) {
-    return 'Pomůcky do koupelny a na WC na pojišťovnu v roce 2026: které skupiny VZP uvádí, kdy je potřeba schválení a jak ověřit aktuální seznam SÚKL.';
+    return 'Pomůcky do koupelny a na WC na pojišťovnu v roce 2027: které skupiny VZP uvádí, kdy je potřeba schválení a jak ověřit aktuální seznam SÚKL.';
   }
 
   if ( zaprazi_2_is_bed_acquisition_page() ) {
@@ -3158,7 +3158,7 @@ function zaprazi_2_resource_description( $description ) {
   }
 
   if ( zaprazi_2_is_wheelchair_acquisition_page() ) {
-    return 'Invalidní vozík na pojišťovnu 2026: ePoukaz, zaměření a schválení, cirkulace, čtyři půjčovny a náklady při půjčení či koupi.';
+    return 'Invalidní vozík na pojišťovnu 2027: ePoukaz, zaměření a schválení, cirkulace, čtyři půjčovny a náklady při půjčení či koupi.';
   }
 
   return $description;

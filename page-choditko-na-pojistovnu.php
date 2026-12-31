@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Chodítko na pojišťovnu
 */
@@ -18,7 +18,7 @@ get_header();
     <div class="zp-wrap zp-insurance-hero-layout">
       <div class="zp-insurance-hero-intro">
         <p class="zp-kicker">Zápraží · Úhrada zdravotnické pomůcky</p>
-        <h1>Chodítko na pojišťovnu v roce 2026.</h1>
+        <h1>Chodítko na pojišťovnu v roce 2027.</h1>
         <p class="zp-lead">Jak funguje ePoukaz, co se vyplatí ověřit u lékaře a výdejny a proč <strong>chodítko nekupovat předem v očekávání proplacení</strong>.</p>
       </div>
       <aside class="zp-insurance-hero-card" aria-labelledby="zp-insurance-hero-steps-title">
@@ -293,7 +293,7 @@ get_header();
 
   <section class="zp-section zp-section-dark">
     <div class="zp-wrap">
-      <p class="zp-kicker zp-kicker-light">ePoukaz 2026</p>
+      <p class="zp-kicker zp-kicker-light">ePoukaz 2027</p>
       <h2 class="zp-section-title">Co je prakticky důležité pro rodinu.</h2>
       <div class="zp-acquire-grid">
         <article>

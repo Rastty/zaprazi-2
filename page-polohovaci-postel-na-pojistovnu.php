@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Polohovací postel na pojišťovnu
 */
@@ -9,7 +9,7 @@ get_header();
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Polohovací postel · Jak ji získat</p>
-      <h1>Polohovací postel na pojišťovnu 2026: půjčit, koupit, nebo řešit úhradu?</h1>
+      <h1>Polohovací postel na pojišťovnu 2027: půjčit, koupit, nebo řešit úhradu?</h1>
       <p class="zp-lead">Nejdřív oddělte tři různé cesty. Zdravotní pojišťovna má vlastní předpis a schvalování, půjčovna má lokální ceník a dostupnost a běžný e-shop je přímý nákup. Zápraží je neslévá do jednoho „nejlevnějšího“ výsledku.</p>
       <div class="zp-hero-actions">
         <a class="zp-btn" href="<?php echo esc_url( home_url( '/polohovaci-postel/#poradce-postel' ) ); ?>">Nejdřív vybrat vhodný typ postele</a>
@@ -71,25 +71,25 @@ get_header();
       <p class="zp-kicker">Aktuální příklady půjčení</p>
       <h2 class="zp-section-title">Kolik stojí elektrická polohovací postel v půjčovně?</h2>
       <p>Postel a její specializovaná matrace nejsou automaticky jedna kompatibilní sestava. Pokud potřebujete antidekubitní povrch, nejprve <a class="zp-text-link" href="<?php echo esc_url( home_url( '/antidekubitni-matrace-na-polohovaci-postel/#rozhodnuti-antidekubitni-matrace' ) ); ?>">ověřte odbornou vhodnost matrace, nosnost, tloušťku a zábrany</a>. Je-li odborně vhodný typ znám, porovnejte také <a class="zp-text-link" href="<?php echo esc_url( home_url( '/antidekubitni-matrace-na-polohovaci-postel/#pujceni-antidekubitni-matrace' ) ); ?>">samostatné půjčení antidekubitní matrace</a>.</p>
-      <p>Tyto ceny jsou konkrétní veřejné příklady ověřené 7. 10. 2026. Nejde o celostátní ceník a dostupnost se může měnit.</p>
+      <p>Tyto ceny jsou konkrétní veřejné příklady ověřené 31. 12. 2026. Nejde o celostátní ceník a dostupnost se může měnit.</p>
 
       <div class="zp-decision-grid">
         <article class="zp-decision-card">
           <h3>Charita Studénka</h3>
           <p><strong>750 Kč / měsíc</strong> nebo 25 Kč / den.</p>
-          <p>Vratná záloha 2 000 Kč. Ve veřejném ceníku je zvlášť uvedena i doprava/manipulace.</p>
+          <p>Vratná záloha 2 000 Kč. Odvoz pomůcek půjčovna nezajišťuje. Od 1. 1. 2027 přijímá platby včetně zálohy jen bankovním převodem.</p>
           <a class="zp-text-link" href="https://studenka.charita.cz/jak-pomahame/pujcovna-kompenzacnich-pomucek/" target="_blank" rel="noopener">Ověřit aktuální ceník</a>
         </article>
         <article class="zp-decision-card">
           <h3>Charita sv. Martina</h3>
           <p><strong>900 Kč / měsíc.</strong></p>
-          <p>Veřejná stránka uvádí dopravu elektrické polohovací postele včetně montáže za 500 Kč.</p>
+          <p>Veřejná stránka uvádí dopravu elektrické polohovací postele včetně montáže za 600 Kč.</p>
           <a class="zp-text-link" href="https://www.svmartin.charita.cz/jak-pomahame/pujcovna-kompenzacnich-a-zdravotnickych-pomucek/" target="_blank" rel="noopener">Ověřit aktuální ceník</a>
         </article>
         <article class="zp-decision-card">
           <h3>Oblastní charita Třebíč</h3>
-          <p><strong>40 Kč / den</strong> + jednorázově 130 Kč.</p>
-          <p>Ceník od 1. 7. 2026 uvádí montáž/demontáž 600 Kč a dopravu 19 Kč/km.</p>
+          <p><strong>50 Kč / den</strong> + jednorázově 200 Kč.</p>
+          <p>Ceník od 1. 1. 2027 uvádí montáž 600 Kč, demontáž 600 Kč a dopravu 20 Kč/km.</p>
           <a class="zp-text-link" href="https://trebic.charita.cz/nase-sluzby/domaci-zdravotni-pece-trebic/pujcovani-pomucek/" target="_blank" rel="noopener">Ověřit aktuální ceník</a>
         </article>
       </div>
@@ -203,7 +203,7 @@ get_header();
       </details>
       <details>
         <summary>Kolik stojí půjčení elektrické polohovací postele?</summary>
-        <p>Ve veřejných cenících ověřených 7. 10. 2026 jsme našli například 750 Kč za měsíc, 900 Kč za měsíc nebo 40 Kč za den. K ceně se může přidat kauce, doprava, montáž nebo jednorázový poplatek.</p>
+        <p>Ve veřejných cenících ověřených 31. 12. 2026 jsme našli například 750 Kč za měsíc, 900 Kč za měsíc nebo od 1. 1. 2027 50 Kč za den. K ceně se může přidat kauce, doprava, montáž nebo jednorázový poplatek.</p>
       </details>
       <details>
         <summary>Je lepší postel půjčit, nebo koupit?</summary>
@@ -223,7 +223,7 @@ get_header();
       <div class="zp-resource-sources">
         <article>
           <h3>VZP — podmínky polohovacího lůžka</h3>
-          <p>Stránka uvádí poslední aktualizaci 10. 1. 2024; ověřeno Zápraží 7. 10. 2026.</p>
+          <p>Stránka uvádí poslední aktualizaci 10. 1. 2024; ověřeno Zápraží 31. 12. 2026.</p>
           <a href="https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/jake-jsou-podminky-predepsani-a-uhrady-polohovaciho-luzka" target="_blank" rel="noopener">Otevřít zdroj VZP</a>
         </article>
         <article>
@@ -243,7 +243,7 @@ get_header();
         </article>
         <article>
           <h3>Oblastní charita Třebíč — půjčovna</h3>
-          <p>Ceník od 1. 7. 2026: elektrické lůžko 40 Kč/den + související poplatky.</p>
+          <p>Ceník od 1. 1. 2027: elektrické lůžko 50 Kč/den + související poplatky.</p>
           <a href="https://trebic.charita.cz/nase-sluzby/domaci-zdravotni-pece-trebic/pujcovani-pomucek/" target="_blank" rel="noopener">Otevřít zdroj</a>
         </article>
       </div>

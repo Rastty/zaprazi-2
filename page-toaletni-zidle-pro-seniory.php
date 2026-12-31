@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Toaletní židle pro seniory
 */
@@ -203,7 +203,7 @@ get_header();
       <p class="zp-kicker">Krátkodobá potřeba · půjčení místo koupě</p>
       <h2 id="pujceni-toaletni-zidle-nadpis" class="zp-section-title">Kolik stojí půjčení toaletní židle? Tři půjčovny a příklady celkových nákladů.</h2>
       <p>Po návratu z nemocnice může být potřeba židle jen dočasná. Nejprve ověřte bezpečné dosedání, typ područek, rozměry a obsluhu nádoby. Potom se ptejte na zápůjčku přesně vhodného provedení, nikoli libovolného klozetového křesla.</p>
-      <p class="zp-disclaimer">Veřejné ceníky čtené 29. 11. 2026; některé výpisy jsou starší. Jde o časově označené příklady kategorií pomůcek, nikoli potvrzené nabídky, dostupnost, rezervaci nebo záruku totožného modelu.</p>
+      <p class="zp-disclaimer">Veřejné ceníky čtené 31. 12. 2026. Jde o časově označené příklady kategorií pomůcek, nikoli potvrzené nabídky, dostupnost, rezervaci nebo záruku totožného modelu.</p>
       <div class="zp-decision-grid">
         <article class="zp-decision-card">
           <h3>RehaKomp · Praha, Brno, doprava po ČR</h3>

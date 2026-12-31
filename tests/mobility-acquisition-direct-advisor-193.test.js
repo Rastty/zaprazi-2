@@ -5,7 +5,7 @@ import {readFileSync} from "node:fs";
 const read=path=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
 const pages=[
   ["page-pujceni-choditka.php","Půjčení chodítka nebo rollátoru."],
-  ["page-choditko-na-pojistovnu.php","Chodítko na pojišťovnu v roce 2026."]
+  ["page-choditko-na-pojistovnu.php","Chodítko na pojišťovnu v roce 2027."]
 ];
 
 test("both Mobility acquisition landings hand off directly to existing home Advisor",()=>{

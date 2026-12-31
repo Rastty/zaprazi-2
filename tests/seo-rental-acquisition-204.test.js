@@ -27,10 +27,10 @@ test("high-intent insurance and rental pages have distinct truthful title and Yo
   for (const segment of [title, yoast]) {
     assert.match(segment, /is_page\( 'choditko-na-pojistovnu' \)/);
     assert.match(segment, /is_page\( 'pujceni-choditka' \)/);
-    assert.match(segment, /Chodítko na pojišťovnu 2026: ePoukaz a postup/);
+    assert.match(segment, /Chodítko na pojišťovnu 2027: ePoukaz a postup/);
     assert.match(segment, /Půjčení chodítka: cena, kauce a postup/);
   }
-  assert.match(description, /Chodítko na pojišťovnu 2026: ePoukaz, úhrada/);
+  assert.match(description, /Chodítko na pojišťovnu 2027: ePoukaz, úhrada/);
   assert.match(description, /příklady doplatku a změna modelu ve výdejně\. Co ověřit před nákupem/);
   assert.match(description, /11 příkladů sazeb, kalkulačka na 1, 3 a 6 měsíců/);
   assert.match(description, /kauce, půjčovny podle města a porovnání nákladů s koupí/);

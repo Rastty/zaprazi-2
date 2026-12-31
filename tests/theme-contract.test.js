@@ -161,7 +161,7 @@ test("insurance-walker resource page is created once and never overwrites existi
   assert.doesNotMatch(functions, /wp_update_post\(/);
   assert.match(functions, /'_wp_page_template' => \$page\['template'\]/);
   assert.match(functions, /'template' => 'page-choditko-na-pojistovnu\.php'/);
-  assert.match(functions, /Chodítko na pojišťovnu 2026: ePoukaz, úhrada a postup/);
+  assert.match(functions, /Chodítko na pojišťovnu 2027: ePoukaz, úhrada a postup/);
   assert.match(page, /Kód SÚKL/);
   assert.match(page, /3 408 Kč/);
   assert.match(page, /31\. 10\. 2026/);
@@ -1121,7 +1121,7 @@ test("Bathroom reimbursement resource is created non-destructively and linked fr
   assert.match(functions, /zaprazi_2_is_bathroom_insurance_page/);
   assert.doesNotMatch(functions, /wp_update_post\(/);
 
-  assert.match(page, /Pomůcky do koupelny a na WC na pojišťovnu v roce 2026/);
+  assert.match(page, /Pomůcky do koupelny a na WC na pojišťovnu v roce 2027/);
   assert.match(page, /Zpracováno 29\. 9\. 2026/);
   assert.match(page, /1 kus za 10 let/);
   assert.match(page, /praktický lékař/);
@@ -1355,7 +1355,7 @@ test("Adjustable bed high-intent acquisition page separates insurer rental and r
   assert.match(functions, /zaprazi_2_is_bed_acquisition_page/);
   assert.doesNotMatch(functions, /wp_update_post\(/);
 
-  assert.match(page, /Polohovací postel na pojišťovnu 2026/);
+  assert.match(page, /Polohovací postel na pojišťovnu 2027/);
   assert.match(page, /max\. 1× za 10 let/);
   assert.match(page, /cirkulace/);
   assert.match(page, /750 Kč \/ měsíc/);
@@ -1485,11 +1485,11 @@ test("Wheelchair high-intent acquisition page separates insurer rental and retai
   assert.match(functions, /zaprazi_2_is_wheelchair_acquisition_page/);
   assert.doesNotMatch(functions, /wp_update_post\(/);
 
-  assert.match(page, /Invalidní vozík na pojišťovnu 2026/);
+  assert.match(page, /Invalidní vozík na pojišťovnu 2027/);
   assert.match(page, /většina vozíků může zůstat majetkem pojišťovny/i);
   assert.match(page, /zaměřovací protokol/i);
   assert.match(page, /300 Kč \/ měsíc/);
-  assert.match(page, /180 Kč \/ měsíc/);
+  assert.match(page, /350 Kč \/ měsíc/);
   assert.match(page, /20 Kč \/ den/);
   assert.match(page, /\$zp_wc_rental_prices_fresh/);
   assert.match(page, /nepotvrzuje individuální nárok/i);

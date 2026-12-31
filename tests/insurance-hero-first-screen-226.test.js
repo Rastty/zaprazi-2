@@ -12,7 +12,7 @@ test("insurance search entry shows the safe next action before its long answer",
   assert.match(hero,/class="zp-wrap zp-insurance-hero-layout"/);
   assert.match(hero,/class="zp-insurance-hero-card" aria-labelledby="zp-insurance-hero-steps-title"/);
   assert.match(hero,/id="zp-insurance-hero-steps-title"/);
-  assert.match(hero,/Chodítko na pojišťovnu v roce 2026/);
+  assert.match(hero,/Chodítko na pojišťovnu v roce 2027/);
   const action=hero.indexOf('<a class="zp-btn" data-zp-journey="advisor"');
   const steps=hero.indexOf('<ol class="zp-insurance-hero-steps">');
   const answer=hero.indexOf('<strong>Rychlá odpověď:</strong>');

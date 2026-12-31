@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_269 */ get_header(); ?>
+/* ZP_RELEASE_0_8_270 */ get_header(); ?>
 <main id="main-content" tabindex="-1">
   <section class="zp-hero zp-illustrated-hero zp-home-hero">
     <div class="zp-wrap zp-hero-layout">
@@ -246,7 +246,7 @@
         <article>
           <h3>Prověřit úhradu</h3>
           <p>U zdravotnických prostředků ověřujeme kód a zdroje, ale nepotvrzujeme individuální nárok. Před nákupem je potřeba zkontrolovat aktuální pravidla a správný preskripční postup.</p>
-          <p><a class="zp-text-link zp-text-link-light" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Jak funguje chodítko na pojišťovnu v roce 2026</a></p>
+          <p><a class="zp-text-link zp-text-link-light" href="<?php echo esc_url( home_url( '/choditko-na-pojistovnu/' ) ); ?>">Jak funguje chodítko na pojišťovnu v roce 2027</a></p>
         </article>
       </div>
     </div>

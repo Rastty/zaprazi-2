@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_269 */
+/* ZP_RELEASE_0_8_270 */
 /*
 Template Name: Zápraží — Pomůcky do koupelny na pojišťovnu
 */
@@ -9,7 +9,7 @@ get_header();
   <section class="zp-hero">
     <div class="zp-wrap">
       <p class="zp-kicker">Zápraží · Koupelna a WC · Úhrada</p>
-      <h1>Pomůcky do koupelny a na WC na pojišťovnu v roce 2026.</h1>
+      <h1>Pomůcky do koupelny a na WC na pojišťovnu v roce 2027.</h1>
       <p class="zp-lead">Co zdravotní pojišťovna skutečně může hradit, kdy je potřeba schválení a proč nestačí koupit podobný výrobek v e-shopu. Prakticky, podle aktuálních zdrojů VZP a SÚKL.</p>
       <div class="zp-hero-actions">
         <a class="zp-btn" href="<?php echo esc_url( home_url( '/koupelna-a-wc/#poradce-koupelna' ) ); ?>">Nejdřív vybrat vhodný typ</a>

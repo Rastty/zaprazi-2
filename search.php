@@ -51,6 +51,11 @@ get_header();
         <p>Pro tento dotaz jsme žádnou odpovídající stránku nenašli. Zkuste začít konkrétní domácí situací v našem poradci.</p>
         <a class="zp-btn" href="<?php echo esc_url( home_url( '/#poradce' ) ); ?>">Zkusit Domácí poradce</a>
       <?php endif; ?>
+      <form role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
+        <p><label for="zp-search-retry">Zkusit jiný dotaz</label></p>
+        <input id="zp-search-retry" type="search" name="s" value="<?php echo esc_attr( get_search_query( false ) ); ?>" required>
+        <button class="zp-btn" type="submit">Hledat znovu</button>
+      </form>
     </div>
   <?php endif; ?>
 </main>

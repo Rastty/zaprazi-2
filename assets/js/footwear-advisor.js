@@ -1,4 +1,4 @@
-// ZP_RELEASE_0_8_270
+// ZP_RELEASE_0_8_271
 import { chooseEasyFootwear } from "../../src/footwear/engine.js";
 import { canLinkEvidence } from "../../src/decision/evidence-links.js";
 import { merchantOfferPresentation } from "../../src/evidence/freshness.js";

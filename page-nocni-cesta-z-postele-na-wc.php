@@ -1,5 +1,5 @@
 <?php
-/* ZP_RELEASE_0_8_270 */
+/* ZP_RELEASE_0_8_271 */
 /*
 Template Name: Zápraží — Noční cesta z postele na WC
 */

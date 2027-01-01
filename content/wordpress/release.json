@@ -1,9 +1,11 @@
 {
   "schema": 1,
-  "action": "create_page",
+  "action": "update_page",
   "slug": "stolek-k-posteli-pro-seniory",
   "title": "Jídelní stolek k posteli pro seniory: rozměry, ceny a půjčení",
   "file": "stolek-k-posteli-pro-seniory.html",
-  "sha256": "4aa98a2fefba88c1ee1d08ec473a1309d189433c43e9e9d12ab520f4821062af",
-  "reviewed_by": "Dot 2 – redakční kontrola 31.12.2026; vydání pouze po schválení Petrem Gálikem a úspěšném CI"
+  "sha256": "b893f994538f7368bce8eb31f36a1f2644da9e9dff6c2f8a1773e957d5e90923",
+  "reviewed_by": "Dot 2 – redakční kontrola 31.12.2026; Petr Gálik schválil 1.1.2027 01:28 SEČ: Ano, publikuj rozšíření Zápraží; vydání po úspěšném CI.",
+  "id": 12557,
+  "current_sha256": "4aa98a2fefba88c1ee1d08ec473a1309d189433c43e9e9d12ab520f4821062af"
 }

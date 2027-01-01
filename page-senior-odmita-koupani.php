@@ -5,7 +5,7 @@ Template Name: Zápraží — Senior odmítá koupání
 */
 get_header();
 ?>
-<main id="main-content" tabindex="-1">
+<main id="main-content" class="zp-family-editorial" tabindex="-1">
   <section class="zp-hero zp-illustrated-hero">
     <div class="zp-wrap zp-hero-layout">
       <div class="zp-hero-copy">
@@ -15,8 +15,10 @@ get_header();
         <div class="zp-hero-actions">
           <a class="zp-btn" href="#duvody-odmitani-koupani">Co mu může vadit?</a>
           <a class="zp-text-link" href="#plan-hygiena-bez-natlaku">7 kroků pro rodinu</a>
+          <a class="zp-text-link" href="#mapa-prekazek-hygieny">Najít konkrétní překážku</a>
+          <a class="zp-text-link" href="#dohoda-o-hygiene">Domluva v rodině</a>
         </div>
-        <p class="zp-muted-copy">Citlivý praktický průvodce · 27. 10. 2026 · bez zadávání osobních či zdravotních údajů · nejde o individuální zdravotnické doporučení.</p>
+        <p class="zp-muted-copy">Citlivý praktický průvodce · původní podklady 27. 10. 2026 · rozšíření 7. 12. 2026 · bez zadávání osobních či zdravotních údajů · nejde o individuální zdravotnické doporučení.</p>
       </div>
       <figure class="zp-hero-art">
         <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/illustrations/doma-v-bezpeci.svg' ); ?>" width="720" height="510" alt="Příjemný domácí prostor se seniorem a blízkým člověkem, kteří mohou v klidu mluvit o každodenní pomoci." decoding="async" loading="eager">
@@ -125,6 +127,59 @@ get_header();
     </div>
   </section>
 
+
+  <section id="mapa-prekazek-hygieny" class="zp-section zp-section-soft" aria-labelledby="mapa-prekazek-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Příprava doma · konkrétní překážka</p>
+      <h2 id="mapa-prekazek-title" class="zp-section-title">Kde přesně se příprava na koupání zastaví?</h2>
+      <p>Ne každé odmítnutí začíná až pod sprchou. Zkuste se se souhlasem člověka podívat na celou cestu od jeho obvyklého místa odpočinku až po návrat v suchém oblečení. Není třeba zkoušet žádný riskantní přesun. Jde o to zjistit, zda překážka vzniká při orientaci, přístupu, samotné očistě nebo při návratu. Nákup židle by například nepomohl člověku, který koupelnu nenajde nebo nemůže otevřít její dveře.</p>
+      <figure class="zp-hero-art">
+        <svg viewBox="0 0 640 300" role="img" aria-labelledby="mapa-hygiena-svg-title mapa-hygiena-svg-desc" style="width:min(640px,calc(100vw - 64px));height:auto;display:block;margin:auto">
+          <title id="mapa-hygiena-svg-title">Čtyři místa, kde může vzniknout překážka hygieny</title>
+          <desc id="mapa-hygiena-svg-desc">Čtyři samostatné kroky: orientace A, přístup B, očista C a návrat D. Při jakékoli nejistotě lze postup zastavit.</desc>
+          <rect x="1" y="1" width="638" height="298" rx="18" fill="#fffdf8" stroke="#d9ddd6"/>
+          <g font-family="system-ui,sans-serif" fill="#20251f" font-size="21">
+            <g fill="#e1eadf" stroke="#355d4b" stroke-width="2"><rect x="32" y="30" width="272" height="94" rx="12"/><rect x="336" y="30" width="272" height="94" rx="12"/><rect x="32" y="153" width="272" height="94" rx="12"/><rect x="336" y="153" width="272" height="94" rx="12"/></g>
+            <text x="50" y="66" font-weight="700">A · Orientace</text><text x="50" y="98" font-size="18">Najdu své potřeby?</text>
+            <text x="354" y="66" font-weight="700">B · Přístup</text><text x="354" y="98" font-size="18">Dostanu se tam?</text>
+            <text x="50" y="189" font-weight="700">C · Očista</text><text x="50" y="221" font-size="18">Je mi to příjemné?</text>
+            <text x="354" y="189" font-weight="700">D · Návrat</text><text x="354" y="221" font-size="18">Mám suché oblečení?</text>
+            <text x="320" y="279" text-anchor="middle" fill="#59625a" font-size="17">Každý krok lze zastavit · nejde o test přesunu</text>
+          </g>
+        </svg>
+        <figcaption>Mapa prostředí pro rozhovor s rodinou, nikoli návod k nácviku pohybu.</figcaption>
+      </figure>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h3>A. Člověk se v prostoru neorientuje</h3><p>Všimněte si, zda rozezná své běžné potřeby a cestu ke koupelně. Můžete se domluvit na jednoduchém uspořádání osobních věcí a čitelné označení dveří přizpůsobit tomu, co mu vyhovuje. NZIP upozorňuje také na matoucí vzory a odrazy. Neměňte celý prostor najednou; nejprve zjistěte, jak člověk novou úpravu vnímá.</p></article>
+        <article class="zp-decision-card"><h3>B. Cesta končí u prahu nebo dveří</h3><p>Pracujte s rozměry a dispozicí, nikoli s odhadem schopností. Změřte dveře, překážky a skutečný volný prostor. Nevyžadujte, aby člověk na zkoušku překročil práh, vstoupil do vany nebo odložil používanou oporu. <a class="zp-text-link" href="<?php echo esc_url( home_url( '/prahy-pro-choditko-a-vozik/' ) ); ?>">Průvodce překážkami na cestě</a> pomůže připravit otázky k technickému řešení.</p></article>
+        <article class="zp-decision-card"><h3>C. Nepříjemný je samotný způsob mytí</h3><p>Rozlište, zda člověku vadí svlékání, zvuk, voda v obličeji, nebo ztráta kontroly nad průběhem. Při vhodné a předem bezpečně ověřené alternativě nemusí být všechny úkony součástí jednoho koupání. Pokud jde hlavně o vlasy, samostatný <a class="zp-text-link" href="<?php echo esc_url( home_url( '/myti-vlasu-na-luzku/#vyber-myti-vlasu' ) ); ?>">průvodce mytím vlasů</a> pomůže rozlišit pomůcky a potřebu asistence.</p></article>
+        <article class="zp-decision-card"><h3>D. Náročný je závěr</h3><p>Zvažte, zda je možné připravit suché oblečení a ručník předem a zda má člověk po očistě zajištěnou bezpečnou možnost odpočinku. Pokud rodina neumí zvládnout návrat bezpečně, samotný vstup do koupelny není dostatečné potvrzení vhodného postupu. Domluvte odbornou pomoc před dalším pokusem.</p></article>
+      </div>
+      <p class="zp-muted-copy">Podklad: <a class="zp-text-link" href="https://www.nzip.cz/clanek/1285-demence-pecujici-osobni-hygiena" rel="noopener noreferrer" target="_blank">NZIP – osobní hygiena</a> (orientace a bariéry) a <a class="zp-text-link" href="https://www.alzheimers.org.uk/get-support/living-with-dementia/prepare-shower-wash-dress" rel="noopener noreferrer" target="_blank">Alzheimer's Society – příprava osobní péče</a>. Zdroje nového rozšíření prověřeny 7. 12. 2026.</p>
+    </div>
+  </section>
+
+  <section id="dohoda-o-hygiene" class="zp-section" aria-labelledby="dohoda-o-hygiene-title">
+    <div class="zp-wrap">
+      <p class="zp-kicker">Společný plán · bez kvót koupání</p>
+      <h2 id="dohoda-o-hygiene-title" class="zp-section-title">Když se v péči střídá rodina: jak předat domluvu bez dalšího nátlaku?</h2>
+      <p>V pondělí pomáhá dcera, ve středu syn a o víkendu přijde pečovatelka. Každý může mít jinou představu o tom, jak má osobní hygiena vypadat. Pro člověka, který pomoc přijímá, pak mohou vznikat zbytečné opakované požadavky. Domluvte se na společných pravidlech a respektujte aktuální rozhodnutí člověka, ne pouze dřívější souhlas. Následující příklady jsou pracovní pomůckou pro rodinu, nikoli předepsaným plánem péče.</p>
+      <div class="zp-decision-grid">
+        <article class="zp-decision-card"><h3>Co si předat před návštěvou</h3><p>Jakou formu pomoci si člověk naposledy přál? Co dokázal sám a co bylo nutné řešit s odborníkem? Která část přípravy mu vyhovovala? Domluvte jednoho člověka, který zajistí potřebné pomůcky, aby se z jejich nákupu nestala další rodinná povinnost bez jasného účelu.</p><p>Při předání zůstaňte u potřebných informací a chraňte soukromí. Není nutné pořizovat fotografie těla nebo sdílet citlivé podrobnosti v rodinné skupině. Zdravotní informace určené odborníkovi předávejte přímo vhodným bezpečným způsobem.</p></article>
+        <article class="zp-decision-card"><h3>Co znamená, že dnes očista neproběhla</h3><p>Nejde automaticky o selhání pečujícího ani o důvod, aby další člen rodiny přišel s přísnějším přístupem. Rozlišujte, zda šlo o změnu preferencí, nejasný bezpečný postup, nebo problém, který vyžaduje zdravotní konzultaci. Pokud nelze zajistit potřebnou očistu nebo se přidávají obtíže pokožky, domluvte včas individuální plán s odborníkem; nenahrazujte jej odkládáním.</p></article>
+        <article class="zp-decision-card"><h3>Když člověk přijímá pomoc od někoho jiného</h3><p>Neberte jinou volbu pomocníka jako odmítnutí vašeho vztahu. Může preferovat člověka stejného pohlaví, profesionální službu nebo méně členů rodiny v místnosti. Zeptejte se na jeho přání v klidném prostředí a podle možností mu pomozte domluvit přijatelné uspořádání. Předem vyjasněte dostupnost a rozsah služby, nikoli jen to, zda má poskytovatel volný termín.</p><p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/jak-vybrat-pecovatelskou-sluzbu/' ) ); ?>">Jak ověřit vhodnou pečovatelskou službu</a>.</p></article>
+      </div>
+      <h3>Krátká dohoda, kterou lze opsat na papír</h3>
+      <p>„Před každou pomocí se zeptáme, co dnes člověk potřebuje a co si přeje zvládnout sám. Respektujeme odmítnutí a neměníme bezpečný postup bez odborného posouzení. Domluvíme, kdo připraví prostředí a kdo zajistí případnou konzultaci. Při nové bolesti, změně stavu nebo opakované nemožnosti zajistit potřebnou hygienu vyhledáme odpovídající odbornou pomoc.“</p>
+      <p>Je-li do péče zapojena domácí sestra, požádejte o konkrétní hranice úkonů, které rodina může bezpečně provádět. Na papír si můžete poznamenat domluvené úkoly a kontakt na službu. Web žádné odpovědi nesbírá. Souhlas s jedním úkonem není souhlas se všemi dalšími kroky.</p>
+      <h3>Pokud potřebujete pomoc zvenčí: na co se konkrétně zeptat?</h3>
+      <p>Opakované odmítání je pro rodinu vyčerpávající. Před rozhovorem s praktickým lékařem, domácí sestrou nebo pečovatelskou službou ale pomůže popsat <strong>situaci, nikoli člověka označit za „nespolupracujícího“</strong>. Kdy očista naposledy proběhla příjemně? Zastaví se vše už před koupelnou, při svlékání, nebo až po zapnutí sprchy? Objevila se nová bolest, zarudnutí kůže, nejistota při přesunu či nezvyklá změna chování? Pomohlo nabídnout jiný čas, stejnému člověku více soukromí, jiného pomocníka nebo očistu po částech? Takové pozorování může být pro odborníka užitečnější než obecná věta „nechce se koupat“. Samo o sobě však nepotvrzuje diagnózu ani bezpečnost jakéhokoli postupu.</p>
+      <p>U poskytovatele služby se předem domluvte, <strong>co skutečně zahrnuje pomoc s hygienou</strong>: může se odehrávat u umyvadla, v koupelně či na lůžku? Kdo připraví čisté oblečení, osobní pomůcky a bezpečnou cestu zpět? Jak se postupuje, pokud člověk během úkonu řekne „dost“, a kdo rozhodne o dalším pokusu? Požádejte také o jasné určení hranic pomoci při přesunu: rodina nemá zkoušet fyzicky náročné přenášení bez odborného posouzení. Domluvený plán nemusí určovat povinné dny koupání; musí ale řešit potřebnou očistu a včasnou pomoc při kožních potížích či novém zhoršení stavu. Na soukromém papíře stačí zaznamenat praktické úkoly, souhlas a kontakt na službu, nikoli fotografie nebo podrobný zdravotní profil.</p>
+      <p class="zp-muted-copy">Další praktický podklad: <a class="zp-text-link" href="https://oporadiakonie.cz/rada/prakticke-tipy-na-osetrovani-lidi-s-demenci/" target="_blank" rel="noopener noreferrer">Opora Diakonie – praktické tipy pro pečující</a> (soukromí, známý postup, přijetí jiného času a přístupu; ověřeno 10. 12. 2026). Jde o přípravu k domluvě s odborníkem, nikoli domácí diagnostický postup.</p>
+      <p class="zp-muted-copy">Podklad: <a class="zp-text-link" href="https://www.nhs.uk/social-care-and-support/practical-tips-if-you-care-for-someone/how-to-help-someone-you-care-for-keep-clean/" rel="noopener noreferrer" target="_blank">NHS – pomoc s osobní hygienou</a> a <a class="zp-text-link" href="https://www.alzheimers.org.uk/get-support/living-with-dementia/dementia-washing-changing-refusal" rel="noopener noreferrer" target="_blank">Alzheimer's Society – odmítání mytí a převlékání</a>. Rodinná dohoda a příklady jsou původní redakční pomůcky.</p>
+    </div>
+  </section>
+
   <section id="kontroly-koupani-rodina" class="zp-section zp-section-soft">
     <div class="zp-wrap">
       <p class="zp-kicker">Před nákupem pomůcek</p>
@@ -166,7 +221,7 @@ get_header();
         <li><a class="zp-text-link" href="https://www.alzheimers.org.uk/get-support/living-with-dementia/washing-bathing-showering-tips" rel="noopener noreferrer" target="_blank">Alzheimer's Society: bezpečnější koupání a sprchování</a> — prostředí a pomůcky.</li>
         <li><a class="zp-text-link" href="https://www.nia.nih.gov/health/alzheimers-caregiving/bathing-dressing-and-grooming-alzheimers-caregiving-tips" rel="noopener noreferrer" target="_blank">National Institute on Aging: bathing, dressing and grooming</a> — zachování zapojení člověka a bezpečnosti.</li>
       </ul>
-      <p class="zp-muted-copy">Rady jsou obecné, nikoli klinicky ověřené pro konkrétního člověka. Externí odborná revize Zápraží není doložená. Nedoporučujeme přenášet osobu do vany silou ani používat pomůcku bez ověření bezpečného přesunu. Poslední redakční kontrola 27. 10. 2026.</p>
+      <p class="zp-muted-copy">Rady jsou obecné, nikoli klinicky ověřené pro konkrétního člověka. Externí odborná revize Zápraží není doložená. Nedoporučujeme přenášet osobu do vany silou ani používat pomůcku bez ověření bezpečného přesunu. Původní redakční kontrola 27. 10. 2026; nové části a jejich podklady ověřeny 7. 12. 2026.</p>
       <p><a class="zp-text-link" href="<?php echo esc_url( home_url( '/jak-vznika-doporuceni/' ) ); ?>">Jak ověřujeme doporučení</a> · <a class="zp-text-link" href="<?php echo esc_url( home_url( '/koupelna-a-wc/#poradce-koupelna' ) ); ?>">Praktický poradce pro koupelnu a WC</a></p>
     </div>
   </section>

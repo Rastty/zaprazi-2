@@ -22,3 +22,15 @@ test("advisor anchor is unique, focusable and remains a private client-only form
   assert.doesNotMatch(home, /<form id="zp-mobility-advisor"/);
   assert.match(home, /Odpovědi z poradce se neodesílají na server/);
 });
+
+test("horizontal header keeps keyboard focus visible without changing link order", () => {
+  const header = readFileSync(new URL("../header.php", import.meta.url), "utf8");
+  const styles = readFileSync(new URL("../style.css", import.meta.url), "utf8");
+  assert.match(styles, /\.zp-core-nav a:focus-visible\{outline-offset:-4px\}/);
+  assert.match(header, /nav\.addEventListener\('focusin'/);
+  assert.match(header, /link\.matches\(':focus-visible'\)/);
+  assert.match(header, /item\.left < viewport\.left\) nav\.scrollLeft/);
+  assert.match(header, /item\.right > viewport\.right\) nav\.scrollLeft/);
+  assert.match(header, /document\.activeElement !== link\) return/);
+  assert.doesNotMatch(header, /scrollIntoView|tabindex=/);
+});
